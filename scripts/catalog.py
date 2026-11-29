@@ -65,12 +65,19 @@ NAME_CLEANUP = {
     '广州艺术博物院新馆': '广州艺术博物院（广州美术馆）',
     '广东省博物馆新馆': '广东省博物馆', '广州市文化馆新馆': '广州市文化馆',
     '广州市文化馆': '广州市文化馆', '云溪生态公园': '云溪植物园',
+    '钱岗村': '钱岗古村', '广州市广州起义纪念馆旅游区': '广州起义纪念馆',
     '东山口新河浦': '东山口新河浦', '新河浦': '东山口新河浦',
     '黄埔古村': '黄埔古港', '黄埔古港古村': '黄埔古港',
     '南越王博物院王宫展区': '南越王博物院（王宫展区）',
     '南越王博物院王墓展区': '南越王博物院（王墓展区）',
     '滨海绿道湿地公园': '南沙滨海绿道湿地公园', '广州市南沙十八罗汉山森林公园': '十八罗汉山森林公园',
+    '紫泥堂文化创意园': '紫坭堂文化创意园', '广州市紫泥堂文化创意园景区': '紫坭堂文化创意园',
+    '西坊大院文化旅游': '西坊大院', '广州西坊大院文化旅游景区': '西坊大院',
+    '广州市文物考古研究院': '南汉二陵博物馆',
+    '福山循环经济产业环保 公园': '福山循环经济产业园',
+    '大岗循环经济产业环保 公园': '大岗循环经济产业园',
 }
+RECOGNIZED_NAMES = set(NAME_CLEANUP.values())
 DISTRICT_FIXES = {'流花湖公园': '越秀', '十香园纪念馆': '海珠', '十香园': '海珠'}
 NESTED_PLACES = {
     '沙面露德圣母堂': '沙面', '沙面堂': '沙面',
@@ -80,6 +87,11 @@ NESTED_PLACES = {
     '骆驼峰': '白云山', '白云山摩星岭': '白云山', '春阳台': '塱头古村',
     '第十甫路': '上下九步行街', '中山大学北门广场': '中山大学南校园',
     '恩宁路': '永庆坊', '西关大屋': '永庆坊', '黄埔古村': '黄埔古港',
+}
+UNSUITABLE_ANGLES = {
+    'File:Liede Village and Xiancun Village in Canton (1966).png',
+    'File:Nan Fung International Convention & Exhibition Center 20230519-01.jpg',
+    'File:Interior, Guangzhou Museum of Art 20231215-08.jpg',
 }
 
 
@@ -92,6 +104,8 @@ def html_text(value):
 
 
 def name_key(name, district):
+    if name in NAME_CLEANUP or name in RECOGNIZED_NAMES:
+        return re.sub(r'[^\w\u3400-\u9fff]', '', NAME_CLEANUP.get(name, name)), district
     base = re.sub(r'（(?:中国|广东省|广州市|全国).*?）', '', name)
     base = re.sub(r'^(广州市|广东省|广东|广州)(?!塔|大剧院|图书馆|博物馆|美术馆|科学中心|艺术博物院|文化馆|动物园|兰圃|起义|文化公园|中山纪念堂)', '', base)
     base = re.sub(r'(?:风景名胜区|旅游景区|景区|风景区|旅游度假区)$', lambda m: '' if '长隆' not in base else m[0], base)
@@ -206,7 +220,7 @@ def make_places():
             'quality': '资料索引', 'directoryType': kind, 'sources': [source], 'shots': [],
         }
     nested = []
-    for file in ('urban.json', 'north.json', 'south.json', 'southern-walks.json', 'featured.json'):
+    for file in ('urban.json', 'north.json', 'south.json', 'southern-walks.json', 'supplement.json', 'featured.json'):
         path = ROOT / 'data' / file
         if not path.exists():
             continue
@@ -330,6 +344,8 @@ def accepted_photo(page):
     data = {key: value['value'] for key, value in info.get('extmetadata', {}).items()}
     license_ = html_text(data.get('LicenseShortName'))
     title = page.get('title', '')
+    if title in UNSUITABLE_ANGLES:
+        return None
     if not re.search(r'\.(?:jpg|jpeg|png|webp)$', title, re.I) or re.search(r'logo|\bmap\b|locator|标志|標誌|地图|地圖|路线图|路線圖|行政区划|行政區劃|imagined|绘图', title, re.I):
         return None
     if not re.match(r'^(CC BY(?:-SA)? \d|CC0|Public domain|PDM)', license_, re.I):
@@ -403,6 +419,17 @@ def enrich(places):
             file = next(iter(EXTRA_PHOTOS))
             item['photoPage'] = file
             item['caption'] = '广州融创大剧院红色外墙特写 · 原图未记录精确站位'
+        if item['name'] in ('广州艺术博物院新馆', '广州艺术博物院（广州美术馆）'):
+            item['photoPage'] = COMMONS_FILE + 'File:Exterior,_Guangzhou_Museum_of_Art_20231215-02.jpg'
+            for shot in item['shots']:
+                if '室内' in shot['name']:
+                    shot.pop('photoPage', None)
+        if item['name'] == '猎德村':
+            reference = 'https://huacheng.gz-cmc.com/pages/2024/01/26/SF114483465b8b5e0d9d434b808c7d7c.html'
+            item['sources'].insert(0, {'label': '广州日报 · 猎德宗祠群实拍', 'url': reference})
+            for shot in item['shots']:
+                shot['referenceUrl'] = reference
+                shot['referenceLabel'] = '广州日报 · 猎德宗祠群照片组'
         page = wiki.get(item['name'])
         if verified_wiki(item, page, repeated[item['name']] == 1):
             url = 'https://zh.wikipedia.org/wiki/' + quote(page['title'].replace(' ', '_'))
@@ -411,6 +438,8 @@ def enrich(places):
             if page.get('pageimage') and not item.get('photoPage') and item['name'] != '增城广场':
                 item['photoPage'] = COMMONS_FILE + quote('File:' + page['pageimage'].replace(' ', '_'), safe=':')
         for holder in [item, *item['shots']]:
+            if holder.get('photoPage') and file_key(holder['photoPage']) in UNSUITABLE_ANGLES:
+                holder.pop('photoPage')
             if holder.get('photoPage') and (urlparse(holder['photoPage']).hostname == 'commons.wikimedia.org'
                                             or holder['photoPage'] in EXTRA_PHOTOS):
                 photo_keys.add(file_key(holder['photoPage']))

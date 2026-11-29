@@ -1,0 +1,246 @@
+[
+  {
+    "name": "创业公园",
+    "district": "黄埔区",
+    "address": "水西路·苏元中学附近",
+    "tag": "水岸与湿地",
+    "style": "湖景、荷花季微距",
+    "light": "清晨｜夏季",
+    "transit": "地铁水西站或苏元站一带按导航到公园入口。",
+    "walk": "进公园找雪浪湖，先拍湖岸环境，再沿岸寻找荷花较集中的一段。",
+    "sources": [
+      {
+        "label": "黄埔区 · 雪浪湖荷花季实拍",
+        "url": "https://www.hp.gov.cn/xwzx/bmdt/content/post_10854371.html"
+      },
+      {
+        "label": "黄埔区 · 公园区位",
+        "url": "https://www.hp.gov.cn/gkmlpt/content/10/10205/post_10205238.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "雪浪湖畔",
+        "stand": "沿雪浪湖步道找到公共停留空间，实景花期以当年公园信息为准。",
+        "subject": "湖水、近岸荷花、松动的花叶层次。",
+        "frame": "等风小了再拍。短长焦压花叶，1× 先保留对岸。",
+        "light": "清晨｜夏季",
+        "referenceUrl": "https://www.hp.gov.cn/xwzx/bmdt/content/post_10854371.html",
+        "referenceLabel": "黄埔区 · 创业公园配图"
+      }
+    ]
+  },
+  {
+    "name": "创新公园",
+    "district": "黄埔区",
+    "address": "科学城开源大道北侧",
+    "tag": "水岸与湿地",
+    "style": "办公区绿地、夏荷",
+    "light": "清晨｜夏季",
+    "transit": "地图搜索科学城创新公园，选开源大道方向公共入口。",
+    "walk": "沿公园主道进入，顺园路拍湖与花，日晒强时从临水林荫绕回。",
+    "sources": [
+      {
+        "label": "黄埔区 · 荷花季记录",
+        "url": "https://www.hp.gov.cn/xwzx/bmdt/content/post_10854371.html"
+      },
+      {
+        "label": "市园林局 · 公园地址",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "公园临水步道",
+        "stand": "走到开放的荷花水边，在公共步道停留取景，花况看当年。",
+        "subject": "夏季挺叶、花簇与园林水面。",
+        "frame": "用较长焦叶面取花，阴天把水面的空白留在背景。",
+        "light": "清晨｜夏季",
+        "referenceUrl": "https://www.hp.gov.cn/xwzx/bmdt/content/post_10854371.html",
+        "referenceLabel": "黄埔区 · 创新公园配图"
+      }
+    ]
+  },
+  {
+    "name": "华圣公园",
+    "district": "黄埔区",
+    "address": "永和街道永华路南北两侧",
+    "tag": "水岸与湿地",
+    "style": "郊区公园与荷花特写",
+    "light": "清晨｜夏季",
+    "transit": "以永华路华圣公园入口为目的地，公交通行方向按地图选择。",
+    "walk": "先沿公园主路看当日开放的水体边界，再绕莲池走可通行的一段。",
+    "sources": [
+      {
+        "label": "黄埔区 · 荷花季记录",
+        "url": "https://www.hp.gov.cn/xwzx/bmdt/content/post_10854371.html"
+      },
+      {
+        "label": "市园林局 · 地址与公园",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "荷池旁可停的公共位置",
+        "stand": "从永华路附近进入公开区域，循主路找到荷池边的开放步道。",
+        "subject": "荷池与园路，晴天可选逆光剪影。",
+        "frame": "2× 或微距看叶纹，手机 1× 留池岸，夏天清晨风小。",
+        "light": "清晨｜夏季",
+        "referenceUrl": "https://www.hp.gov.cn/xwzx/bmdt/content/post_10854371.html",
+        "referenceLabel": "黄埔区 · 华圣公园配图"
+      }
+    ]
+  },
+  {
+    "name": "生物岛水墨园",
+    "district": "黄埔区",
+    "address": "广州国际生物岛星岛环北路",
+    "tag": "水岸与湿地",
+    "style": "岭南园林、静水和檐廊",
+    "light": "上午｜日落前",
+    "transit": "可从地铁 4 号线官洲站出发，按导航沿岛上公开绿道步行。",
+    "walk": "入园后沿着东湖转一圈，先找厅榭与水面有错落的角度，再走廊边细看叠水。",
+    "sources": [
+      {
+        "label": "黄埔发布 · 生物岛走拍",
+        "url": "https://static.nfnews.com/content/202512/05/c11967983.html?enterColumnId=40686"
+      },
+      {
+        "label": "广州日报 · 水墨园实拍",
+        "url": "https://huacheng.gz-cmc.com/pages/2020/11/27/3596d457cb7a46e79985ea325c231e61.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "东湖边斜取亭台",
+        "stand": "从园内曲径向东湖，站树荫下或可停的亲水边缘，找亭台及倒影。",
+        "subject": "浅岸、白墙灰瓦与岭南水景。",
+        "frame": "1× 水平相机拍倒影，午后树荫适合人像。",
+        "light": "上午｜日落前",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2020/11/27/3596d457cb7a46e79985ea325c231e61.html",
+        "referenceLabel": "广州日报 · 水榭亭台实拍"
+      }
+    ]
+  },
+  {
+    "name": "潭山村",
+    "district": "番禺区",
+    "address": "化龙镇潭山村",
+    "tag": "岭南与古建",
+    "style": "祠堂与成片传统街屋",
+    "light": "上午｜阴天",
+    "transit": "从化龙镇换乘到潭山村，公交和步行导航至许氏大宗祠一带。",
+    "walk": "先循村内公共路到宗祠，随后按门牌找潭山会堂及天后宫。",
+    "sources": [
+      {
+        "label": "广州民政 · 潭山村地名建筑",
+        "url": "https://www.gz.gov.cn/hdjlpt/yjzj/api/attachments/view/c97c61e9b198202a0cd0bb40d5c9f21e"
+      },
+      {
+        "label": "广州名城保护规划 · 潭山村",
+        "url": "https://ghzyj.gz.gov.cn/sjb/zw/zcfg/content/post_10604962.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "许氏大宗祠门前",
+        "stand": "由公开古街到祠堂外部，在门前不影响通行处对正或偏拍。",
+        "subject": "屋脊、灰瓦与旧街周边的村落关系。",
+        "frame": "1× 取整门面，2× 细拍门额与墙体。",
+        "light": "上午｜阴天",
+        "referenceUrl": null,
+        "referenceLabel": null
+      }
+    ]
+  },
+  {
+    "name": "十八罗汉山森林公园",
+    "district": "南沙区",
+    "address": "大岗镇繁荣路",
+    "tag": "公园与山野",
+    "style": "郊野林道、林层和街镇俯瞰",
+    "light": "上午｜阴天",
+    "transit": "3/18号线番禺广场站方向可按地图接驳南沙公交到大岗片区，常用入口在繁荣路一带。",
+    "walk": "从开放入口沿森林主道走，按现行导览选择环线或原路折返。",
+    "sources": [
+      {
+        "label": "南沙区 · 照明规划与场地",
+        "url": "https://www.gzns.gov.cn/gznszjjtmf/attachment/7/7815/7815215/10257433.pdf"
+      },
+      {
+        "label": "游览与交通",
+        "url": "https://meetguangzhou.com/cn/shibaluohanshansenlingongyuan"
+      }
+    ],
+    "shots": [
+      {
+        "name": "森林主路较开阔的上坡段",
+        "stand": "沿允许通行的步道上坡，在导览划定的停留区朝林梢和外侧开阔面取景。",
+        "subject": "前景为步道和树干，后景可找到山体轮廓或镇区层次。",
+        "frame": "1× 组合路径与前景，画面太杂时用 2× 收山景。",
+        "light": "上午｜阴天",
+        "referenceUrl": null,
+        "referenceLabel": null
+      }
+    ]
+  },
+  {
+    "name": "云纱星韵非遗文化园",
+    "district": "南沙区",
+    "address": "榄核镇星海路40号之二",
+    "tag": "艺术与人文",
+    "style": "非遗工艺、布面肌理、晒场环境",
+    "light": "上午｜下午",
+    "transit": "到榄核镇后接驳湴湄村星海路，提前联系园区确认导览与晒场开放。",
+    "walk": "先看香云纱工艺导览，开放时随园方动线到晒莨场。",
+    "sources": [
+      {
+        "label": "南沙区 · 景区名录",
+        "url": "https://www.gzns.gov.cn/zwgk/zdlyxxgk/lyscjgzfxx/cyzl/content/post_10886089.html"
+      },
+      {
+        "label": "南沙区总工会 · 晒莨场工艺",
+        "url": "https://www.gzns.gov.cn/nszgh/xxdt/jcjs/202606/t20260625_404569.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "园方安排的晒莨场参观区",
+        "stand": "进入晒莨场后按工作人员指引，从开放边缘观察铺晒方向。",
+        "subject": "摊开的布面、晒场与手艺人，实际生产节奏有季节和天气差。",
+        "frame": "晴天把布的方向作为引导线，拍人物近景先征询。",
+        "light": "上午｜下午",
+        "referenceUrl": "https://www.gzns.gov.cn/nszgh/xxdt/jcjs/202606/t20260625_404569.html",
+        "referenceLabel": "南沙区总工会 · 晒莨场现场"
+      }
+    ]
+  },
+  {
+    "name": "月季公园",
+    "district": "南沙区",
+    "address": "明珠湾大桥北岸桥下 · 南沙滨海大道",
+    "tag": "水岸与湿地",
+    "style": "桥下结构、月季与江岸",
+    "light": "下午｜日落前",
+    "transit": "导航明珠湾大桥北岸滨海大道月季公园，步行接最近的开放滨水路段。",
+    "walk": "从公开滨海道进入，先走桥下绿地，再沿花带接观江的开敞空间。",
+    "sources": [
+      {
+        "label": "南方+ · 公园开放与现场照片",
+        "url": "https://static.nfnews.com/content/202607/06/c12597458.html?enterColumnId=76"
+      }
+    ],
+    "shots": [
+      {
+        "name": "明珠湾大桥北岸桥下",
+        "stand": "站开放园路一侧，让桥下结构和地面花带形成两层。",
+        "subject": "近处月季、桥墩、水边开敞面，光线随桥体遮阴变化。",
+        "frame": "手机 1× 低机位近花，另取一张横幅交代桥下空间。",
+        "light": "下午｜日落前",
+        "referenceUrl": "https://static.nfnews.com/content/202607/06/c12597458.html?enterColumnId=76",
+        "referenceLabel": "南方+ · 公园现场"
+      }
+    ]
+  }
+]
