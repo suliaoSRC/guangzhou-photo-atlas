@@ -112,8 +112,8 @@
         "url": "https://www.lw.gov.cn/yshj/sdpt/betswq/lswh/content/post_9061058.html"
       },
       {
-        "label": "维基共享资源 · 旧站照片",
-        "url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Shiweitang_Zhan_2024-12-30_15.03.55.jpg"
+        "label": "Tim Wu · 石围塘铁路站入口实拍",
+        "url": "https://commons.wikimedia.org/wiki/File:Entrance,_Shiweitang_Railway_Station_20250323.jpg"
       },
       {
         "label": "维基共享资源 · 石围塘火车站图库",
@@ -124,21 +124,21 @@
         "url": "https://www.lw.gov.cn/zzzs/jddt/content/post_10791841.html"
       }
     ],
-    "referenceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Shiweitang_Zhan_2024-12-30_15.03.55.jpg",
-    "referenceLabel": "维基共享资源 · 旧站照片",
+    "referenceUrl": "https://commons.wikimedia.org/wiki/File:Entrance,_Shiweitang_Railway_Station_20250323.jpg",
+    "referenceLabel": "Tim Wu · 石围塘铁路站入口实拍",
     "shots": [
       {
-        "name": "站屋临街正立面",
-        "stand": "牌坊、围栏或门禁外的公共道路上，选能看见旧站屋的宽处",
-        "subject": "旧站屋、屋檐、站名标识",
-        "frame": "35mm 横幅收站屋，50mm 留下站名。如果前面有围栏，把它作为低前景。",
+        "name": "铁路站入口街面",
+        "stand": "在石围塘车站旧入口的门禁外，从获准通行的街面看向站名门楣",
+        "subject": "入口门楣、金色站名与门柱",
+        "frame": "用 24–35mm 横拍交代两侧门柱与树影，用 50mm 取金色站名。入口有车辆出入时留出通道。",
         "light": "阴天日上午",
-        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Shiweitang_Zhan_2024-12-30_15.03.55.jpg",
-        "referenceLabel": "维基共享资源 · 旧站照片",
-        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Shiweitang_Zhan_2024-12-30_15.03.55.jpg",
-        "caption": "石围塘旧站实拍 · 2024年12月，参观边界以现场为准",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Entrance,_Shiweitang_Railway_Station_20250323.jpg",
+        "referenceLabel": "Tim Wu · 石围塘铁路站入口实拍",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Entrance,_Shiweitang_Railway_Station_20250323.jpg",
+        "caption": "石围塘铁路站入口 · 2025年3月",
         "evidenceLevel": "同场景参考",
-        "evidence": "此图可核对旧站屋外观，实拍以管理边界为准。"
+        "evidence": "2025 年实拍可核对铁路站的金字门楣和门柱，现场开放以管理边界为准。"
       },
       {
         "name": "石围塘路街巷入口",
@@ -174,7 +174,8 @@
         "evidence": "原图库可对照建筑细部。"
       }
     ],
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Shiweitang_Zhan_2024-12-30_15.03.55.jpg"
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Entrance,_Shiweitang_Railway_Station_20250323.jpg",
+    "caption": "石围塘铁路站入口 · 2025年3月"
   },
   {
     "name": "花地湾站",

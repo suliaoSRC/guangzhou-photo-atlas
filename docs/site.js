@@ -7,7 +7,7 @@ const state = {...initialFilters, view:'grid'};
 const pageSize = 24;
 const places = new Map();
 const routes = new Map();
-let atlas, sortedPlaces, districtOptions, tagOptions, lightOptions, heroPlace;
+let atlas, sortedPlaces, districtOptions, tagOptions, lightOptions;
 let activePhotos = [];
 let openPhotoIndex = 0;
 let photoTouchX;
@@ -78,25 +78,25 @@ function fallback(shotOrPlace, isShot) {
     (links.some(Boolean)?'<p>'+links.filter(Boolean).join('　·　')+'</p>':'')+
     (isShot && shotOrPlace.subject ? '<p>可拍画面 · '+esc(shotOrPlace.subject)+'</p>' : '')+'</div>';
 }
-function chooseHero(list) {
-  const names = ['海心沙','花城广场','猎德大桥','海心桥','琶醍','海珠桥','珠江新城','沙面','广东省博物馆','陈家祠','广州塔'];
-  const photoPlaces=list.filter(p=>asset(placeImage(p)?.src));
-  return names.map(name=>photoPlaces.find(p=>p.name===name)).find(Boolean) ||
-    names.map(name=>photoPlaces.find(p=>p.name.includes(name))).find(Boolean) || photoPlaces[0];
-}
 function hero() {
-  const photo=placeImage(heroPlace);
-  const source = photo && [esc(photo.author),extLink(photo.licenseUrl,photo.license || '许可') || esc(photo.license),extLink(photo.page,'照片原页')].filter(Boolean).join(' · ');
-  return '<section class="hero">'+(photo?'<img class="hero-image" src="'+attr(asset(photo.large || photo.src))+'" alt="'+attr(photo.caption || heroPlace.name)+'" fetchpriority="high">':'')+
-    '<div class="hero-shade"></div><div class="hero-inner"><span class="overline">Guangzhou · Photo Atlas</span><h1>广州摄影图鉴</h1>'+
-    '<p>从一张实拍出发，找到站位、光线和到达方式。</p><div class="hero-foot"><div class="hero-actions">'+
-    '<a class="button primary" href="#explore">探索机位</a><a class="button ghost" href="?view=routes" data-nav="routes">查看串游路线</a></div>'+
-    (photo?'<div class="hero-credit"><span>'+anchor('place',heroPlace.id,heroPlace.name)+'</span><span>'+source+'</span></div>':'')+'</div></div></section>';
+  const source = extLink('https://commons.wikimedia.org/wiki/File:Pearl_River_Guangzhou.jpg','Azwari Nugraha')+
+    ' · '+extLink('https://creativecommons.org/licenses/by/2.0/','CC BY 2.0')+' · 缩放与裁切';
+  return '<section class="hero" aria-labelledby="hero-title"><div class="hero-inner">'+
+    '<figure class="hero-film"><img class="hero-image" src="./media/pearl-river-night-960.webp" '+
+    'srcset="./media/pearl-river-night-560.webp 560w, ./media/pearl-river-night-960.webp 960w, ./media/pearl-river-night-1600.webp 1600w" '+
+    'sizes="(max-width: 650px) 100vw, (max-width: 1500px) 72vw, 1130px" '+
+    'width="960" height="638" alt="夜色中的珠江、广州塔和沿江天际线" fetchpriority="high">'+
+    '<figcaption class="hero-credit"><strong>珠江夜景</strong><span>'+source+'</span></figcaption></figure>'+
+    '<div class="hero-copy"><h1 id="hero-title"><span>广州</span><span>摄影图鉴</span></h1>'+
+    '<p>查实拍、找机位，规划广州摄影路线。</p><div class="hero-actions">'+
+    '<a class="button primary" href="#explore">探索拍摄机位</a><a class="button ghost" href="?view=routes" data-nav="routes">查看串游路线</a></div>'+
+    '</div></div></section>';
 }
 function stats() {
   const c=atlas.counts || {};
-  const items=[[c.places ?? places.size,'个地点'],[c.shots ?? atlas.places.reduce((n,p)=>n+shotCount(p),0),'个机位'],[routes.size,'条串游路线']];
-  return '<div class="stats"><div class="stats-inner">'+items.map(([n,label])=>'<span class="stat"><b>'+esc(n)+'</b>'+label+'</span>').join('')+'</div></div>';
+  const items=[[c.places ?? places.size,'摄影地点'],[c.shots ?? atlas.places.reduce((n,p)=>n+shotCount(p),0),'拍摄机位'],[routes.size,'串游路线']];
+  const format=new Intl.NumberFormat('zh-CN');
+  return '<div class="stats"><dl class="stats-inner">'+items.map(([n,label])=>'<div class="stat"><dt>'+esc(label)+'</dt><dd>'+esc(format.format(n))+'</dd></div>').join('')+'</dl></div>';
 }
 function cardVisual(p, cls='card-visual') {
   const photo=placeImage(p);
@@ -358,7 +358,7 @@ async function init() {
     sortedPlaces=[...atlas.places].sort((a,b)=>(Number(Boolean(placeImage(b)))-Number(Boolean(placeImage(a)))) || (Number(b.quality==='详查')-Number(a.quality==='详查')));
     districtOptions=unique(atlas.places.map(p=>p.district));tagOptions=unique(atlas.places.flatMap(p=>tags(p.tag)));
     lightOptions=lightGroups.map(([name])=>name).filter(name=>atlas.places.some(p=>p._lights.includes(name)));
-    heroPlace=chooseHero(sortedPlaces);render();
+    render();
     if (location.hash) requestAnimationFrame(scrollToAnchor);
   } catch {
     main.innerHTML='<section class="startup"><h1>图鉴资料暂时未能加载</h1><p>可以刷新网页重试，或先<a class="quiet-link" href="./guangzhou-photo-atlas.xlsx" download>下载完整表格</a>。</p></section>';
