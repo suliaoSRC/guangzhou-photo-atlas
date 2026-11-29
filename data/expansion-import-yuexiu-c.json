@@ -1,0 +1,474 @@
+[
+  {
+    "name": "广州云道（越秀至麓湖段）",
+    "district": "越秀区",
+    "address": "越秀公园、花果山与麓湖公园之间的公开步行道",
+    "style": "线性构图、树冠、生活纪实、城市林海",
+    "transit": "可从地铁2号线越秀公园站或5号线小北站接公开入口。出发前看公园公布的云道出入口及开放时间。",
+    "light": "上午｜下午｜阴天",
+    "walk": "越秀公园侧公开入口 → 花果山一带 → 麓湖段 → 麓湖公园。",
+    "intro": "越秀云道不同于山湖平地小径。架空路面可以从更高的位置看树冠，也能取坡道、桥和林间交界。从越秀往麓湖是伴着地形走的一条摄影散步线。",
+    "access": "可从地铁2号线越秀公园站或5号线小北站接公开入口。出发前看公园公布的云道出入口及开放时间。",
+    "visit": "选择越秀公园一侧开始，按导视接花果山段和麓湖段。一路看楼梯、护栏和树影，遇封闭改为走普通公众道路。留半日可与麓湖公园连接。",
+    "practical": "各段可能分别管理。夜景照明、闸口和入口开放以园方为准。下雨地面湿滑，桥路较窄时行人优先。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "13"
+      },
+      {
+        "source": "Kimi",
+        "rowid": "GZ217"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀区政府 · 云道线路与景观",
+        "url": "https://www.yuexiu.gov.cn/zjyx/yxjd/bgjq/content/post_8687197.html"
+      },
+      {
+        "label": "广州园林局 · 越秀公园至白云山通行说明",
+        "url": "https://lyylj.gz.gov.cn/zmhd/cjwt/gyjq/content/post_8655270.html"
+      },
+      {
+        "label": "麓湖公园 · 云道夜景原文和实拍",
+        "url": "https://www.baiyunshan.com.cn/lhgy/jqdt/202312/d8eb25c108a54cff9e27e59907bcaaef.shtml"
+      }
+    ],
+    "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/bgjq/content/post_8687197.html",
+    "referenceLabel": "越秀区政府 · 云道线路与景观",
+    "shots": [
+      {
+        "name": "越秀公园侧云道起路",
+        "stand": "在越秀公园对应云道指引处，从开放起路的较宽侧边停留。",
+        "subject": "步道抬离地面和周围坡地林木。",
+        "frame": "横图保留路面和一位上行行人。",
+        "light": "上午或阴天。",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/bgjq/content/post_8687197.html",
+        "referenceLabel": "越秀区政府 · 云道线路与景观",
+        "evidenceLevel": "同场景参考",
+        "evidence": "官方云道图文确认起线与景观，可对照导览。"
+      },
+      {
+        "name": "花果山侧步道过渡",
+        "stand": "到花果山一带正式开放的衔接段，在步道较宽处向前看。",
+        "subject": "城市设施、树冠与弧形路径。",
+        "frame": "1×竖图让两侧栏杆向远处收。",
+        "light": "白天侧光。",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/bgjq/content/post_8687197.html",
+        "basisLabel": "越秀区政府 · 云道线路与景观",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "树冠转弯内侧",
+        "stand": "在靠近麓湖的公众栈道弯段，于护栏内侧观察前后树冠。",
+        "subject": "林冠间的高架步面，能拍一组行走背影。",
+        "frame": "用1×预设方向然后等人经过，桥窄处不久留。",
+        "light": "上午。",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/bgjq/content/post_8687197.html",
+        "referenceLabel": "越秀区政府 · 云道线路与景观",
+        "evidenceLevel": "同场景参考",
+        "evidence": "官方图文展示云道与山林关系。"
+      },
+      {
+        "name": "麓湖段灯带旁",
+        "stand": "沿麓湖段确认当天可通行的亮灯路段，从公共转角短暂停留。",
+        "subject": "轻微发光的栏杆、深色树冠、步道延伸。",
+        "frame": "手机手持夜景，避免过曝灯带。",
+        "light": "蓝调，须当晚开放。",
+        "referenceUrl": "https://www.baiyunshan.com.cn/lhgy/jqdt/202312/d8eb25c108a54cff9e27e59907bcaaef.shtml",
+        "referenceLabel": "麓湖公园 · 云道夜景原文和实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "麓湖公园发布有照明实拍。"
+      },
+      {
+        "name": "云道向公园下接处",
+        "stand": "只在开放坡道或阶梯底部一旁站定，向较高步面回拍。",
+        "subject": "林下的步梯和布置层次，与架空视角互补。",
+        "frame": "竖幅让阶梯占下半部，拍完回归通行线。",
+        "light": "下午或阴天。",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/bgjq/content/post_8687197.html",
+        "basisLabel": "越秀区政府 · 云道线路与景观",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "扉美术馆",
+    "district": "越秀区",
+    "address": "农林下路5号亿达大厦G层",
+    "style": "社区艺术、建筑改造、展览纪实",
+    "transit": "地铁1或6号线东山口站后步行沿农林下路至5号。按场馆预约页核对当期接待。",
+    "light": "上午｜下午｜阴天",
+    "walk": "农林下路门面 → G层入口 → 有接待的当期展览。",
+    "intro": "扉美术馆嵌在社区日常街道之中，适合把业态接口、街道与当期艺术陈设串成一组。来到这里更值得关注那些保留的日常边界，包括进入展览前后的光线变化。",
+    "access": "地铁1或6号线东山口站后步行沿农林下路至5号。按场馆预约页核对当期接待。",
+    "visit": "从临街入口辨认美术馆标识，先拍外部。开馆且接待时随提示入内，看介绍后再选展厅公共边缘或展陈细节。若没有开放，可以结束短程外景。",
+    "practical": "看预约页、当期展讯和现场告示再出发。艺术品、声音影像及个展可能限制拍照。保留其他参观者空间。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Kimi",
+        "rowid": "GZ263"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀文化馆公共服务 · 扉美术馆预约地址",
+        "url": "https://www.iwhyun.com/whg-wechat/pages/placeAppointment.html?id=72&userCode="
+      },
+      {
+        "label": "扉建筑 · 扉美术馆历次展览现场",
+        "url": "https://www.feiartecture.com/arts/300.html"
+      },
+      {
+        "label": "雅昌 · 扉美术馆2026年展览项目",
+        "url": "https://m-news.artron.net/news/20260613/n1577677.html"
+      }
+    ],
+    "referenceUrl": "https://www.feiartecture.com/arts/300.html",
+    "referenceLabel": "扉建筑 · 扉美术馆历次展览现场",
+    "shots": [
+      {
+        "name": "农林下路门面边",
+        "stand": "从农林下路人行道观察亿达大厦G层对应标识，站在入口人流之外。",
+        "subject": "馆名、底层社区空间和沿街步行。",
+        "frame": "用1×交代街道尺度，侧向避开通勤人的脸。",
+        "light": "白天。",
+        "basisUrl": "https://www.iwhyun.com/whg-wechat/pages/placeAppointment.html?id=72&userCode=",
+        "basisLabel": "越秀文化馆公共服务 · 扉美术馆预约地址",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "G层内部入口旁",
+        "stand": "预约获准入场后，从接待动线外侧看展厅入口的一段框景。",
+        "subject": "门口与当期展题共同交代去处。",
+        "frame": "手持中景保持竖向线条，优先读清门口规则。",
+        "light": "展期。",
+        "referenceUrl": "https://www.feiartecture.com/arts/300.html",
+        "referenceLabel": "扉建筑 · 扉美术馆历次展览现场",
+        "evidenceLevel": "同场景参考",
+        "evidence": "馆方往期展览现场图可参照入口和展陈气氛，不表示当期安排。"
+      },
+      {
+        "name": "当期展厅允许拍摄处",
+        "stand": "按当日展线到允许拍照的区域，选不挡路的房间边缘。",
+        "subject": "作品和周围空间之间的关系。",
+        "frame": "保持手持，留些地面让场景有尺度。",
+        "light": "展览室内。",
+        "referenceUrl": "https://m-news.artron.net/news/20260613/n1577677.html",
+        "referenceLabel": "雅昌 · 扉美术馆2026年展览项目",
+        "evidenceLevel": "同场景参考",
+        "evidence": "公开展讯及场景图用于了解展陈，展品随日期轮换。"
+      }
+    ]
+  },
+  {
+    "name": "简园",
+    "district": "越秀区",
+    "address": "培正路13号",
+    "style": "民国建筑、广式洋楼、围墙树影",
+    "transit": "地铁1或6号线东山口站后走向培正路，找13号门牌。",
+    "light": "上午｜下午｜阴天",
+    "walk": "东山口 → 培正路13号 → 培正路其他外观与街景。",
+    "intro": "简园是东山老洋楼中的独立历史建筑。弧形阳台、柱子和树影适合用一张完整立面加一张细节来交代。看完可以接着走同路的明园和春园。",
+    "access": "地铁1或6号线东山口站后走向培正路，找13号门牌。",
+    "visit": "先沿培正路把13号门牌认准，在公共路面确认树冠角度。若当天有公众开放再按入口安排进入，路过则从人行范围记录建筑和门边。",
+    "practical": "报道记载过去有开放活动，最新开放或展览需向馆方核对。住宅院墙和非公众区不进入。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "GPT",
+        "rowid": "GZ007"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀区政府 · 不可移动文物名录",
+        "url": "https://www.yuexiu.gov.cn/yxdt/rdzt/zdlyxxgk/shgysyjs/content/post_3523038.html"
+      },
+      {
+        "label": "新快报 · 简园开放报道与实景",
+        "url": "https://www.xkb.com.cn/articleDetail/84126"
+      },
+      {
+        "label": "南方网 · 简园历史与建筑",
+        "url": "https://culture.southcn.com/node_a36a429264/16d5c3c34b.shtml"
+      }
+    ],
+    "referenceUrl": "https://www.xkb.com.cn/articleDetail/84126",
+    "referenceLabel": "新快报 · 简园开放报道与实景",
+    "shots": [
+      {
+        "name": "13号门前街面",
+        "stand": "到培正路13号，停在公共一侧避开车辆，从可见处斜向取整体。",
+        "subject": "街墙内洋楼、阳台和培正路树影。",
+        "frame": "以2×轻压树枝，不拍入窗内。",
+        "light": "上午薄云或下午。",
+        "referenceUrl": "https://www.xkb.com.cn/articleDetail/84126",
+        "referenceLabel": "新快报 · 简园开放报道与实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道照片可核对简园外观。"
+      },
+      {
+        "name": "阳台斜向夹景",
+        "stand": "从13号一侧的街面沿门框方向找能望到上层阳台的空隙。",
+        "subject": "弧面、柱列与树冠由近至远叠进画面。",
+        "frame": "竖幅裁去电线交叉，身体保持在人行活动区。",
+        "light": "下午侧光。",
+        "basisUrl": "https://culture.southcn.com/node_a36a429264/16d5c3c34b.shtml",
+        "basisLabel": "南方网 · 简园历史与建筑",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "明园",
+    "district": "越秀区",
+    "address": "培正路12、14号的历史建筑",
+    "style": "民国红砖洋楼、街巷纪录与阳台细节",
+    "transit": "地铁东山口站后步行沿培正路找12、14号。院落入口依现场指示。",
+    "light": "上午｜下午｜阴天",
+    "walk": "培正路12号门牌 → 相邻14号 → 培正路离开。",
+    "intro": "明园是培正路的一组独立建筑。公开报道特别核对过文物本体在12、14号，周围打着明园名号的其他房屋不一定属于文保范围。适合沿街辨认两幢红砖楼的相邻关系。",
+    "access": "地铁东山口站后步行沿培正路找12、14号。院落入口依现场指示。",
+    "visit": "从培正路公共侧先找到正式门牌和文保标示。门牌外拍建筑的上部，再沿同一人行区域看相邻楼栋，不把住宅院内列作游线。",
+    "practical": "公共街面可观察，建筑或院落是否开放以现场为准。纠纷或维修相关区域只保留公众通行路径。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "GPT",
+        "rowid": "GZ008"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀区政府 · 文物名录",
+        "url": "https://www.yuexiu.gov.cn/yxdt/rdzt/zdlyxxgk/shgysyjs/content/post_3523038.html"
+      },
+      {
+        "label": "广州日报 · 明园保护范围实地核对",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/06/12/174288b754bd41ea9973317e76e47e90.html"
+      }
+    ],
+    "referenceUrl": "https://huacheng.gz-cmc.com/pages/2026/06/12/174288b754bd41ea9973317e76e47e90.html",
+    "referenceLabel": "广州日报 · 明园保护范围实地核对",
+    "shots": [
+      {
+        "name": "培正路12号沿街",
+        "stand": "在公开街侧朝实际12号门牌及可见上层拍。",
+        "subject": "民国红砖境况和培正道路幅。",
+        "frame": "用手机2×选更干净的角度，保留部分门牌便于辨认。",
+        "light": "薄阴白天。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2026/06/12/174288b754bd41ea9973317e76e47e90.html",
+        "referenceLabel": "广州日报 · 明园保护范围实地核对",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道实地核对明园文保范围和现状。"
+      },
+      {
+        "name": "14号邻侧看两楼关系",
+        "stand": "沿公众街面走到14号入口外的一侧，找两幢建筑可同时辨认的视线。",
+        "subject": "红砖体量与相邻院落的进退关系。",
+        "frame": "横幅让两屋顶分开，不借私门内院取景。",
+        "light": "白天侧光。",
+        "basisUrl": "https://www.yuexiu.gov.cn/yxdt/rdzt/zdlyxxgk/shgysyjs/content/post_3523038.html",
+        "basisLabel": "越秀区政府 · 文物名录",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "隅园",
+    "district": "越秀区",
+    "address": "寺贝通津42号",
+    "style": "广府旧宅外观、街巷与绿意",
+    "transit": "从东山口站后经附近公共街巷到寺贝通津，步行对照42号正式门牌。",
+    "light": "上午｜下午｜阴天",
+    "walk": "寺贝通津路口 → 42号外观 → 寺贝通津街巷。",
+    "intro": "寺贝通津的隅园是有独立门牌的东山洋楼。照片可沿公共街面先交代巷的尺度，再取院墙可见的旧建筑轮廓，走过附近小巷时注意与日常生活保持距离。",
+    "access": "从东山口站后经附近公共街巷到寺贝通津，步行对照42号正式门牌。",
+    "visit": "用寺贝通津作为路线线索，检查42号门牌与保护标识。先从宽处取巷中环境，再寻找公开路面可见的墙体或上部。保留足够时间接新河浦横路这一段。",
+    "practical": "以外观为主。院内开放及进入权限需要看现场公示，门窗里的人和物不要入镜。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "GPT",
+        "rowid": "GZ009"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广东省历史文化街区 · 东山片区保护规划",
+        "url": "https://www.yuexiu.gov.cn/attachment/7/7648/7648990/9812168.pdf"
+      },
+      {
+        "label": "广州市地名保护名录",
+        "url": "https://www.gz.gov.cn/hdjlpt/yjzj/api/attachments/view/c97c61e9b198202a0cd0bb40d5c9f21e"
+      }
+    ],
+    "shots": [
+      {
+        "name": "42号街侧斜立面",
+        "stand": "在寺贝通津42号公众巷侧拍门牌和可见建筑。",
+        "subject": "门牌、旧墙与庭园外围的树影。",
+        "frame": "先保证道路安全，再用1×或2×选局部。",
+        "light": "上午或薄阴。",
+        "basisUrl": "https://www.yuexiu.gov.cn/attachment/7/7648/7648990/9812168.pdf",
+        "basisLabel": "广东省历史文化街区 · 东山片区保护规划",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "巷口回望院墙",
+        "stand": "从42号相邻的公共巷段回望临巷院墙和上部屋檐。",
+        "subject": "较安静的东山巷道与洋楼轮廓。",
+        "frame": "用横幅保持两侧墙体走势，不向院里伸相机。",
+        "light": "下午。",
+        "basisUrl": "https://www.yuexiu.gov.cn/attachment/7/7648/7648990/9812168.pdf",
+        "basisLabel": "广东省历史文化街区 · 东山片区保护规划",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "盐运西社区",
+    "district": "越秀区",
+    "address": "教育路西侧，盐运西正街与相连街巷",
+    "style": "广府居住建筑、旧街巷、红砖细节",
+    "transit": "地铁1或2号线公园前站后按教育路与盐运西正街导航步行。",
+    "light": "上午｜下午｜阴天",
+    "walk": "教育路 → 盐运西正街 → 可通行的内巷 → 药洲遗址。",
+    "intro": "盐运西的特色是老城居住街巷的小尺度。正街目前仍可辨认红砖住宅、铁艺和阳台，走进一至三巷会转成更窄的民居。可以连药洲遗址拍一组社区和公共历史遗迹。",
+    "access": "地铁1或2号线公园前站后按教育路与盐运西正街导航步行。",
+    "visit": "先在教育路西侧找到正街路牌，沿公开正街看1、3、5号一带的立面细节。可走内巷时再拍石铺地和门窗，出后同路步行去药洲。",
+    "practical": "社区在日常生活，室内和住户院落不进入。遇旧改、雨后和狭巷人流大时从正街端拍。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Gemini",
+        "rowid": "GZ-240"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀区政府 · 盐运西建筑与保护构件",
+        "url": "https://www.yuexiu.gov.cn/attachment/7/7970/7970564/10681200.pdf"
+      },
+      {
+        "label": "南方网 · 盐运西历史、街巷与实拍",
+        "url": "https://culture.southcn.com/node_975ecf2c43/b53391b867.shtml"
+      }
+    ],
+    "referenceUrl": "https://culture.southcn.com/node_975ecf2c43/b53391b867.shtml",
+    "referenceLabel": "南方网 · 盐运西历史、街巷与实拍",
+    "shots": [
+      {
+        "name": "正街口回望教育路",
+        "stand": "在正街外口公开铺装可通一侧朝教育路方向。",
+        "subject": "支巷衔接主街的光影与人行。",
+        "frame": "先用1×取得两侧路墙，让人的尺度处在中段。",
+        "light": "上午。",
+        "referenceUrl": "https://culture.southcn.com/node_975ecf2c43/b53391b867.shtml",
+        "referenceLabel": "南方网 · 盐运西历史、街巷与实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "南方网图文可核对同街区。"
+      },
+      {
+        "name": "正街1、3、5号临街外墙",
+        "stand": "走到有正式门牌而不妨碍通行的一侧，斜拍窗栏。",
+        "subject": "清水砖、木窗和铁花栏杆。",
+        "frame": "用2×取少量特色构件，避免拍入住户窗内。",
+        "light": "斜侧光。",
+        "basisUrl": "https://www.yuexiu.gov.cn/attachment/7/7970/7970564/10681200.pdf",
+        "basisLabel": "越秀区政府 · 盐运西建筑与保护构件",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "内巷回看正街",
+        "stand": "沿可走的支巷停在巷口靠边一处，向正街光亮方向看。",
+        "subject": "明显的窄巷尺度，近处墙砖与旧铺地。",
+        "frame": "竖幅保通道前后深度，人多时只拍空镜。",
+        "light": "薄阴或早上。",
+        "referenceUrl": "https://culture.southcn.com/node_975ecf2c43/b53391b867.shtml",
+        "referenceLabel": "南方网 · 盐运西历史、街巷与实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "图文有社区连续街巷参考，具体巷口由现场选择。"
+      }
+    ]
+  },
+  {
+    "name": "五羊邨与寺右新马路",
+    "district": "越秀区",
+    "address": "地铁五羊邨站周边，寺右新马路及寺右一马路相连街段",
+    "style": "老广州生活、菜市和路边商铺、电影感街拍",
+    "transit": "地铁五羊邨站，换乘运营及实际出入口按广州地铁当天公告。出站循寺右新马路方向。",
+    "light": "上午｜下午｜阴天",
+    "walk": "五羊邨站 → 寺右新马路 → 寺右一马路 → 东山口方向可接游。",
+    "intro": "五羊邨的题材是街区日常。茶餐厅、饭档和居民通勤混在同一段街面。建议靠人行道拍环境与走路人物，结构上可先挑主街直轴，再转居民区的支路。",
+    "access": "地铁五羊邨站，换乘运营及实际出入口按广州地铁当天公告。出站循寺右新马路方向。",
+    "visit": "先从地铁站附近进寺右新马路，找公共人行路幅较完整的段落。再往寺右一马路向旧社区转。若想接红砖洋楼可往烟墩路一带继续走。",
+    "practical": "两条道路有车流，过街走人行通道。市场和商店拍照先问，居民角度避免对着窗口。施工围挡处按行人导向。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "35"
+      }
+    ],
+    "sources": [
+      {
+        "label": "南方+ · 电影取景的五羊邨与实地街景",
+        "url": "https://static.nfnews.com/content/202509/08/c11703975.html?enterColumnId=14"
+      },
+      {
+        "label": "原作者Citywalk · 寺右新马路至烟墩路",
+        "url": "https://www.youtube.com/watch?v=R14LWvk3_X4"
+      }
+    ],
+    "referenceUrl": "https://static.nfnews.com/content/202509/08/c11703975.html?enterColumnId=14",
+    "referenceLabel": "南方+ · 电影取景的五羊邨与实地街景",
+    "shots": [
+      {
+        "name": "站口外主路视线",
+        "stand": "按出站导向到寺右新马路公开人行处，取道路两边商铺。",
+        "subject": "大楼下的早餐铺、步行客与正在经营的街面。",
+        "frame": "人物作为尺度放中景，用2×缩去车道宽度。",
+        "light": "上午。",
+        "referenceUrl": "https://www.youtube.com/watch?v=R14LWvk3_X4",
+        "referenceLabel": "原作者Citywalk · 寺右新马路至烟墩路",
+        "evidenceLevel": "同场景参考",
+        "evidence": "原创步行影像可确认主街环境。"
+      },
+      {
+        "name": "寺右新马路人行边",
+        "stand": "走到主街远离车口的标准人行边，向沿街店门排列回看。",
+        "subject": "茶餐厅门面和旧住宅上层。",
+        "frame": "横图控制层次，阴天可保街面色彩，等单人经过。",
+        "light": "午后或阴天。",
+        "referenceUrl": "https://static.nfnews.com/content/202509/08/c11703975.html?enterColumnId=14",
+        "referenceLabel": "南方+ · 电影取景的五羊邨与实地街景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "南方+到访报道呈现五羊邨街景。"
+      },
+      {
+        "name": "寺右一马路的街角",
+        "stand": "从主路转到一马路衔接段，只在公共行走区域拍向社区内。",
+        "subject": "较安静的支路、商店和居住区过渡。",
+        "frame": "竖幅沿转角延伸墙面，不站车道中。",
+        "light": "下午。",
+        "basisUrl": "https://www.youtube.com/watch?v=R14LWvk3_X4",
+        "basisLabel": "原作者Citywalk · 寺右新马路至烟墩路",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  }
+]

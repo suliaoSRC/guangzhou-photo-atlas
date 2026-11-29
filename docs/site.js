@@ -119,7 +119,7 @@ function filtered() {
     (!state.light || p._lights.includes(state.light)) && words.every(w=>p._search.includes(w)) &&
     (state.coverage!=='详查' || p.quality==='详查') && (state.coverage!=='有实拍' || placeImage(p)) &&
     (state.coverage!=='有抖音或小红书原作' || p._hasSocialPost) &&
-    (!state.edition || Boolean(p.edition)) &&
+    (!state.edition || (state.edition==='附件补录' ? p.importBatch : p.edition && !p.importBatch)) &&
     (state.transport!=='已查地铁或电车' || /地铁|有轨电车|APM/.test(p.transit)));
   if (state.sort==='名称') list.sort((a,b)=>a.name.localeCompare(b.name,'zh-Hans-CN'));
   if (state.sort==='区域') list.sort((a,b)=>a.district.localeCompare(b.district,'zh-Hans-CN') || a.name.localeCompare(b.name,'zh-Hans-CN'));
@@ -144,6 +144,10 @@ function routeCard(r) {
 }
 function home() {
   const counts=atlas.counts || {};
+  const latestBatch=counts.importedPlaces?'附件补录':'本次新增';
+  const batchOptions=counts.importedPlaces?['附件补录','此前新增']:['本次新增'];
+  const latestPlaces=counts.importedPlaces || counts.expansionPlaces;
+  const latestShots=counts.importedPlaces ? counts.importedShots : counts.expansionShots;
   main.innerHTML=hero()+stats()+'<section class="content" id="explore"><div class="section-top"><div><span class="overline">Location index</span><h2>地点与机位</h2></div>'+
     '<a class="quiet-link" href="./guangzhou-photo-atlas.xlsx" download>下载 Excel</a></div><div class="filter-bar">'+
     '<label class="search-wrap"><span class="sr">搜索地点、机位或交通</span><input id="search" type="search" placeholder="搜索地点、机位或交通" value="'+attr(state.q)+'" autocomplete="off"></label>'+
@@ -151,11 +155,12 @@ function home() {
     '<label class="select-wrap"><span class="sr">按题材筛选</span><select data-filter="tag">'+opt(tagOptions,'全部题材',state.tag)+'</select></label>'+
     '<label class="select-wrap"><span class="sr">按光线筛选</span><select data-filter="light">'+opt(lightOptions,'全部光线',state.light)+'</select></label></div>'+
     '<div class="secondary-filters">'+
-    (counts.expansionPlaces?'<label class="select-wrap"><span class="sr">收录批次</span><select data-filter="edition">'+opt(['本次新增'],'全部批次',state.edition)+'</select></label>':'')+
+    (latestPlaces?'<label class="select-wrap"><span class="sr">收录批次</span><select data-filter="edition">'+opt(batchOptions,'全部批次',state.edition)+'</select></label>':'')+
     '<label class="select-wrap"><span class="sr">参考资料</span><select data-filter="coverage">'+opt(['有实拍','有抖音或小红书原作','详查'],'全部资料',state.coverage)+'</select></label>'+
     '<label class="select-wrap"><span class="sr">交通条件</span><select data-filter="transport">'+opt(['已查地铁或电车'],'全部交通',state.transport)+'</select></label>'+
     '<label class="select-wrap"><span class="sr">排序</span><select data-filter="sort">'+opt(['机位最多','名称','区域'],'默认排序',state.sort)+'</select></label></div>'+
-    '<p class="coverage-note">'+(counts.expansionPlaces?'<button class="edition-link" type="button" data-expansion aria-pressed="'+String(Boolean(state.edition))+'">查看本次新增 '+esc(counts.expansionPlaces)+' 处</button>，共 '+esc(counts.expansionShots)+' 个新机位。':'')+esc(counts.detailed||0)+' 处有详细机位资料，'+esc(counts.photos||0)+' 处可在站内看实拍。机位中 '+esc(counts.shotPhotos||0)+' 个可站内看图、'+esc(counts.originals||0)+' 个提供原始参考、'+esc(counts.missing||0)+' 个暂缺可核对实拍。</p>'+
+    '<p class="coverage-note">'+(latestPlaces?'<button class="edition-link" type="button" data-expansion="'+attr(latestBatch)+'" aria-pressed="'+String(state.edition===latestBatch)+'">查看'+esc(latestBatch)+' '+esc(latestPlaces)+' 处</button>，共 '+esc(latestShots)+' 个机位。':'')+
+    (counts.attachmentShots?'另为原有地点补充 '+esc(counts.attachmentShots)+' 个机位。':'')+esc(counts.detailed||0)+' 处有详细机位资料，'+esc(counts.photos||0)+' 处可在站内看实拍。机位中 '+esc(counts.shotPhotos||0)+' 个可站内看图、'+esc(counts.originals||0)+' 个提供原始参考、'+esc(counts.missing||0)+' 个暂缺可核对实拍。</p>'+
     '<div class="result-bar" id="result-bar"><p id="result-count" aria-live="polite"></p><div class="segmented" role="group" aria-label="浏览方式"><button type="button" data-layout="grid">图册</button><button type="button" data-layout="table">表格</button></div></div>'+
     '<div id="results"></div><div class="paging" id="paging"></div></section>'+
     (atlas.routes.length?'<section class="routes-preview"><div class="content"><div class="section-top"><div><span class="overline">Photo walks</span><h2>串游路线</h2></div><a class="quiet-link" href="?view=routes" data-nav="routes">查看全部</a></div><div class="route-grid">'+atlas.routes.slice(0,3).map(routeCard).join('')+'</div></div></section>':'');
@@ -245,7 +250,11 @@ function render(moved=false) {
   if (query.has('place')) {if (p) {placeDetail(p);title=p.name+' · 穗影';} else notFound();}
   else if (query.has('route')) {section='routes';if (r) {routeDetail(r);title=r.title+' · 穗影';} else notFound();}
   else if (query.get('view')==='routes') {section='routes';routesPage();title='串游路线 · 穗影';}
-  else {restoreSaved();home();}
+  else {
+    restoreSaved();
+    if (!history.state?.atlasFilters && query.get('batch')==='attachments' && atlas.counts?.importedPlaces) state.edition='附件补录';
+    home();
+  }
   document.title=title;
   document.querySelectorAll('.bar [data-nav]').forEach(a=>{if (a.dataset.nav===section) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');});
   if (moved) main.focus({preventScroll:true});
@@ -303,7 +312,8 @@ document.addEventListener('input',e=>{if(e.target.id==='search'){state.q=e.targe
 document.addEventListener('change',e=>{if(e.target.matches('[data-filter]')){
   state[e.target.dataset.filter]=e.target.value;
   state.page=1;
-  document.querySelector('[data-expansion]')?.setAttribute('aria-pressed',String(Boolean(state.edition)));
+  const batchButton=document.querySelector('[data-expansion]');
+  if(batchButton) batchButton.setAttribute('aria-pressed',String(state.edition===batchButton.dataset.expansion));
   paintResults();
 }});
 document.addEventListener('click',e=>{
@@ -315,10 +325,10 @@ document.addEventListener('click',e=>{
   else if(t.dataset.layout){state.view=t.dataset.layout;paintResults();}
   else if(t.dataset.page){state.page+=Number(t.dataset.page);paintResults();document.getElementById('result-bar').scrollIntoView({behavior:'instant'});}
   else if(t.hasAttribute('data-expansion')){
-    state.edition=state.edition?'':'本次新增';
+    state.edition=state.edition===t.dataset.expansion?'':t.dataset.expansion;
     state.page=1;
     document.querySelector('[data-filter="edition"]').value=state.edition;
-    t.setAttribute('aria-pressed',String(Boolean(state.edition)));
+    t.setAttribute('aria-pressed',String(state.edition===t.dataset.expansion));
     paintResults();
   }
   else if(t.hasAttribute('data-reset')){Object.assign(state,initialFilters);home();document.getElementById('explore').scrollIntoView();}

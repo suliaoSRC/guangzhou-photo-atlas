@@ -18,6 +18,7 @@ const photoLink = (photo, referenceUrl, referenceLabel) => photo
   : referenceUrl ? link(referenceUrl, referenceLabel || '打开原始参考') : '';
 const credit = photo => photo ? [photo.author, photo.license, photo.changes].filter(Boolean).join(' · ') : '';
 const urlFor = (kind, id) => site + '?' + kind + '=' + encodeURIComponent(id);
+const batch = (place, shot) => place.importBatch || shot?.importBatch ? '附件补录' : place.edition ? '此前新增' : '首版';
 const linkedCells = [];
 
 async function loadPhoto(file) {
@@ -97,13 +98,13 @@ async function addSheet({name, tableName, title, intro, headers, rows, widths, p
 const c = data.counts;
 const overview = await addSheet({
   name: '地点总表', tableName: 'GuangzhouPlaces', title: '穗影  /  广州摄影地点总表',
-  intro: `${c.places} 处地点 · 本次新增 ${c.expansionPlaces || 0} 处 · ${c.photos} 处有站内实拍。用表头筛选行政区、时段与收录批次。`,
+  intro: `${c.places} 处地点 · 附件补录 ${c.importedPlaces || 0} 处 · ${c.photos} 处有站内实拍。用表头筛选行政区、时段与收录批次。`,
   headers: ['实拍缩略图','地点','行政区','题材','建议光线','详细位置','适合风格','交通与抵达','游览顺序','已整理机位','资料进度','地图','网页攻略','原图','摄影者与许可','检索来源','收录批次','拍摄主题','入口与交通','详细游览动线','现场实用信息'],
   widths: [120,177,85,115,125,240,235,315,345,95,100,120,110,120,230,360,98,370,370,425,370],
   rows: data.places.map(p => [
     p.photo ? '' : p.referenceUrl ? '参考图见原始出处' : '暂无站内样片', p.name, p.district, p.tag, p.light, p.address, p.style, p.transit, p.walk,
     p.shots.length, p.quality, nav(p.nav), link(urlFor('place',p.id),'查看地点页'), photoLink(p.photo, p.referenceUrl, p.referenceLabel),
-    credit(p.photo), infoText(p.sources), p.edition ? '本次新增' : '首版', p.intro, p.access, p.visit, p.practical,
+    credit(p.photo), infoText(p.sources), batch(p), p.intro, p.access, p.visit, p.practical,
   ]),
   photoRows: data.places.map(p => p.photo),
 });
@@ -116,7 +117,7 @@ await addSheet({
   rows: shots.map(({place:p,shot:s,index}) => [
     s.photo ? '' : s.referenceUrl || s.photoPage ? '参考见原页' : '暂无可核对实拍',p.name,p.district,s.name,s.stand,s.subject,s.frame,s.light,
     nav(s.nav,s.navPrecision),link(urlFor('place',p.id)+'#shot-'+(index+1),'打开机位攻略'),photoLink(s.photo,s.referenceUrl || s.photoPage,s.referenceLabel),credit(s.photo),s.evidence,
-    s.referenceArticle || s.basisUrl ? link(s.referenceArticle || s.basisUrl,s.basisLabel || '阅读原文') : '',s.season,p.edition ? '本次新增' : '首版',
+    s.referenceArticle || s.basisUrl ? link(s.referenceArticle || s.basisUrl,s.basisLabel || '阅读原文') : '',s.season,batch(p,s),
   ]),
   photoRows: shots.map(({shot}) => shot.photo),
 });

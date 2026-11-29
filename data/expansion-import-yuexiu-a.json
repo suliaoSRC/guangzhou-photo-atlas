@@ -1,0 +1,756 @@
+[
+  {
+    "name": "二沙岛文立方",
+    "district": "越秀区",
+    "address": "二沙岛晴波路1号",
+    "style": "白色现代建筑、江景框景、几何人像",
+    "transit": "搭乘至星海音乐厅一带的公交，沿晴波路步行。也可从二沙岛上的公共步道导航到晴波路1号。",
+    "light": "上午｜下午｜阴天",
+    "walk": "晴波路街面 → 首层外廊 → 开放转角 → 朝江平台 → 星海音乐厅。",
+    "intro": "扉建筑把逐层环绕的外廊变成公共步行空间。地面上看整幢建筑，到了外廊就能用檐口把楼群、树和江面切成不同的画面。",
+    "access": "搭乘至星海音乐厅一带的公交，沿晴波路步行。也可从二沙岛上的公共步道导航到晴波路1号。",
+    "visit": "先在晴波路外侧记下大开口和楼梯位置，再从允许进入的外廊缓慢上行。先拍楼梯和拐弯，再找朝江的窗口与朝岛内的阴面。结束时沿地面步道去星海音乐厅。",
+    "practical": "大开口和连廊可能分段管理。拍摄前看物业标识，临江楼层未开放时从地面与首层拍仍可组成完整一组。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Kimi",
+        "rowid": "GZ210"
+      },
+      {
+        "source": "Qwen",
+        "rowid": "34"
+      }
+    ],
+    "sources": [
+      {
+        "label": "扉建筑 · 文立方项目实拍与平面",
+        "url": "https://www.archiposition.com/items/20190829031754"
+      },
+      {
+        "label": "扉建筑 · 外廊与建筑摄影",
+        "url": "https://www.archdaily.cn/cn/913046/er-sha-wen-li-fang-zuo-chui-zhi-de-jie-dao-mei-zhu-guan-fei-jian-zhu"
+      }
+    ],
+    "referenceUrl": "https://www.archiposition.com/items/20190829031754",
+    "referenceLabel": "扉建筑 · 文立方项目实拍与平面",
+    "shots": [
+      {
+        "name": "晴波路入口斜面",
+        "stand": "从晴波路公众人行道退开几步，朝建筑底层开敞立面拍。",
+        "subject": "白色外缘、楼层层次和一位入场行人。",
+        "frame": "横幅先校直立柱，等行人走进较明亮开口。",
+        "light": "阴天或下午。",
+        "referenceUrl": "https://www.archiposition.com/items/20190829031754",
+        "referenceLabel": "扉建筑 · 文立方项目实拍与平面",
+        "evidenceLevel": "同场景参考",
+        "evidence": "设计方实拍能核对建筑总体和开放边界，街面脚点按通行路线调整。"
+      },
+      {
+        "name": "首层架空外廊",
+        "stand": "进入允许通行的首层外廊，在外缘较宽的拐角停留。",
+        "subject": "近柱、檐下阴影和晴波路一侧树冠。",
+        "frame": "使用1×，把柱子留在画面一侧，帮助解释内外关系。",
+        "light": "晴天侧光。",
+        "referenceUrl": "https://www.archdaily.cn/cn/913046/er-sha-wen-li-fang-zuo-chui-zhi-de-jie-dao-mei-zhu-guan-fei-jian-zhu",
+        "referenceLabel": "扉建筑 · 外廊与建筑摄影",
+        "evidenceLevel": "同场景参考",
+        "evidence": "设计图录含首层空间。"
+      },
+      {
+        "name": "白色楼梯下脚",
+        "stand": "沿公众动线找连接外廊的白色楼梯，从首段侧前方拍向上方平台。",
+        "subject": "扶手和白色楼板形成两组斜线。",
+        "frame": "竖幅用楼梯把视线送到上方人物，遇人流即让开。",
+        "light": "日间。",
+        "referenceUrl": "https://www.archiposition.com/items/20190829031754",
+        "referenceLabel": "扉建筑 · 文立方项目实拍与平面",
+        "evidenceLevel": "同场景参考",
+        "evidence": "图录含外部楼梯与叠层外廊。"
+      },
+      {
+        "name": "弧形外廊转角",
+        "stand": "在已经开放的外廊转角从靠墙侧向远处拍。",
+        "subject": "白色水平线、灯影、沿廊行人。",
+        "frame": "手机2×收紧远端人物，不在过道中央反复摆姿。",
+        "light": "下午。",
+        "referenceUrl": "https://www.archiposition.com/items/20190829031754",
+        "referenceLabel": "扉建筑 · 文立方项目实拍与平面",
+        "evidenceLevel": "同场景参考",
+        "evidence": "扉建筑图录与外廊主题对应。"
+      },
+      {
+        "name": "朝江的建筑框景",
+        "stand": "从公开走廊找面向江一侧的大开口，在围栏内侧将城市装进白框。",
+        "subject": "珠江、树冠及天气好时的天际线。",
+        "frame": "不用全景拼接，先用1×保住框线，再等云影变柔。",
+        "light": "下午或开放到蓝调时。",
+        "referenceUrl": "https://www.archdaily.cn/cn/913046/er-sha-wen-li-fang-zuo-chui-zhi-de-jie-dao-mei-zhu-guan-fei-jian-zhu",
+        "referenceLabel": "扉建筑 · 外廊与建筑摄影",
+        "evidenceLevel": "同场景参考",
+        "evidence": "设计图录可对照窗口与珠江的关系。"
+      }
+    ]
+  },
+  {
+    "name": "惠吉西路与旧南海县社区",
+    "district": "越秀区",
+    "address": "中山六路的惠吉西、惠吉东与六榕路相邻街巷",
+    "style": "民国洋楼、广府街景、胶片散步",
+    "transit": "地铁1号线西门口站后步行，导航惠吉西路。往公园前方向离开也方便。",
+    "light": "上午｜下午｜阴天",
+    "walk": "中山六路 → 惠吉西路 → 大公报小广场 → 惠吉东路 → 六榕路。",
+    "intro": "惠吉东西两条老街适合慢走。中山六路的骑楼很热闹，拐进去就变成较静的洋楼、窗花和小广场。街坊还在这里生活，适合用环境纪实交代这些建筑如今怎么使用。",
+    "access": "地铁1号线西门口站后步行，导航惠吉西路。往公园前方向离开也方便。",
+    "visit": "先找惠吉西入口的社区标识，再顺街看红砖院墙，经过《大公报》小广场后转到惠吉东。最后走六榕路方向，从公共街面拍一段新旧店铺一起入画的街景。",
+    "practical": "公共道路可逛，店铺内和庭院要问许可。建议轻装，避开居民晾晒、进出和过路车辆。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Kimi",
+        "rowid": "GZ205"
+      },
+      {
+        "source": "Gemini",
+        "rowid": "GZ-016"
+      },
+      {
+        "source": "Gemini",
+        "rowid": "GZ-017"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广州日报 · 摄影者街区实地回访",
+        "url": "https://news.dayoo.com/guangzhou/202509/11/139995_54871663.htm"
+      },
+      {
+        "label": "广州市生态环境局 · 惠吉西、惠吉东街区",
+        "url": "https://sthjj.gz.gov.cn/mlzg/sfyb/mlxb/content/post_10696276.html"
+      },
+      {
+        "label": "广州城市更新相关报道 · 大公报广场",
+        "url": "https://www.gzcsgxxh.org.cn/page85.html?article_id=1558"
+      },
+      {
+        "label": "羊城晚报 · 惠吉东西多处街景",
+        "url": "https://ep.ycwb.com/epaper/klsh/html/2024-01/18/content_166_631514.htm"
+      }
+    ],
+    "referenceUrl": "https://news.dayoo.com/guangzhou/202509/11/139995_54871663.htm",
+    "referenceLabel": "广州日报 · 摄影者街区实地回访",
+    "shots": [
+      {
+        "name": "惠吉西路口",
+        "stand": "站在中山六路转惠吉西的公众路缘，向巷内取路牌与临街墙面。",
+        "subject": "旧南海县街区标识接一段车流街景。",
+        "frame": "用1×横幅让路口占画面下沿，红墙留足高度。",
+        "light": "上午。",
+        "referenceUrl": "https://news.dayoo.com/guangzhou/202509/11/139995_54871663.htm",
+        "referenceLabel": "广州日报 · 摄影者街区实地回访",
+        "evidenceLevel": "同场景参考",
+        "evidence": "记者实地回访含同段街景。"
+      },
+      {
+        "name": "惠吉西红砖洋楼外墙",
+        "stand": "沿街挑一段带青砖、红砖或灰塑交接的公开路面。",
+        "subject": "立面与窗栅的中西式反差。",
+        "frame": "用2×斜拍一两扇窗，注意画面不要窥入住宅。",
+        "light": "阴天。",
+        "referenceUrl": "https://ep.ycwb.com/epaper/klsh/html/2024-01/18/content_166_631514.htm",
+        "referenceLabel": "羊城晚报 · 惠吉东西多处街景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道展示同社区民国洋楼类型。"
+      },
+      {
+        "name": "《大公报》小广场",
+        "stand": "按社区导视找小广场，在铺装边缘面向文化展示墙。",
+        "subject": "旧报业故事与如今的休憩空间。",
+        "frame": "让墙面保持垂直，并给活动人群留出一点地面比例。",
+        "light": "上午或阴天。",
+        "referenceUrl": "https://www.gzcsgxxh.org.cn/page85.html?article_id=1558",
+        "referenceLabel": "广州城市更新相关报道 · 大公报广场",
+        "evidenceLevel": "同场景参考",
+        "evidence": "改造参与单位给出小广场及当地报业历史。"
+      },
+      {
+        "name": "惠吉东小店转角",
+        "stand": "从惠吉西穿到惠吉东，在开放街角观察一楼商铺与上部老楼。",
+        "subject": "店铺玻璃与旧楼门窗构成层叠街景。",
+        "frame": "用方形或窄横构图排掉远处招牌，等过路人走进光影。",
+        "light": "下午。",
+        "referenceUrl": "https://ep.ycwb.com/epaper/klsh/html/2024-01/18/content_166_631514.htm",
+        "referenceLabel": "羊城晚报 · 惠吉东西多处街景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "媒体图文为同街区商铺和洋楼环境参考。"
+      },
+      {
+        "name": "三家巷故事浮雕墙外",
+        "stand": "沿社区公共设施指示找到故事浮雕墙，从墙对面的公众边缘斜拍。",
+        "subject": "人物浮雕、青砖与周围居民空间。",
+        "frame": "斜光可突出纹理。人多时近拍墙面局部。",
+        "light": "下午侧光。",
+        "referenceUrl": "https://ep.ycwb.com/epaper/klsh/html/2024-01/18/content_166_631514.htm",
+        "referenceLabel": "羊城晚报 · 惠吉东西多处街景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道点名该浮雕墙，墙旁具体站位依现场人流。"
+      }
+    ]
+  },
+  {
+    "name": "广州英雄广场",
+    "district": "越秀区",
+    "address": "中山三路，广州起义烈士陵园南侧与广东省人民体育场之间",
+    "style": "城市纪实、广场轴线、雕塑与公共空间",
+    "transit": "地铁1号线烈士陵园站，按英雄广场及较场东路方向出站。",
+    "light": "上午｜下午｜阴天",
+    "walk": "烈士陵园侧入口 → 集散广场 → 群像区 → 较场东路林下空间。",
+    "intro": "英雄广场位于省体育场与烈士陵园之间。两端的城市轴线让空地、雕像和不同尺度的建筑连在一起。和邻近展馆或购物空间可以组合，但广场本身适合拍当下老城生活。",
+    "access": "地铁1号线烈士陵园站，按英雄广场及较场东路方向出站。",
+    "visit": "先在北端认烈士陵园入口，再沿广场外侧向南走到群像和省体育场连接方向。日间拍雕塑与空间，等光变软后往较场东路林下拍一张侧面。",
+    "practical": "仪式、赛事及管理期间服从现场开放和通行指引。过中山三路走人行通道。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Kimi",
+        "rowid": "GZ236"
+      }
+    ],
+    "sources": [
+      {
+        "label": "南方+ · 改造后省体、英雄广场与陵园",
+        "url": "https://static.nfnews.com/content/202511/13/c11907975.html"
+      },
+      {
+        "label": "越秀区建设工程公开评估 · 广场分区",
+        "url": "https://gf.gzggzy.cn/gz2/M00/41/E4/CsUnsma_IlmAFNFnARcB21aG63c705.pdf"
+      },
+      {
+        "label": "广州日报 · 较场东路与林下空间",
+        "url": "https://huacheng.gz-cmc.com/pages/2025/05/20/SF138527967c2f68ba4c4d4b70a34289.html"
+      }
+    ],
+    "referenceUrl": "https://static.nfnews.com/content/202511/13/c11907975.html",
+    "referenceLabel": "南方+ · 改造后省体、英雄广场与陵园",
+    "shots": [
+      {
+        "name": "北端向陵园",
+        "stand": "站在广场靠中山三路的开放铺装内，沿轴线向陵园方向取景。",
+        "subject": "陵园入口成为视线尽头，广场人流说明空间尺度。",
+        "frame": "使用1×抬高一点，给铺装线和入口留下明显纵深。",
+        "light": "上午。",
+        "referenceUrl": "https://static.nfnews.com/content/202511/13/c11907975.html",
+        "referenceLabel": "南方+ · 改造后省体、英雄广场与陵园",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道拍到改造后南北轴线。"
+      },
+      {
+        "name": "旗台侧边",
+        "stand": "循广场公开地面到集散区，避开旗台围线，侧看草坪与旗台。",
+        "subject": "草坪和标志性高竖线构成简单几何。",
+        "frame": "横图留长些地面。仪式或人多时从侧面拍环境。",
+        "light": "日间。",
+        "basisUrl": "https://gf.gzggzy.cn/gz2/M00/41/E4/CsUnsma_IlmAFNFnARcB21aG63c705.pdf",
+        "basisLabel": "越秀区建设工程公开评估 · 广场分区",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "群像外缘",
+        "stand": "在公开群像区的铺装边缘沿雕像顺序找角度。",
+        "subject": "起义人物群像、排布节奏与后方开放空间。",
+        "frame": "35毫米附近先拍全，再看侧向光斑。避免爬上基座。",
+        "light": "上午或阴天。",
+        "basisUrl": "https://gf.gzggzy.cn/gz2/M00/41/E4/CsUnsma_IlmAFNFnARcB21aG63c705.pdf",
+        "basisLabel": "越秀区建设工程公开评估 · 广场分区",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "较场东路林下平台",
+        "stand": "从广场东边沿较场东路找开放的树下休憩段，站在铺装台阶侧。",
+        "subject": "树列、阳光、社区活动交织的城市生活。",
+        "frame": "等单人走进树影，避开影响坐凳和出入口。",
+        "light": "下午，夜间以现场灯光为准。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/05/20/SF138527967c2f68ba4c4d4b70a34289.html",
+        "referenceLabel": "广州日报 · 较场东路与林下空间",
+        "evidenceLevel": "同场景参考",
+        "evidence": "广州日报记录了该林下空间改造与影像参考。"
+      },
+      {
+        "name": "南端连通平台",
+        "stand": "从广场向广东省人民体育场方向走到公共连通平台，回看广场纵轴。",
+        "subject": "连接平台、写字楼轮廓和中轴线上较开阔的广场。",
+        "frame": "竖图让步行线路从画面下沿一直伸向北端。",
+        "light": "傍晚。",
+        "referenceUrl": "https://static.nfnews.com/content/202511/13/c11907975.html",
+        "referenceLabel": "南方+ · 改造后省体、英雄广场与陵园",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道确认南端视轴与连通平台。"
+      }
+    ]
+  },
+  {
+    "name": "杨匏安旧居陈列馆",
+    "district": "越秀区",
+    "address": "越华路116号，原杨家祠（泗儒书室）",
+    "style": "岭南祠堂、巷道纪实、革命史陈列",
+    "transit": "地铁1或2号线公园前站F口后沿越华路步行。公交可找越华路站。",
+    "light": "上午｜下午｜阴天",
+    "walk": "越华路 → 巷口 → 杨家祠门前 → 祠内公共参观线路。",
+    "intro": "馆舍藏在越华路街巷中，原本是杨氏家祠。由狭窄巷道进入祠堂的空间变化很好拍。参观重点是杨匏安生平史料与广式祠堂，适合慢拍环境和有说明牌的局部。",
+    "access": "地铁1或2号线公园前站F口后沿越华路步行。公交可找越华路站。",
+    "visit": "在巷口先看门牌和建筑前缘，过门槛后循陈列顺序走。经过公共天井时看院落和屋檐的关系，到展示空间后先读展签，再拍允许摄影的内容。",
+    "practical": "常规指引为周二至周日9:00–17:30，17:00停止进场，周一一般闭馆。到访前复核馆方最新公告。室内按展签和工作人员安排拍摄。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Kimi",
+        "rowid": "GZ237"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀区政府 · 场馆与到访指引",
+        "url": "https://www.yuexiu.gov.cn/zjyx/yxjd/gzjdgms/content/post_8657733.html"
+      },
+      {
+        "label": "广州城市管理局 · 杨匏安旧居参观图文",
+        "url": "https://cg.gz.gov.cn/zhzx/sjyw/content/post_10052940.html"
+      },
+      {
+        "label": "荔湾区政府 · 现场参观实拍",
+        "url": "https://www.lw.gov.cn/zzzs/jddt/content/post_9681554.html"
+      }
+    ],
+    "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/gzjdgms/content/post_8657733.html",
+    "referenceLabel": "越秀区政府 · 场馆与到访指引",
+    "shots": [
+      {
+        "name": "巷口望向杨家祠",
+        "stand": "在越华路的116号巷口公开一侧站定，朝里面压缩墙面和祠堂门。",
+        "subject": "巷道前景和祠堂远景之间的开合。",
+        "frame": "手机2×保住窄巷尺度，等参观队伍通过。",
+        "light": "上午。",
+        "referenceUrl": "https://cg.gz.gov.cn/zhzx/sjyw/content/post_10052940.html",
+        "referenceLabel": "广州城市管理局 · 杨匏安旧居参观图文",
+        "evidenceLevel": "同场景参考",
+        "evidence": "现场报道确认旧居位于越华路巷道。"
+      },
+      {
+        "name": "杨家祠门前",
+        "stand": "走到进馆门前的公共铺装，不影响入口队列，从斜对角拍外门。",
+        "subject": "旧门匾、砖墙和明暗门槛。",
+        "frame": "同时收一段墙根，观察屋檐和日光边缘。",
+        "light": "上午或薄阴。",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/gzjdgms/content/post_8657733.html",
+        "referenceLabel": "越秀区政府 · 场馆与到访指引",
+        "evidenceLevel": "同场景参考",
+        "evidence": "场馆图文可核对旧祠门面。"
+      },
+      {
+        "name": "内侧庭院看檐口",
+        "stand": "入馆后随公共参观动线找到天井，在能停留的位置仰看檐线。",
+        "subject": "屋檐切出天空，从而读到原祠堂形制。",
+        "frame": "用1×竖构图，关注砖墙和亮天的曝光差。",
+        "light": "白天。",
+        "referenceUrl": "https://www.lw.gov.cn/zzzs/jddt/content/post_9681554.html",
+        "referenceLabel": "荔湾区政府 · 现场参观实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "参观图文可核对馆内建筑环境，精确地面角度依现场。"
+      },
+      {
+        "name": "基本陈列入口",
+        "stand": "循“华南明灯”陈列标识走，在允许拍照的路段取展题和参观前景。",
+        "subject": "标题、展柜或历史图片组成纪实线索。",
+        "frame": "手机手持控高光，展签禁拍处只参观。",
+        "light": "开放时段。",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/gzjdgms/content/post_8657733.html",
+        "referenceLabel": "越秀区政府 · 场馆与到访指引",
+        "evidenceLevel": "同场景参考",
+        "evidence": "官方资料确认常设陈列和参观要求。"
+      }
+    ]
+  },
+  {
+    "name": "289艺术PARK",
+    "district": "越秀区",
+    "address": "越秀区广州大道中289号，旧报业印刷设施改造区",
+    "style": "工业印刷遗迹、彩玻璃、涂鸦与街头",
+    "transit": "地铁五羊邨或杨箕一带出站后按地图步行或接公交。沿广州大道中导航289艺术PARK。",
+    "light": "上午｜下午｜阴天",
+    "walk": "门口 → 新闻主题景墙 → 印刷厂公共区 → 旋梯或彩色廊道 → 地面街区。",
+    "intro": "艺术园沿用印报厂房和新闻业叙事，其相邻楼栋在运营。喜欢低饱和工业风就优先拍旧车间和水泥楼梯，喜欢颜色可找彩玻璃、集装箱和有开放公告的屋顶。",
+    "access": "地铁五羊邨或杨箕一带出站后按地图步行或接公交。沿广州大道中导航289艺术PARK。",
+    "visit": "先从广州大道中公共入口走园内户外动线，找新闻景墙、旧设施及集装箱。旋梯和玻璃走廊按园区可到达情况安排，天台花园需要事先核对是否开放。",
+    "practical": "同园区兼有办公、展览和商业。进入楼栋、屋顶儿童同行及商用设备请按日常物业管理，必要时改拍地面。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Kimi",
+        "rowid": "GZ326"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广州市社科院 · 园区结构及取景点",
+        "url": "https://www.gzass.gd.cn/whzc/wenhuasheshi/wenhuachangguan/415.html"
+      },
+      {
+        "label": "越秀区政府 · 289艺术PARK",
+        "url": "https://www.yuexiu.gov.cn/tzyx/ycwl/cydt/content/post_9754583.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "印报车间外面",
+        "stand": "沿公众标示走到旧印报车间，停在外侧开放通道朝厂房与器件拍。",
+        "subject": "高厂房、水泥结构和印刷历史留下的设备。",
+        "frame": "把人放在靠边亮处，让厂房尺度保留；设备旁按标识行走。",
+        "light": "阴天或下午。",
+        "basisUrl": "https://www.gzass.gd.cn/whzc/wenhuasheshi/wenhuachangguan/415.html",
+        "basisLabel": "广州市社科院 · 园区结构及取景点",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "黑色旋转楼梯",
+        "stand": "从获准进入的楼段找黑色中空旋梯，站在开放层的平面转角。",
+        "subject": "旋梯骨架与上下深色轮廓。",
+        "frame": "从栏内试竖幅，保留一圈结构和较亮背景。",
+        "light": "白天室内。",
+        "basisUrl": "https://www.gzass.gd.cn/whzc/wenhuasheshi/wenhuachangguan/415.html",
+        "basisLabel": "广州市社科院 · 园区结构及取景点",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "彩虹玻璃幕墙廊道",
+        "stand": "进入允许到访的侧廊，在玻璃和墙面之间的过道边取景。",
+        "subject": "彩玻璃投落的颜色叠在厂房质地上。",
+        "frame": "先判断有无直射光。镜头贴近墙面时保留竖线，遇人流让行。",
+        "light": "晴天下午。",
+        "basisUrl": "https://www.gzass.gd.cn/whzc/wenhuasheshi/wenhuachangguan/415.html",
+        "basisLabel": "广州市社科院 · 园区结构及取景点",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "集装箱涂鸦街区",
+        "stand": "在地面潮流区沿公开步行线，从涂鸦侧墙对面取构图。",
+        "subject": "彩色箱体与公共立面。",
+        "frame": "一张横幅拍完整箱体，一张竖幅让人物站在色块交界。",
+        "light": "阴天或午后。",
+        "basisUrl": "https://www.gzass.gd.cn/whzc/wenhuasheshi/wenhuachangguan/415.html",
+        "basisLabel": "广州市社科院 · 园区结构及取景点",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "新闻主题浮雕景墙",
+        "stand": "在新闻主题景墙外的公共路面，找横向延展较长的侧边。",
+        "subject": "新闻行业图案和粗糙墙体的局部。",
+        "frame": "横图保重复节奏，手机2×拍一两处有明显主题的浮雕。",
+        "light": "白天侧光。",
+        "basisUrl": "https://www.gzass.gd.cn/whzc/wenhuasheshi/wenhuachangguan/415.html",
+        "basisLabel": "广州市社科院 · 园区结构及取景点",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "天台仙人掌花园",
+        "stand": "只有确认开放时才由公共楼梯或电梯上天台，在种植区外的公开过道取景。",
+        "subject": "仙人掌形态、屋顶与远楼形成旱生植栽的城市画面。",
+        "frame": "用1×拍完整空间，遇强反差把亮天稍降曝光。",
+        "light": "下午，需先确认开放。",
+        "basisUrl": "https://www.gzass.gd.cn/whzc/wenhuasheshi/wenhuachangguan/415.html",
+        "basisLabel": "广州市社科院 · 园区结构及取景点",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "流花展贸中心（广交会流花路旧址）",
+    "district": "越秀区",
+    "address": "流花路117号，全址含原中苏友好大厦建筑",
+    "style": "现代建筑史、轴线、旧展馆和商业街拍",
+    "transit": "地铁2号线越秀公园站邻近，按流花路117号导向进入开放商业区。",
+    "light": "上午｜下午｜阴天",
+    "walk": "流花路 → 主入口 → 5号馆周边 → 开放商场与广场。",
+    "intro": "这里保留了流花路广交会场馆建筑群。城投资料把中苏友好大厦旧址对应到5号馆。街面入口、历史馆舍、商业广场与不同时期的造型能组成一条有变化的照片序列。",
+    "access": "地铁2号线越秀公园站邻近，按流花路117号导向进入开放商业区。",
+    "visit": "从主入口核对场馆分布，先拍外立面和编号。走向5号馆公共外缘，沿至少一条可走的商业通道回到主街。临展现场灯景可在入口确认开放后再补拍。",
+    "practical": "部分区块有展会、办公或招商作业。旧图中的彩色灯光、旋梯和展陈先向管理方确认，遇关闭时从公开街面取景。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Kimi",
+        "rowid": "GZ357"
+      },
+      {
+        "source": "Kimi",
+        "rowid": "GZ358"
+      },
+      {
+        "source": "Qwen",
+        "rowid": "42"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广州城投 · 流花展贸中心和5号馆",
+        "url": "https://www.gzci.net/groupbusiness/info.aspx?itemid=129&lcid=7"
+      },
+      {
+        "label": "场馆官网 · 开放商业设施",
+        "url": "https://www.liuhua117.com/"
+      },
+      {
+        "label": "城投商管 · 原广交会流花展馆现况",
+        "url": "https://www.gzccic.com/detail/1680.html"
+      }
+    ],
+    "referenceUrl": "https://www.gzci.net/groupbusiness/info.aspx?itemid=129&lcid=7",
+    "referenceLabel": "广州城投 · 流花展贸中心和5号馆",
+    "shots": [
+      {
+        "name": "流花路主入口边",
+        "stand": "从流花路人行道上站在不影响进场的一侧，朝出入口的标牌取景。",
+        "subject": "场馆整体与连续道路界面。",
+        "frame": "用横图交代两个相邻建筑体量。",
+        "light": "薄云白天。",
+        "referenceUrl": "https://www.gzci.net/groupbusiness/info.aspx?itemid=129&lcid=7",
+        "referenceLabel": "广州城投 · 流花展贸中心和5号馆",
+        "evidenceLevel": "同场景参考",
+        "evidence": "城投页面实景可对照场馆外观。"
+      },
+      {
+        "name": "5号馆外立面斜角",
+        "stand": "看馆号找到5号馆，在允许接近的外侧广场斜看展馆边缘。",
+        "subject": "原中苏友好大厦旧址的立面形制。",
+        "frame": "先拍全再用中焦选局部，避开施工围挡。",
+        "light": "下午。",
+        "referenceUrl": "https://www.gzci.net/groupbusiness/info.aspx?itemid=129&lcid=7",
+        "referenceLabel": "广州城投 · 流花展贸中心和5号馆",
+        "evidenceLevel": "同场景参考",
+        "evidence": "城投明确对应5号馆及历史建筑身份。"
+      },
+      {
+        "name": "展馆公共入口一侧",
+        "stand": "到当天对公众开放的馆口一侧，面向入口和流动人群。",
+        "subject": "现代场馆活动和保留下来的建筑线条。",
+        "frame": "手机1×控制门洞垂直；内部能否拍看活动规则。",
+        "light": "活动开放日。",
+        "basisUrl": "https://www.liuhua117.com/",
+        "basisLabel": "场馆官网 · 开放商业设施",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "报到处周边",
+        "stand": "循官方公布的原来宾报到处线索，在开放商街外侧找相符门脸。",
+        "subject": "原场馆服务空间与如今的商旅街区同框。",
+        "frame": "用2×压住临时招贴，维持拍摄区域的公共通行。",
+        "light": "日间。",
+        "basisUrl": "https://www.gzccic.com/detail/1680.html",
+        "basisLabel": "城投商管 · 原广交会流花展馆现况",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "公开广场回望展馆",
+        "stand": "从商业广场人行区域回望主楼，保留地面和周边现代立面的对比。",
+        "subject": "建筑群串联，大小体量和人流形成街景。",
+        "frame": "从广场边角找同向铺装线，等待明暗分层。",
+        "light": "下午或蓝调。",
+        "referenceUrl": "https://www.liuhua117.com/",
+        "referenceLabel": "场馆官网 · 开放商业设施",
+        "evidenceLevel": "同场景参考",
+        "evidence": "场馆图文可观察商业空间与馆群环境。"
+      }
+    ]
+  },
+  {
+    "name": "广州发展公园",
+    "district": "越秀区",
+    "address": "二沙岛中部大通路、烟雨路片区",
+    "style": "草地野餐照、树荫、家庭纪实与公共艺术",
+    "transit": "公交星海音乐厅（二沙岛中医院）站后走往二沙岛中部，或在岛内导航广州发展公园。",
+    "light": "上午｜下午｜阴天",
+    "walk": "大通路入口 → 草坪 → 林荫园道 → 花廊与雕塑 → 烟雨路。",
+    "intro": "广州发展公园由岛内中央三幅绿地整合，开敞草坪和疏林之间有多段转换。适合拍双人或家庭自然活动，也适合把雕塑、花廊和散步者放进同一组园林照片。",
+    "access": "公交星海音乐厅（二沙岛中医院）站后走往二沙岛中部，或在岛内导航广州发展公园。",
+    "visit": "从大通路一侧进入，先拍草坪到疏林的视野变化，再跟园内通道找到花廊与雕塑。时间充裕可向烟雨路一侧离园，接星海音乐厅附近。",
+    "practical": "各区域对帐篷、天幕和商业器材的限制可能变化。轻装在日常园路取景，大片草坪养护期间遵照围栏和告示。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "GPT",
+        "rowid": "GZ044"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀区政府 · 广州发展公园导览与实景四图",
+        "url": "https://www.yuexiu.gov.cn/zjyx/yxjd/csgy/content/post_8686803.html"
+      },
+      {
+        "label": "广州园林局 · 公园天幕管理答复",
+        "url": "https://lyylj.gz.gov.cn/zmhd/cjwt/yllh/content/post_9250160.html"
+      }
+    ],
+    "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/csgy/content/post_8686803.html",
+    "referenceLabel": "越秀区政府 · 广州发展公园导览与实景四图",
+    "shots": [
+      {
+        "name": "大通路草坪入口",
+        "stand": "在从大通路进入的开放园路边，朝草坪中央方向取景。",
+        "subject": "树冠和宽阔草地形成适合活动照的大留白。",
+        "frame": "横图拍出草地形状，人物走到明暗交界即可。",
+        "light": "下午。",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/csgy/content/post_8686803.html",
+        "referenceLabel": "越秀区政府 · 广州发展公园导览与实景四图",
+        "evidenceLevel": "同场景参考",
+        "evidence": "区政府实景四图可核对公园草坪环境。"
+      },
+      {
+        "name": "草坡侧缘",
+        "stand": "沿开阔草坪一段缓坡的外围路，面向坡顶与天空。",
+        "subject": "高低起伏呈现草地的深度，人物可沿园路跑过。",
+        "frame": "用1×略低拍。人物尽量远一点留出绿地。",
+        "light": "清晨或下午。",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/csgy/content/post_8686803.html",
+        "referenceLabel": "越秀区政府 · 广州发展公园导览与实景四图",
+        "evidenceLevel": "同场景参考",
+        "evidence": "同园环境参考，坡缘取景现场选择。"
+      },
+      {
+        "name": "花廊开口",
+        "stand": "循园路找花廊，在开口处侧站，沿廊内向外拍。",
+        "subject": "景观廊及两侧植物形成自然框。",
+        "frame": "竖幅把柱列伸到边缘，避免贴太近。",
+        "light": "阴天或侧光。",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/csgy/content/post_8686803.html",
+        "basisLabel": "越秀区政府 · 广州发展公园导览与实景四图",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "疏林园道转弯",
+        "stand": "站在树林间可停留的路口，向小径远端取树影与路面。",
+        "subject": "曲线步道、斑驳草地与行人。",
+        "frame": "手机2×收树列间隙，曝光优先保路面亮斑。",
+        "light": "上午。",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/csgy/content/post_8686803.html",
+        "referenceLabel": "越秀区政府 · 广州发展公园导览与实景四图",
+        "evidenceLevel": "同场景参考",
+        "evidence": "官方图组可对照树荫与园道场景。"
+      },
+      {
+        "name": "开放雕塑边",
+        "stand": "循公共步道找雕塑陈设，在离作品一步以外允许停留的边线取景。",
+        "subject": "人、雕塑与公园树林同框。",
+        "frame": "横图在侧面找形体干净的角度，不触碰作品。",
+        "light": "阴天。",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/csgy/content/post_8686803.html",
+        "basisLabel": "越秀区政府 · 广州发展公园导览与实景四图",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "广九铁路纪念园",
+    "district": "越秀区",
+    "address": "大沙头二马路6号一带",
+    "style": "铁路工业、老广州、青绿车厢复古照片",
+    "transit": "地铁6号线东湖站出站，导航广九铁路纪念园。也可从沿江东路大沙头码头步行过去。",
+    "light": "上午｜下午｜阴天",
+    "walk": "地面入口 → 蒸汽机车头 → 车厢侧面 → 展示线路与纪念资料 → 大沙头江岸。",
+    "intro": "大沙头旧铁路沿线留下静态展示的蒸汽机车、车厢和样轨。适合把机车讲成照片里的主体，再从前后细节交代广州和香港之间曾经的铁路联系。它与沿江的大沙头游船码头有不同主题，步行可以连游。",
+    "access": "地铁6号线东湖站出站，导航广九铁路纪念园。也可从沿江东路大沙头码头步行过去。",
+    "visit": "进园先从机车头一侧拍整车，再沿允许通行的车厢外侧走。留意园区铁路记忆标识、公共铁轨展示段和绿皮车窗，离园后再想要不要接江边夕景。",
+    "practical": "纪念园展示轨道和车厢以现场边界为准。封闭车辆不进入，靠近陈设先看标识。展陈可因修缮而调整。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Gemini",
+        "rowid": "GZ-242"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀区政府 · 广九铁路纪念园活化与实景",
+        "url": "https://www.yuexiu.gov.cn/yxdt/yxkx/content/post_10961010.html"
+      },
+      {
+        "label": "广州国家档案馆 · 两段轨道与建设6501",
+        "url": "https://www.gzdaj.gov.cn/byzl/zlbd/content/post_269893.html"
+      },
+      {
+        "label": "旅客实拍 · 机车复古角度",
+        "url": "https://my.trip.com/moments/detail/guangzhou-152-119863194?locale=zh-MY"
+      }
+    ],
+    "referenceUrl": "https://www.yuexiu.gov.cn/yxdt/yxkx/content/post_10961010.html",
+    "referenceLabel": "越秀区政府 · 广九铁路纪念园活化与实景",
+    "shots": [
+      {
+        "name": "建设6501机车头",
+        "stand": "在机车前方的允许停留地面向机车头略低机位拍，不走进封闭展区。",
+        "subject": "深色蒸汽机车的圆形车头与车辆标识。",
+        "frame": "用1×近侧斜拍，适当留出车轮，避开大面积天空。",
+        "light": "阴天或上午。",
+        "referenceUrl": "https://my.trip.com/moments/detail/guangzhou-152-119863194?locale=zh-MY",
+        "referenceLabel": "旅客实拍 · 机车复古角度",
+        "evidenceLevel": "同场景参考",
+        "evidence": "旅客照片能核对机车头及相近低角度。"
+      },
+      {
+        "name": "绿皮车厢一侧",
+        "stand": "沿展示线走到车厢公开侧面，在人行区域回看列窗。",
+        "subject": "深绿车皮、相同间隔的车窗和园景。",
+        "frame": "横幅以窗格作节奏，尝试让单个行人出现在一侧。",
+        "light": "柔和下午。",
+        "referenceUrl": "https://www.yuexiu.gov.cn/yxdt/yxkx/content/post_10961010.html",
+        "referenceLabel": "越秀区政府 · 广九铁路纪念园活化与实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "公开图文含车厢展示，可核对实景。"
+      },
+      {
+        "name": "车头连接位置外侧",
+        "stand": "从机车与第一节车厢连接一段的公开通道侧找角度。",
+        "subject": "轴、轮组、车钩和车身交接，适合器物细节。",
+        "frame": "用2×避免靠近运行来往区域，这里只拍陈列物的开放一侧。",
+        "light": "阴天。",
+        "basisUrl": "https://www.gzdaj.gov.cn/byzl/zlbd/content/post_269893.html",
+        "basisLabel": "广州国家档案馆 · 两段轨道与建设6501",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "静态铁轨展示线",
+        "stand": "在允许步行的展示线边沿轨迹对焦远处，不越过围挡。",
+        "subject": "铁轨收向车辆方向，适合给铁路组照开篇。",
+        "frame": "把两线保在画面内呈清楚透视，手机1×即可。",
+        "light": "上午或下午弱侧光。",
+        "referenceUrl": "https://www.gzdaj.gov.cn/byzl/zlbd/content/post_269893.html",
+        "referenceLabel": "广州国家档案馆 · 两段轨道与建设6501",
+        "evidenceLevel": "同场景参考",
+        "evidence": "档案馆确认园内两段保存轨道。"
+      },
+      {
+        "name": "铁路记忆展板边",
+        "stand": "在园内公开说明与历史展示之一的边缘，面向带可读文字和林间背景的位置。",
+        "subject": "历史线索与现实公园同框，补足整组叙事。",
+        "frame": "中焦在人物与展牌之间留距离。只保留需要的标题与纹理。",
+        "light": "白天。",
+        "basisUrl": "https://www.yuexiu.gov.cn/yxdt/yxkx/content/post_10961010.html",
+        "basisLabel": "越秀区政府 · 广九铁路纪念园活化与实景",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  }
+]

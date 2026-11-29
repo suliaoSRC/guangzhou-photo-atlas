@@ -1,0 +1,995 @@
+[
+  {
+    "placeId": "bai-yun-bai-yun-shan",
+    "sources": [
+      {
+        "label": "中国广州发布图辑 · 找“山洞机位”，高法特、何止拥有摄",
+        "url": "https://static.nfnews.com/content/202602/23/c12185666.html?enterColumnId=6349"
+      },
+      {
+        "label": "市林业园林局 · 山顶广场",
+        "url": "https://lyylj.gz.gov.cn/stly/gyjq/bysfjmsq/jqtp/content/post_10006174.html"
+      },
+      {
+        "label": "鸣春谷官方照片 · 白云晚望",
+        "url": "https://www.baiyunshan.com.cn/mcgjq/jqtp/201004/334af70337c84f00a1a22ede43e59880.shtml"
+      },
+      {
+        "label": "鸣春谷官方照片 · 天然鸟笼",
+        "url": "https://www.baiyunshan.com.cn/mcgjq/jqtp/200911/904f674020b540d89aecc449e7fe9bbd.shtml"
+      },
+      {
+        "label": "鸣春谷官方照片 · 鸟园正门",
+        "url": "https://www.baiyunshan.com.cn/mcgjq/jqtp/200911/654d4b2653c948449a48282e72d18f07.shtml"
+      },
+      {
+        "label": "鸣春谷官方照片 · 虎字石刻",
+        "url": "https://www.baiyunshan.com.cn/mcgjq/jqtp/201605/99d240b8fe494d8c9c06665efa393fa9.shtml"
+      },
+      {
+        "label": "鸣春谷官方照片 · 古牌坊",
+        "url": "https://www.baiyunshan.com.cn/mcgjq/jqtp/201004/7d32d78fbcea4120aaf9889495dd9aef.shtml"
+      },
+      {
+        "label": "鸣春谷官方照片 · 偏殿走廊",
+        "url": "https://www.baiyunshan.com.cn/mcgjq/jqtp/200911/1688d962ca9b4a7b8ffb7f3a9d11e7d8.shtml"
+      },
+      {
+        "label": "市林业园林局摄影专题 ·《坝上风光》",
+        "url": "https://lyylj.gz.gov.cn/zhzx/tpxw/content/post_8575816.html"
+      },
+      {
+        "label": "慢下脚步呼吸新鲜空气，感受鸟语花香——明珠楼游览区 - 明珠楼景区子站",
+        "url": "https://www.baiyunshan.com.cn/mzljq/jqdt/201904/dd5fdf63e96542e9825f5a6986ef68fa.shtml"
+      }
+    ],
+    "shots": [
+      {
+        "name": "九龙泉上方碑林石洞",
+        "stand": "从广州碑林允许通行的洞口内侧向市区看，沿台阶和标示线路到达。",
+        "subject": "九龙泉上方碑林石洞",
+        "frame": "用两侧突出的石头框出珠江新城天际线，先对远处建筑测光，让岩石保持剪影。",
+        "light": "晴天日落前到，蓝调时城市开始亮灯。",
+        "mapName": "白云山",
+        "basisUrl": "https://static.nfnews.com/content/202602/23/c12185666.html?enterColumnId=6349",
+        "evidence": "原图文明确说明拍摄位置和这一视角。",
+        "referenceUrl": "https://static.nfnews.com/content/202602/23/c12185666.html?enterColumnId=6349",
+        "referenceLabel": "中国广州发布图辑 · 找“山洞机位”，高法特、何止拥有摄",
+        "referenceType": "同机位实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-160"
+          }
+        ]
+      },
+      {
+        "name": "濂泉门半山观景台",
+        "stand": "由濂泉门登开放石阶，抵达昔日蹦极场旁的开放平台，在栏内面向城区。",
+        "subject": "濂泉门半山观景台",
+        "frame": "横幅拍城区全景，再用中焦取广州塔及珠江新城高楼。蓝调初起时将地面留暗。",
+        "light": "日落前抵达，同一角度可连续拍晚霞和初夜。",
+        "mapName": "白云山",
+        "basisUrl": "https://static.nfnews.com/content/202602/23/c12185666.html?enterColumnId=6349",
+        "evidence": "原图文明确说明拍摄位置和这一视角。",
+        "referenceUrl": "https://static.nfnews.com/content/202602/23/c12185666.html?enterColumnId=6349",
+        "referenceLabel": "中国广州发布图辑 · 找“爱乐之城”，高法特、何止拥有摄",
+        "referenceType": "同机位实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-169"
+          }
+        ]
+      },
+      {
+        "name": "摩星岭观光扶梯上行段",
+        "stand": "按游线搭乘向上的观光扶梯，站稳，从乘坐位置朝前拍。",
+        "subject": "摩星岭观光扶梯上行段",
+        "frame": "扶手自然汇聚向上，使前方山脊下沉，夕阳留在扶梯上方。不在扶梯出口逗留。",
+        "light": "晴朗傍晚，依当天运营时间乘坐。",
+        "mapName": "白云山",
+        "basisUrl": "https://static.nfnews.com/content/202602/23/c12185666.html?enterColumnId=6349",
+        "evidence": "原图文明确说明拍摄位置和这一视角。",
+        "referenceUrl": "https://static.nfnews.com/content/202602/23/c12185666.html?enterColumnId=6349",
+        "referenceLabel": "中国广州发布图辑 · 找“落日云梯”，尘埃photo摄",
+        "referenceType": "同机位实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-159"
+          }
+        ]
+      },
+      {
+        "name": "山顶广场远城",
+        "stand": "站在山顶广场有防护的开放望城一边。",
+        "subject": "山顶广场远城",
+        "frame": "让近坡树冠与远城各占一层，长焦裁取明暗交界处。",
+        "light": "雨后能见度好的傍晚。",
+        "mapName": "白云山",
+        "basisUrl": "https://lyylj.gz.gov.cn/stly/gyjq/bysfjmsq/jqtp/content/post_10006174.html",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://lyylj.gz.gov.cn/stly/gyjq/bysfjmsq/jqtp/content/post_10006174.html",
+        "referenceLabel": "市林业园林局 · 山顶广场",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-162"
+          }
+        ]
+      },
+      {
+        "name": "白云晚望",
+        "stand": "沿鸣春谷景区指示到白云晚望，在观景线内寻找无遮挡处。",
+        "subject": "白云晚望",
+        "frame": "保留山缘，远处城市亮度降低时再略提高曝光。",
+        "light": "日落后至天空仍带蓝色的短时间。",
+        "mapName": "白云山",
+        "basisUrl": "https://www.baiyunshan.com.cn/mcgjq/jqtp/201004/334af70337c84f00a1a22ede43e59880.shtml",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://www.baiyunshan.com.cn/mcgjq/jqtp/201004/334af70337c84f00a1a22ede43e59880.shtml",
+        "referenceLabel": "鸣春谷官方照片 · 白云晚望",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-162"
+          }
+        ]
+      },
+      {
+        "name": "鸣春谷天然鸟笼",
+        "stand": "到天南第一峰旁的鸣春谷鸟园，沿开放观鸟通道望向罩网。",
+        "subject": "鸣春谷天然鸟笼",
+        "frame": "先拍罩网与林冠的巨大包围尺度，再换长焦从通道静候鸟落枝。",
+        "light": "上午林中有光、游人较少时。",
+        "mapName": "白云山",
+        "basisUrl": "https://www.baiyunshan.com.cn/mcgjq/jqtp/200911/904f674020b540d89aecc449e7fe9bbd.shtml",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://www.baiyunshan.com.cn/mcgjq/jqtp/200911/904f674020b540d89aecc449e7fe9bbd.shtml",
+        "referenceLabel": "鸣春谷官方照片 · 天然鸟笼",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-164"
+          }
+        ]
+      },
+      {
+        "name": "鸣春谷鸟园正门",
+        "stand": "在正门广场从通行线侧面向入口。",
+        "subject": "鸣春谷鸟园正门",
+        "frame": "保留门上文字和林冠，进园人物可以说明门的高度。",
+        "light": "上午高反差出现前。",
+        "mapName": "白云山",
+        "basisUrl": "https://www.baiyunshan.com.cn/mcgjq/jqtp/200911/654d4b2653c948449a48282e72d18f07.shtml",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://www.baiyunshan.com.cn/mcgjq/jqtp/200911/654d4b2653c948449a48282e72d18f07.shtml",
+        "referenceLabel": "鸣春谷官方照片 · 鸟园正门",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-164"
+          }
+        ]
+      },
+      {
+        "name": "能仁寺虎字石刻",
+        "stand": "按寺区导向来到虎字石刻前的开放步道，在石刻外侧停下。",
+        "subject": "能仁寺虎字石刻",
+        "frame": "镜头在石面左右轻移到不反光的角度，用石刻纹理作为画面边界。",
+        "light": "阴天或斜光，石面纹理更清楚。",
+        "mapName": "白云山",
+        "basisUrl": "https://www.baiyunshan.com.cn/mcgjq/jqtp/201605/99d240b8fe494d8c9c06665efa393fa9.shtml",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://www.baiyunshan.com.cn/mcgjq/jqtp/201605/99d240b8fe494d8c9c06665efa393fa9.shtml",
+        "referenceLabel": "鸣春谷官方照片 · 虎字石刻",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-168"
+          }
+        ]
+      },
+      {
+        "name": "能仁寺古牌坊",
+        "stand": "在古牌坊外侧开放道路上平视取景。",
+        "subject": "能仁寺古牌坊",
+        "frame": "拍全牌坊的上缘及柱脚，再选一根柱作前景框住游线。",
+        "light": "上午或阴天。",
+        "mapName": "白云山",
+        "basisUrl": "https://www.baiyunshan.com.cn/mcgjq/jqtp/201004/7d32d78fbcea4120aaf9889495dd9aef.shtml",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://www.baiyunshan.com.cn/mcgjq/jqtp/201004/7d32d78fbcea4120aaf9889495dd9aef.shtml",
+        "referenceLabel": "鸣春谷官方照片 · 古牌坊",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-168"
+          }
+        ]
+      },
+      {
+        "name": "能仁寺偏殿走廊",
+        "stand": "寺内准许拍摄时，从偏殿走廊端部沿柱列看。",
+        "subject": "能仁寺偏殿走廊",
+        "frame": "让近柱和远柱递减，避免向殿内礼佛者正面拍摄。",
+        "light": "明亮阴天或日间廊下柔光。",
+        "mapName": "白云山",
+        "basisUrl": "https://www.baiyunshan.com.cn/mcgjq/jqtp/200911/1688d962ca9b4a7b8ffb7f3a9d11e7d8.shtml",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://www.baiyunshan.com.cn/mcgjq/jqtp/200911/1688d962ca9b4a7b8ffb7f3a9d11e7d8.shtml",
+        "referenceLabel": "鸣春谷官方照片 · 偏殿走廊",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-168"
+          }
+        ]
+      },
+      {
+        "name": "黄婆洞水库坝上树影",
+        "stand": "沿明珠楼景区的公共游道到水库坝边，在游客一侧停步。",
+        "subject": "黄婆洞水库坝上树影",
+        "frame": "以岸上树影作前景，横幅留出一整段水面及对岸林线。",
+        "light": "初秋上午侧光，冬季则关注水边杉树变色。",
+        "mapName": "白云山",
+        "basisUrl": "https://lyylj.gz.gov.cn/zhzx/tpxw/content/post_8575816.html",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://lyylj.gz.gov.cn/zhzx/tpxw/content/post_8575816.html",
+        "referenceLabel": "市林业园林局摄影专题 ·《坝上风光》",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-166"
+          }
+        ]
+      },
+      {
+        "name": "翠竹园竹林步道",
+        "stand": "在明珠楼景区翠竹园内的开放竹林步道行走。",
+        "subject": "翠竹园竹林步道",
+        "frame": "借前后竹干的间隔框住人行道，减弱天空在画面里的面积。",
+        "light": "薄云上午或雨后散射光。",
+        "mapName": "白云山",
+        "basisUrl": "https://www.baiyunshan.com.cn/mzljq/jqdt/201904/dd5fdf63e96542e9825f5a6986ef68fa.shtml",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-167"
+          }
+        ]
+      },
+      {
+        "name": "桃花涧连理亭与曲水",
+        "stand": "沿桃花涧开放园路找连理亭，在临溪一侧取景。",
+        "subject": "桃花涧连理亭与曲水",
+        "frame": "让亭檐与开花枝条叠在一侧，另一侧留给转弯水线。",
+        "light": "桃花随当年天气，在冬末至早春查看花讯。",
+        "mapName": "白云山",
+        "basisUrl": "https://www.baiyunshan.com.cn/mzljq/jqdt/201904/dd5fdf63e96542e9825f5a6986ef68fa.shtml",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-165"
+          }
+        ]
+      },
+      {
+        "name": "桃花涧桃花源记碑",
+        "stand": "从碑刻外的园路正对碑面，避开人流停步。",
+        "subject": "桃花涧桃花源记碑",
+        "frame": "把字面与附近桃枝放在同一画面，收紧焦距可拍石刻笔画。",
+        "light": "阴天或上午柔光。",
+        "mapName": "白云山",
+        "basisUrl": "https://www.baiyunshan.com.cn/mzljq/jqdt/201904/dd5fdf63e96542e9825f5a6986ef68fa.shtml",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-165"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "bai-yun-yun-tai-hua-yuan",
+    "sources": [
+      {
+        "label": "园林设计报道 · 中轴梯级叠水",
+        "url": "https://huacheng.gz-cmc.com/pages/2025/07/11/SF141032108ddbe65e84d141acabcad3.html"
+      },
+      {
+        "label": "园方历年摄影 · 2000年玻璃温室、花钟和滟湖",
+        "url": "https://huacheng.gz-cmc.com/pages/2025/10/29/3f35733572494232be9d2a06eb808f99.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "云台花园飞瀑流彩中轴",
+        "stand": "站在入口轴线水阶下方的人行一侧，向喷水平台和滟湖方向看。",
+        "subject": "云台花园飞瀑流彩中轴",
+        "frame": "保留水阶两侧收束的边线，缩短曝光可拍清水滴。",
+        "light": "白天见水景时，夜间开园场次则可拍灯光。",
+        "mapName": "云台花园",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2025/07/11/SF141032108ddbe65e84d141acabcad3.html",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/07/11/SF141032108ddbe65e84d141acabcad3.html",
+        "referenceLabel": "园林设计报道 · 中轴梯级叠水",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-172"
+          }
+        ]
+      },
+      {
+        "name": "云台玻璃温室与滟湖",
+        "stand": "沿滟湖公众步道移到能把温室与湖同时收入的角度。",
+        "subject": "云台玻璃温室与滟湖",
+        "frame": "横拍温室轮廓和水面，避免近处栏杆压住建筑。",
+        "light": "平静的上午或薄云天气。",
+        "mapName": "云台花园",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2025/10/29/3f35733572494232be9d2a06eb808f99.html",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/10/29/3f35733572494232be9d2a06eb808f99.html",
+        "referenceLabel": "园方历年摄影 · 2000年玻璃温室、花钟和滟湖",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-171"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "hua-dou-lang-tou-gu-cun",
+    "sources": [
+      {
+        "label": "探访塱头古村 · 青云桥与村落环境",
+        "url": "https://www.sina.cn/news/detail/5318458955006023.html"
+      },
+      {
+        "label": "传统村落人文影像志 · 积墨楼灰塑实拍",
+        "url": "https://news.china.com.cn/2025-10/07/content_118112347.shtml"
+      },
+      {
+        "label": "旅游景区_塱头古村",
+        "url": "https://www.huadu.gov.cn/zjhd/lyjq/content/mpost_8532878.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "塱头青云桥",
+        "stand": "沿游客线路到村头青云桥，在桥头旁的人行空间停步。",
+        "subject": "塱头青云桥",
+        "frame": "用桥面作为进入水乡村落的线，背后荷塘与连排建筑作环境。",
+        "light": "清早或傍晚，荷季有花叶。",
+        "mapName": "塱头古村",
+        "basisUrl": "https://www.sina.cn/news/detail/5318458955006023.html",
+        "evidence": "原文有该地点实拍，未确认与建议的站位一致。",
+        "referenceUrl": "https://www.sina.cn/news/detail/5318458955006023.html",
+        "referenceLabel": "探访塱头古村 · 青云桥与村落环境",
+        "referenceType": "地点环境实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-180"
+          }
+        ]
+      },
+      {
+        "name": "塱东积墨楼灰塑",
+        "stand": "在积墨楼开放参观范围寻找可见灰塑的檐部。",
+        "subject": "塱东积墨楼灰塑",
+        "frame": "以中焦将几处连续纹样收入，稍侧视比正午直射更能表现起伏。",
+        "light": "阴天或上午斜光。",
+        "mapName": "塱头古村",
+        "basisUrl": "https://news.china.com.cn/2025-10/07/content_118112347.shtml",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://news.china.com.cn/2025-10/07/content_118112347.shtml",
+        "referenceLabel": "传统村落人文影像志 · 积墨楼灰塑实拍",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-181"
+          }
+        ]
+      },
+      {
+        "name": "升平人瑞牌坊",
+        "stand": "从村巷外正对牌坊，往侧边让出居民通行带。",
+        "subject": "升平人瑞牌坊",
+        "frame": "保持门柱垂直，等行人或自行车经过给出建筑比例。",
+        "light": "清早铺面尚未热闹时。",
+        "mapName": "塱头古村",
+        "basisUrl": "https://news.china.com.cn/2025-10/07/content_118112347.shtml",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://news.china.com.cn/2025-10/07/content_118112347.shtml",
+        "referenceLabel": "传统村落人文影像志 · 孩子骑车经过牌坊",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-182"
+          }
+        ]
+      },
+      {
+        "name": "塱西友兰公祠檐饰",
+        "stand": "在塱西社友兰公祠门前，自外部向上看。",
+        "subject": "塱西友兰公祠檐饰",
+        "frame": "先收入口和屋檐，再用长焦拍砖木石雕与灰塑衔接处。",
+        "light": "阴天或早晨侧光。",
+        "mapName": "塱头古村",
+        "basisUrl": "https://www.huadu.gov.cn/zjhd/lyjq/content/mpost_8532878.html",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Kimi",
+            "rowid": "GZ121"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "hua-dou-luo-chang-cun",
+    "sources": [
+      {
+        "label": "花都规划资料 · 花县人民政府洛场旧址正面实景",
+        "url": "https://ghzyj.gz.gov.cn/JGG/gzczjj/src/pdf/%E8%8A%B1%E9%83%BD%E5%8C%BA/%E8%8A%B1%E9%83%BD%E5%8C%BA%E8%8A%B1%E5%B1%B1%E9%95%87/%E8%8A%B1%E9%83%BD%E5%8C%BA%E8%8A%B1%E5%B1%B1%E9%95%87%E6%B4%9B%E5%9C%BA%E6%9D%91.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "花县人民政府洛场旧址正面",
+        "stand": "到洛场村红色文化传承中心所在地，从旧址正面公共通道拍。",
+        "subject": "花县人民政府洛场旧址正面",
+        "frame": "取建筑群对称面，前方若有行人可用于表达立面尺度。",
+        "light": "白天柔光，进馆前先核实开放。",
+        "mapName": "洛场村",
+        "basisUrl": "https://ghzyj.gz.gov.cn/JGG/gzczjj/src/pdf/%E8%8A%B1%E9%83%BD%E5%8C%BA/%E8%8A%B1%E9%83%BD%E5%8C%BA%E8%8A%B1%E5%B1%B1%E9%95%87/%E8%8A%B1%E9%83%BD%E5%8C%BA%E8%8A%B1%E5%B1%B1%E9%95%87%E6%B4%9B%E5%9C%BA%E6%9D%91.pdf",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://ghzyj.gz.gov.cn/JGG/gzczjj/src/pdf/%E8%8A%B1%E9%83%BD%E5%8C%BA/%E8%8A%B1%E9%83%BD%E5%8C%BA%E8%8A%B1%E5%B1%B1%E9%95%87/%E8%8A%B1%E9%83%BD%E5%8C%BA%E8%8A%B1%E5%B1%B1%E9%95%87%E6%B4%9B%E5%9C%BA%E6%9D%91.pdf",
+        "referenceLabel": "花都规划资料 · 花县人民政府洛场旧址正面实景",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Kimi",
+            "rowid": "GZ124"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "hua-dou-hua-dong-gang-tou-gu-cun",
+    "sources": [
+      {
+        "label": "花都古村图文 · 青山周平作品陋园内部",
+        "url": "https://huacheng.gz-cmc.com/pages/2024/10/30/68c5e73a90b34a03965bc0925dcf64ae.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "港头陋园院内",
+        "stand": "依园方开放安排进陋园，在获准参观的公共内院边缘。",
+        "subject": "港头陋园院内",
+        "frame": "让旧墙、改造后的边线和院内植物依次入画，勿进入客房。",
+        "light": "上午或阴天，墙面反差较小。",
+        "mapName": "花东港头古村",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2024/10/30/68c5e73a90b34a03965bc0925dcf64ae.html",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2024/10/30/68c5e73a90b34a03965bc0925dcf64ae.html",
+        "referenceLabel": "花都古村图文 · 青山周平作品陋园内部",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Kimi",
+            "rowid": "GZ125"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "hua-dou-tan-bu-cha-tang-cun",
+    "sources": [
+      {
+        "label": "花都古村图文 · 书塾街与洪圣古庙",
+        "url": "https://huacheng.gz-cmc.com/pages/2024/10/30/68c5e73a90b34a03965bc0925dcf64ae.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "茶塘书塾街与洪圣古庙",
+        "stand": "在茶塘村传统书塾沿街的公共路面朝古庙方向取景。",
+        "subject": "茶塘书塾街与洪圣古庙",
+        "frame": "用书室墙线把视线带到古庙屋脊，再补一张庙前立面。",
+        "light": "上午或树荫内。",
+        "mapName": "炭步茶塘村",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2024/10/30/68c5e73a90b34a03965bc0925dcf64ae.html",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2024/10/30/68c5e73a90b34a03965bc0925dcf64ae.html",
+        "referenceLabel": "花都古村图文 · 书塾街与洪圣古庙",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Kimi",
+            "rowid": "GZ127"
+          }
+        ]
+      },
+      {
+        "name": "足征里巷口",
+        "stand": "在茶塘村俗称财主佬巷的足征里入口外停步。",
+        "subject": "足征里巷口",
+        "frame": "让巷口明面框住青砖阴影，保留小段路面。",
+        "light": "薄云白昼，较易兼顾两端明暗。",
+        "mapName": "炭步茶塘村",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2024/10/30/68c5e73a90b34a03965bc0925dcf64ae.html",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Kimi",
+            "rowid": "GZ128"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "hua-dou-hua-dong-gao-xi-cun",
+    "sources": [
+      {
+        "label": "广东省历史文化名村广州市",
+        "url": "https://ghzyj.gz.gov.cn/attachment/7/7675/7675520/9896396.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "高溪献堂家塾旗杆夹石",
+        "stand": "在高溪村献堂家塾前开放的村巷，找夹石所在一侧。",
+        "subject": "高溪献堂家塾旗杆夹石",
+        "frame": "压低视线让夹石、门面有前后对照，以人眼常用焦段保留尺度。",
+        "light": "清晨或午后侧光。",
+        "mapName": "花东高溪村",
+        "basisUrl": "https://ghzyj.gz.gov.cn/attachment/7/7675/7675520/9896396.pdf",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Kimi",
+            "rowid": "GZ134"
+          }
+        ]
+      },
+      {
+        "name": "田心庄村口更楼",
+        "stand": "由田心庄东西两侧的可通行村口之一向内看。",
+        "subject": "田心庄村口更楼",
+        "frame": "收住塔楼竖向轮廓，低处留出与相邻民居的高差。",
+        "light": "上午柔光，天气通透时。",
+        "mapName": "花东高溪村",
+        "basisUrl": "https://ghzyj.gz.gov.cn/attachment/7/7675/7675520/9896396.pdf",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Kimi",
+            "rowid": "GZ132"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "hua-dou-jiu-long-hu-du-jia-qu",
+    "sources": [
+      {
+        "label": "建筑师项目照片 · 吴嗣铭，旧教堂内部空间",
+        "url": "https://www.archiposition.com/items/20240813015021"
+      },
+      {
+        "label": "建筑项目实拍 · 夏至等，半室外中庭",
+        "url": "https://www.mydesignplus.cn/Grass_detail.asp?ID=453"
+      },
+      {
+        "label": "创意广州取景指南 · 欧洲小镇街区",
+        "url": "https://www.gzass.gd.cn/whzc/wenhuajiaoliu/wenhualvyou/424.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "九龙湖旧教堂内部",
+        "stand": "预约或获准入场后从旧教堂地面层开放空间拍摄。",
+        "subject": "九龙湖旧教堂内部",
+        "frame": "让被打开的墙体和留空的顶部包住天空，采用竖幅并保持墙线平直。",
+        "light": "傍晚至蓝调，开放时段以内。",
+        "mapName": "九龙湖度假区",
+        "basisUrl": "https://www.archiposition.com/items/20240813015021",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://www.archiposition.com/items/20240813015021",
+        "referenceLabel": "建筑师项目照片 · 吴嗣铭，旧教堂内部空间",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-186"
+          }
+        ]
+      },
+      {
+        "name": "naive理想国半室外庭院",
+        "stand": "在书店与餐厅之间开放的半室外庭院靠一侧停步。",
+        "subject": "naive理想国半室外庭院",
+        "frame": "用上方挑空和攀援绿植串联不同楼层，用中焦拍室内外交界。",
+        "light": "上午或晴天进阴影区。",
+        "mapName": "九龙湖度假区",
+        "basisUrl": "https://www.mydesignplus.cn/Grass_detail.asp?ID=453",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://www.mydesignplus.cn/Grass_detail.asp?ID=453",
+        "referenceLabel": "建筑项目实拍 · 夏至等，半室外中庭",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-187"
+          }
+        ]
+      },
+      {
+        "name": "九龙湖欧洲小镇石板街",
+        "stand": "进入当日开放的小镇游客街，从石板路边向彩色坡顶楼群看。",
+        "subject": "九龙湖欧洲小镇石板街",
+        "frame": "让街道在斜角消失，露出钟楼后再拍一张局部。",
+        "light": "日间侧光或蓝调。",
+        "mapName": "九龙湖度假区",
+        "basisUrl": "https://www.gzass.gd.cn/whzc/wenhuajiaoliu/wenhualvyou/424.html",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://www.gzass.gd.cn/whzc/wenhuajiaoliu/wenhualvyou/424.html",
+        "referenceLabel": "创意广州取景指南 · 欧洲小镇街区",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-185"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "cong-hua-liu-xi-he-guo-jia-sen-lin-gong-yuan",
+    "sources": [
+      {
+        "label": "广州市林业和园林局网站",
+        "url": "https://lyylj.gz.gov.cn/stly/gyjq/lxhgjslgy/jdjs/content/post_9731606.html"
+      },
+      {
+        "label": "广州市林业和园林局网站",
+        "url": "https://lyylj.gz.gov.cn/stly/gyjq/lxhgjslgy/jdjs/content/post_8209803.html"
+      },
+      {
+        "label": "广州市林业和园林局网站",
+        "url": "https://lyylj.gz.gov.cn/stly/gyjq/lxhgjslgy/jdjs/content/post_7756275.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "三桠塘幽谷沿溪步道",
+        "stand": "从流溪河国家森林公园五指山景区进入三桠塘，沿开放步道找溪流转弯处。",
+        "subject": "三桠塘幽谷沿溪步道",
+        "frame": "以近岸石块和水线形成前后层次，在步道上降低相机即可。",
+        "light": "阴天或林下散射光，降雨封闭时改期。",
+        "mapName": "流溪河国家森林公园",
+        "basisUrl": "https://lyylj.gz.gov.cn/stly/gyjq/lxhgjslgy/jdjs/content/post_9731606.html",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-202"
+          }
+        ]
+      },
+      {
+        "name": "流溪香雪梅林",
+        "stand": "按当季开放的香雪赏梅线路，在种植区外游径游览。",
+        "subject": "流溪香雪梅林",
+        "frame": "用一个挂花的枝梢作前景，再把远坡较密的开花区化成白底。",
+        "light": "冬季花讯确认开花后，上午入园。",
+        "mapName": "流溪河国家森林公园",
+        "basisUrl": "https://lyylj.gz.gov.cn/stly/gyjq/lxhgjslgy/jdjs/content/post_8209803.html",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-202"
+          }
+        ]
+      },
+      {
+        "name": "五指山月牙湖",
+        "stand": "从月牙湖开放岸边的游客路径寻找弯曲的水岸。",
+        "subject": "五指山月牙湖",
+        "frame": "把树影和湖边的弧线收入，避开对岸杂乱设施。",
+        "light": "无风清晨水面较平。",
+        "mapName": "流溪河国家森林公园",
+        "basisUrl": "https://lyylj.gz.gov.cn/stly/gyjq/lxhgjslgy/jdjs/content/post_7756275.html",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-369"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "cong-hua-shi-men-guo-jia-sen-lin-gong-yuan",
+    "sources": [
+      {
+        "label": "广州市林业和园林局网站",
+        "url": "https://lyylj.gz.gov.cn/stly/gyjq/smgjslgy/jqjj/index.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "白芒潭森林游憩区",
+        "stand": "按石门国家森林公园当日开放导向，到白芒潭游憩区的林间步道。",
+        "subject": "白芒潭森林游憩区",
+        "frame": "选能从步道望到水边石块的转角，以树干和水光作对照。",
+        "light": "薄云白昼，雨后先查封路。",
+        "mapName": "石门国家森林公园",
+        "basisUrl": "https://lyylj.gz.gov.cn/stly/gyjq/smgjslgy/jqjj/index.html",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-205"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "zeng-cheng-bai-shui-zhai-feng-jing-ming-sheng-qu",
+    "sources": [
+      {
+        "label": "游客图记 · 瀑鸣台登山路线",
+        "url": "https://gs.ctrip.com/html5/you/travels/152/3945892.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "1499级瀑鸣台",
+        "stand": "沿白水寨登山游道到1499级附近的瀑鸣台，站在栏杆内侧。",
+        "subject": "1499级瀑鸣台",
+        "frame": "竖幅拆出上方岩壁和近处飞瀑，镜头拿到胸前防止水汽覆盖。",
+        "light": "白天光线进入峡谷时，出发前查栈道开放。",
+        "mapName": "白水寨风景名胜区",
+        "basisUrl": "https://gs.ctrip.com/html5/you/travels/152/3945892.html",
+        "evidence": "原文有该地点实拍，未确认与建议的站位一致。",
+        "referenceUrl": "https://gs.ctrip.com/html5/you/travels/152/3945892.html",
+        "referenceLabel": "游客图记 · 瀑鸣台登山路线",
+        "referenceType": "地点环境实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-210"
+          }
+        ]
+      },
+      {
+        "name": "海船木亲水栈道",
+        "stand": "由游览起点按指示踏上开放的船木栈道，从栈道弯处回望。",
+        "subject": "海船木亲水栈道",
+        "frame": "用木面的透视线串起沿途溪水和石块，不到栏外取景。",
+        "light": "阴天能减少水面反光。",
+        "mapName": "白水寨风景名胜区",
+        "basisUrl": "https://gs.ctrip.com/html5/you/travels/152/3945892.html",
+        "evidence": "原文有该地点实拍，未确认与建议的站位一致。",
+        "referenceUrl": "https://gs.ctrip.com/html5/you/travels/152/3945892.html",
+        "referenceLabel": "游客图记 · 船木栈道与观瀑路线",
+        "referenceType": "地点环境实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-211"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "zeng-cheng-1978-dian-ying-xiao-zhen",
+    "sources": [
+      {
+        "label": "中国人民政治协商会议广州市委员会",
+        "url": "https://www.gzzx.gov.cn/xxyd/gywhyc/202309/t20230907_163770.htm"
+      }
+    ],
+    "shots": [
+      {
+        "name": "旧糖纸厂大烟囱脚下",
+        "stand": "从1978电影小镇开放厂区道路退到能看清烟囱顶部的位置。",
+        "subject": "旧糖纸厂大烟囱脚下",
+        "frame": "以近处旧厂房为低矮基线，把完整烟囱留在天空里。",
+        "light": "午后侧光或蓝调。",
+        "mapName": "1978电影小镇",
+        "basisUrl": "https://www.gzzx.gov.cn/xxyd/gywhyc/202309/t20230907_163770.htm",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-214"
+          }
+        ]
+      },
+      {
+        "name": "小镇白教堂外观",
+        "stand": "沿开放街区走到白教堂，寻找正面或斜前方的行人区。",
+        "subject": "小镇白教堂外观",
+        "frame": "白立面与周边工业材料形成对比，测光以白墙细节为准。",
+        "light": "薄云上午，留意婚礼或活动安排。",
+        "mapName": "1978电影小镇",
+        "basisUrl": "https://www.gzzx.gov.cn/xxyd/gywhyc/202309/t20230907_163770.htm",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-215"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "zeng-cheng-he-zhi-zhou-shi-di-gong-yuan",
+    "sources": [
+      {
+        "label": "增城湿地专题 · 鹤之洲枯荔枝林",
+        "url": "https://www.zc.gov.cn/gzzcly/gkmlpt/content/8/8787/post_8787925.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "鹤之洲枯树艺术林",
+        "stand": "沿园内观鸟和亲水游线到枯树艺术林周边，站在维护步道内。",
+        "subject": "鹤之洲枯树艺术林",
+        "frame": "用长焦取几根分离的枯树与水面。若有鸟停留，不向鸟靠近。",
+        "light": "日出后一段时间或下午侧光。",
+        "mapName": "鹤之洲湿地公园",
+        "basisUrl": "https://www.zc.gov.cn/gzzcly/gkmlpt/content/8/8787/post_8787925.html",
+        "evidence": "原出处显示同一地物，具体落脚点和构图为编辑建议。",
+        "referenceUrl": "https://www.zc.gov.cn/gzzcly/gkmlpt/content/8/8787/post_8787925.html",
+        "referenceLabel": "增城湿地专题 · 鹤之洲枯荔枝林",
+        "referenceType": "同一景物实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-219"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "bai-yun-mao-feng-shan-sen-lin-gong-yuan",
+    "sources": [
+      {
+        "label": "广州市林业和园林局网站",
+        "url": "https://lyylj.gz.gov.cn/stly/gyjq/mfsjq/fwzn/content/post_8972035.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "帽峰山红枫园",
+        "stand": "从帽峰山开放游道进红枫园，停在枫树旁的园路上。",
+        "subject": "帽峰山红枫园",
+        "frame": "把较近的红叶对在后方深绿树冠上，中焦保留叶缘。",
+        "light": "秋冬叶色转变时，出发前看园方近况。",
+        "mapName": "帽峰山森林公园",
+        "basisUrl": "https://lyylj.gz.gov.cn/stly/gyjq/mfsjq/fwzn/content/post_8972035.html",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-333"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "bai-yun-guang-zhou-bai-yun-guo-ji-hui-yi-zhong-xin",
+    "sources": [
+      {
+        "label": "广州白云国际会议中心国际会堂",
+        "url": "https://www.jintangjiang.cn/v_detail-50526.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "国际会堂庭院挑檐",
+        "stand": "获准参观或参会时，从会堂可进入的庭院边看檐部。",
+        "subject": "国际会堂庭院挑檐",
+        "frame": "让伸展的水平檐口与白云山背景叠起，避开会务专用区域。",
+        "light": "白天侧光，园区开放安排优先。",
+        "mapName": "广州白云国际会议中心",
+        "basisUrl": "https://www.jintangjiang.cn/v_detail-50526.html",
+        "evidence": "编辑建议·有地物依据，未找到同站位样片。",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-329"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "hua-dou-hua-dou-hu-guo-jia-shi-di-gong-yuan",
+    "sources": [
+      {
+        "label": "花都湖十周年图文 · 岭南园与曲桥",
+        "url": "https://huacheng.gz-cmc.com/pages/2022/09/07/dc7ff8ebd1fa4f14acc5bca354c54563.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "花都湖岭南园曲桥一侧",
+        "stand": "从岭南园游客路径到曲桥边，站在桥外侧步道斜向看桥。",
+        "subject": "花都湖岭南园曲桥一侧",
+        "frame": "以曲桥和亭台作主体，下半幅留给湖面反射。",
+        "light": "清晨少风或午后湖面较平时。",
+        "mapName": "花都湖国家湿地公园",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2022/09/07/dc7ff8ebd1fa4f14acc5bca354c54563.html",
+        "evidence": "原文有该地点实拍，未确认与建议的站位一致。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2022/09/07/dc7ff8ebd1fa4f14acc5bca354c54563.html",
+        "referenceLabel": "花都湖十周年图文 · 岭南园与曲桥",
+        "referenceType": "地点环境实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-336"
+          }
+        ]
+      },
+      {
+        "name": "凤凰路至迎宾桥紫荆岸线",
+        "stand": "在凤凰路至迎宾桥之间的花都湖沿湖步道选开花树旁停留。",
+        "subject": "凤凰路至迎宾桥紫荆岸线",
+        "frame": "让花枝从边缘伸入，以水线延伸至远处树阵。",
+        "light": "春季花开时段，按当年花讯。",
+        "mapName": "花都湖国家湿地公园",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2022/09/07/dc7ff8ebd1fa4f14acc5bca354c54563.html",
+        "evidence": "原文有该地点实拍，未确认与建议的站位一致。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2022/09/07/dc7ff8ebd1fa4f14acc5bca354c54563.html",
+        "referenceLabel": "花都湖十周年图文 · 宫粉紫荆岸线",
+        "referenceType": "地点环境实拍",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-337"
+          }
+        ]
+      }
+    ]
+  }
+]

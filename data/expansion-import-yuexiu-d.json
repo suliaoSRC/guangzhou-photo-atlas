@@ -1,0 +1,446 @@
+[
+  {
+    "name": "明珠影画院旧址",
+    "district": "越秀区",
+    "address": "长堤大马路248、250号",
+    "style": "旧影院立面、老街建筑史、黑白纪实",
+    "transit": "地铁6号线一德路站或文化公园站接长堤大马路。按248、250号辨认旧址，沿人行道步行。",
+    "light": "上午｜下午｜阴天",
+    "walk": "长堤大马路 → 248、250号外面 → 沿街继续。",
+    "intro": "明珠影画院所在的三层历史建筑与长堤的商业街面相连。可从稍远侧拍它如何嵌在连续门面里，再近看楼层。旧影院的室内照片主要用于了解历史。",
+    "access": "地铁6号线一德路站或文化公园站接长堤大马路。按248、250号辨认旧址，沿人行道步行。",
+    "visit": "到长堤大马路先确认两个门牌及当前店铺边缘。站在公开街面拍旧址上部，再沿长堤观察街面，时间充足可接一德路或珠江。",
+    "practical": "历史建筑当下用途和开门情况以现场为准。攻略以站在公开道路能看见的外立面为主。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Kimi",
+        "rowid": "GZ365"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广州市住建局 · 影院旧址和建筑外观",
+        "url": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/syss/content/post_2573693.html"
+      },
+      {
+        "label": "越秀区政府 · 越秀老影院史料图",
+        "url": "https://www.yuexiu.gov.cn/zjyx/lyzx/content/post_10138106.html"
+      }
+    ],
+    "referenceUrl": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/syss/content/post_2573693.html",
+    "referenceLabel": "广州市住建局 · 影院旧址和建筑外观",
+    "shots": [
+      {
+        "name": "临街看三层旧影画院",
+        "stand": "在长堤大马路248、250号外的公众路缘，保持建筑上部完整。",
+        "subject": "三层立面与相邻商铺，不靠室内内容也能拍出街区时间感。",
+        "frame": "手机1×或2×按站距调整，保持立面竖直。",
+        "light": "上午或薄阴。",
+        "referenceUrl": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/syss/content/post_2573693.html",
+        "referenceLabel": "广州市住建局 · 影院旧址和建筑外观",
+        "evidenceLevel": "同场景参考",
+        "evidence": "住建局档案附旧址外观。"
+      },
+      {
+        "name": "沿街遮沿下斜拍",
+        "stand": "在临街可公开走的一侧沿街面斜拍旧址立面与邻近建筑。",
+        "subject": "老街连续店面和上下楼层的区别。",
+        "frame": "留出一部分人行道作为前景，尽量避开持续挤占门口。",
+        "light": "日间。",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/lyzx/content/post_10138106.html",
+        "referenceLabel": "越秀区政府 · 越秀老影院史料图",
+        "evidenceLevel": "同场景参考",
+        "evidence": "档案照片可对照历史立面特征，呈现与当前用途有变化。"
+      }
+    ]
+  },
+  {
+    "name": "新亚大酒店",
+    "district": "越秀区",
+    "address": "人民南路10–12号，沿江西路与人民南路附近",
+    "style": "老酒店建筑、沿江西路街景、新旧高架对比",
+    "transit": "地铁6或8号线文化公园站出，沿人民南路走向沿江西路。到楼前找10、12号和酒店标识。",
+    "light": "上午｜下午｜阴天",
+    "walk": "文化公园站 → 人民南路门牌 → 沿江西路拐角 → 公开江边。",
+    "intro": "新亚大酒店和爱群大厦是沿江两座不同旧建筑。新亚靠近人民南路口，欧洲古典式建筑装饰与现代高架路之间的反差最醒目。常规游客从公开街面就可以拍一组。",
+    "access": "地铁6或8号线文化公园站出，沿人民南路走向沿江西路。到楼前找10、12号和酒店标识。",
+    "visit": "先从人民南路的公开边缘辨认入口，再去沿江西路侧看两个方向的建筑转角。最后沿江走到视野更开阔的公众岸线位置。",
+    "practical": "附件中的誉田国际高层属需确认权限的位置。公开攻略以地面为主。酒店内拍摄先问接待，避免阻挡车辆和顾客。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "40"
+      }
+    ],
+    "sources": [
+      {
+        "label": "岭南酒店 · 新亚大酒店及建筑",
+        "url": "https://www.lnhotels.com/brand_jxjd/about/index/hotel_id/26.html"
+      },
+      {
+        "label": "南方网 · 沿江西路历史街区实景",
+        "url": "https://culture.southcn.com/node_a36a429264/19b7296c02.shtml"
+      }
+    ],
+    "referenceUrl": "https://www.lnhotels.com/brand_jxjd/about/index/hotel_id/26.html",
+    "referenceLabel": "岭南酒店 · 新亚大酒店及建筑",
+    "shots": [
+      {
+        "name": "人民南路临街外观",
+        "stand": "在10–12号人民南路公众侧找可后退的空隙，向酒店主立面。",
+        "subject": "酒店立面装饰与街面，构成老广州沿江商旅感。",
+        "frame": "竖幅用中焦保持纵向柱线，遇车流不要离开行道。",
+        "light": "上午柔光。",
+        "referenceUrl": "https://www.lnhotels.com/brand_jxjd/about/index/hotel_id/26.html",
+        "referenceLabel": "岭南酒店 · 新亚大酒店及建筑",
+        "evidenceLevel": "同场景参考",
+        "evidence": "酒店官方图文对应本建筑。"
+      },
+      {
+        "name": "沿江西路侧的街角",
+        "stand": "从有保护的行人区侧望酒店与当前高架、人行设施。",
+        "subject": "旧式建筑和现代道路的层次。",
+        "frame": "取2×稍缩道路宽度，让楼的转角仍可辨认。",
+        "light": "傍晚前。",
+        "referenceUrl": "https://culture.southcn.com/node_a36a429264/19b7296c02.shtml",
+        "referenceLabel": "南方网 · 沿江西路历史街区实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "沿江专题图文提供同街段环境参考，不代表附件中的高楼俯拍站位。"
+      },
+      {
+        "name": "公共岸线回望街角",
+        "stand": "从连接到岸边的公共通道去可停留位置，回朝酒店所在街块拍。",
+        "subject": "临江交通线与老街楼形成一个远一些的城市轮廓。",
+        "frame": "用2×隔开相邻楼体，保持岸边日常通行。",
+        "light": "下午或蓝调。",
+        "basisUrl": "https://culture.southcn.com/node_a36a429264/19b7296c02.shtml",
+        "basisLabel": "南方网 · 沿江西路历史街区实景",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "梅花村历史文化街区",
+    "district": "越秀区",
+    "address": "中山一路梅花村公共街巷一带",
+    "style": "民国官邸、树荫、静谧街景",
+    "transit": "地铁1或5号线杨箕站后步行向梅花村公众入口，先对照实际道路和街巷门牌。",
+    "light": "上午｜下午｜阴天",
+    "walk": "杨箕站 → 梅花村公开路口 → 旧宅街面 → 原通道离开。",
+    "intro": "梅花村的拍摄重点在树荫与旧官邸的外观。和邻近的大路、村落商街相比，街区更适合慢走拍较静的沿墙构图。对不同名录记录的旧居，现场认门牌再拍。",
+    "access": "地铁1或5号线杨箕站后步行向梅花村公众入口，先对照实际道路和街巷门牌。",
+    "visit": "从中山一路靠梅花村的一侧入公众小街。沿公共道路观察成排旧宅与墙面，找得到开放的公共文化空间时再停留，避免把街区内非开放建筑写成参观景点。",
+    "practical": "这里仍有住宅及机构。只在公共街道拍可见部分。关于个别旧居及展厅，现场通行条件优先。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Gemini",
+        "rowid": "GZ-234"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广州日报 · 梅花村街道志和实地线索",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/06/25/f1993c2335c040e39fa556963311e70f.html"
+      },
+      {
+        "label": "越秀区政府 · 梅花村文物建筑名录",
+        "url": "https://www.yuexiu.gov.cn/yxdt/rdzt/zdlyxxgk/shgysyjs/content/post_3523038.html"
+      },
+      {
+        "label": "原作者Citywalk · 街区环境",
+        "url": "https://www.youtube.com/watch?v=2PO9BKiM3Vs"
+      }
+    ],
+    "referenceUrl": "https://www.youtube.com/watch?v=2PO9BKiM3Vs",
+    "referenceLabel": "原作者Citywalk · 街区环境",
+    "shots": [
+      {
+        "name": "中山一路侧进入梅花村",
+        "stand": "在入口公共人行处往内看，留街块外侧交通作提示。",
+        "subject": "旧居街区与繁忙主街切换。",
+        "frame": "横图给入口门牌和树冠留空间。",
+        "light": "上午。",
+        "referenceUrl": "https://www.youtube.com/watch?v=2PO9BKiM3Vs",
+        "referenceLabel": "原作者Citywalk · 街区环境",
+        "evidenceLevel": "同场景参考",
+        "evidence": "同街区游览影像用于认环境，具体开放边界看现场。"
+      },
+      {
+        "name": "主街树影与近处砖墙",
+        "stand": "沿可通行的公用街段，在大树侧面向深处拍。",
+        "subject": "高乔木与不同时期院墙的长线条。",
+        "frame": "2×看明暗交界，避开窗里住户。",
+        "light": "上午薄云。",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2026/06/25/f1993c2335c040e39fa556963311e70f.html",
+        "basisLabel": "广州日报 · 梅花村街道志和实地线索",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "旧官邸群相邻街面",
+        "stand": "对照文物名录及现场标识，于访客可通行的公共人行处拍建筑与门牌。",
+        "subject": "红砖、围墙和旧官邸的外部迹象。",
+        "frame": "近一些取门牌与墙面，两侧保住宅现场尺度。",
+        "light": "阴天。",
+        "basisUrl": "https://www.yuexiu.gov.cn/yxdt/rdzt/zdlyxxgk/shgysyjs/content/post_3523038.html",
+        "basisLabel": "越秀区政府 · 梅花村文物建筑名录",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "府学西街",
+    "district": "越秀区",
+    "address": "北京路东侧府学西街公共街道",
+    "style": "墙绘、老街、彩色纪实",
+    "transit": "地铁6号线北京路站，或1/2号线公园前站向北京路东侧步行，导航府学西街。",
+    "light": "上午｜下午｜阴天",
+    "walk": "北京路东侧 → 府学西街 → 公开墙绘段 → 返回北京路。",
+    "intro": "这条街位于昔日广府学宫附近。公开改造图文中，广府生活题材与动漫墙绘沿着老民居和围墙展开。到访时以街面的现状为主，有些图案可能已更换。",
+    "access": "地铁6号线北京路站，或1/2号线公园前站向北京路东侧步行，导航府学西街。",
+    "visit": "从北京路拐入府学西街，先找公开的墙绘区，接着看街面的老窗、围墙和小巷透视。单独停留约半小时，可以连逛名胜或书院群。",
+    "practical": "不要照着旧图强找已换掉的涂鸦。老街有居民，狭窄处让行，位置确认不了时只用沿街公共路线。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "8"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广州日报记者 · 府学西街墙绘与实拍",
+        "url": "https://huacheng.gz-cmc.com/pages/2021/01/23/fbd6db253e704c6181bcc667197e42f4.html"
+      },
+      {
+        "label": "新华社 · 府学西街原始街景图片",
+        "url": "https://www.xinhuanet.com/photo/2021-02/23/c_1127129333_7.htm"
+      }
+    ],
+    "referenceUrl": "https://huacheng.gz-cmc.com/pages/2021/01/23/fbd6db253e704c6181bcc667197e42f4.html",
+    "referenceLabel": "广州日报记者 · 府学西街墙绘与实拍",
+    "shots": [
+      {
+        "name": "路口与老铺界面",
+        "stand": "从公众路口停在人行一侧，让处于同街的旧屋和转角一起入画。",
+        "subject": "窄街、旧屋和进入街段的行人。",
+        "frame": "横图先找墙面沿线，留能辨街宽的地面。",
+        "light": "白天。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2021/01/23/fbd6db253e704c6181bcc667197e42f4.html",
+        "referenceLabel": "广州日报记者 · 府学西街墙绘与实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "原文有府学西街实拍。"
+      },
+      {
+        "name": "3D墙绘前的公开街面",
+        "stand": "找仍可公开拍摄的一处现存墙绘，在画面背向墙的一侧留出通行空隙。",
+        "subject": "广府主题或更新后墙面有鲜艳色块可做人像背景。",
+        "frame": "先对齐墙画透视再放人物，靠近居民窗时缩短取景。",
+        "light": "明亮阴天。",
+        "referenceUrl": "https://www.xinhuanet.com/photo/2021-02/23/c_1127129333_7.htm",
+        "referenceLabel": "新华社 · 府学西街原始街景图片",
+        "evidenceLevel": "同场景参考",
+        "evidence": "新华社实拍记录一期墙绘。旧图中的元素可能已撤换。"
+      },
+      {
+        "name": "老窗和墙绘相邻转角",
+        "stand": "在绘墙段后半段找能同时看见旧窗与邻近墙面的位置。",
+        "subject": "彩绘与旧街屋细节互作对照。",
+        "frame": "用2×把临时招牌收出画面，行人经过时腾空。",
+        "light": "下午。",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2021/01/23/fbd6db253e704c6181bcc667197e42f4.html",
+        "basisLabel": "广州日报记者 · 府学西街墙绘与实拍",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "嘉年华芬兰馆沿街外观",
+    "district": "越秀区",
+    "address": "越秀南路188号，嘉年华芬兰馆门面外公开街道",
+    "style": "彩色建筑、街头局部、老城商业外观",
+    "transit": "地铁6号线团一大广场站A口后导航越秀南路188号。",
+    "light": "上午｜下午｜阴天",
+    "walk": "团一大广场站 → 越秀南路188号外 → 相邻开放道路。",
+    "intro": "附件以洗浴场所作为彩色建筑的定位名称。摄影到访只需确认外部建筑和颜色现状，沿越秀南路的公众通行地面可同时看到道路与门面。",
+    "access": "地铁6号线团一大广场站A口后导航越秀南路188号。",
+    "visit": "出站后按真实门牌找188号，先从街侧看整段，再沿安全人行空间拍颜色和构造。附近可与东园和团一大纪念馆串联。",
+    "practical": "配色、招牌和外装可能已经换过。以公开街面拍摄，不进入洗浴经营或顾客区域。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Kimi",
+        "rowid": "GZ204"
+      },
+      {
+        "source": "Qwen",
+        "rowid": "17"
+      }
+    ],
+    "sources": [
+      {
+        "label": "高德地图 · 188号和交通位置",
+        "url": "https://ditu.amap.com/place/B001402AD4"
+      },
+      {
+        "label": "原摄影合集 · 旧彩色门面记录",
+        "url": "https://t.cj.sina.com.cn/articles/view/5720266525/v154f4571d019028h4a"
+      }
+    ],
+    "referenceUrl": "https://t.cj.sina.com.cn/articles/view/5720266525/v154f4571d019028h4a",
+    "referenceLabel": "原摄影合集 · 旧彩色门面记录",
+    "shots": [
+      {
+        "name": "188号沿街斜面",
+        "stand": "走到越秀南路188号外的行人区靠边，从路的同一安全侧取楼体。",
+        "subject": "现有沿街立面与街道人流。",
+        "frame": "先用1×让建筑边线落在完整画幅中，再看装修颜色。",
+        "light": "白天薄阴。",
+        "referenceUrl": "https://t.cj.sina.com.cn/articles/view/5720266525/v154f4571d019028h4a",
+        "referenceLabel": "原摄影合集 · 旧彩色门面记录",
+        "evidenceLevel": "同场景参考",
+        "evidence": "旧机位原帖供辨认颜色和场景。现在是否同色需现场看。"
+      },
+      {
+        "name": "门面公共侧局部",
+        "stand": "沿开放人行道找门面转角，站在不拍顾客出入的一段。",
+        "subject": "彩色墙面或立面几何和沿街阴影。",
+        "frame": "用2×拍一部分建筑线，尽量避免私人活动入镜。",
+        "light": "下午。",
+        "basisUrl": "https://ditu.amap.com/place/B001402AD4",
+        "basisLabel": "高德地图 · 188号和交通位置",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "广州火车站站前广场",
+    "district": "越秀区",
+    "address": "环市西路159号，广州火车站站前公共广场",
+    "style": "铁路客站建筑、通勤纪实、广场尺度",
+    "transit": "地铁2或5号线广州火车站，跟广州站站前广场标识，避开车站正升级区域。",
+    "light": "上午｜下午｜阴天",
+    "walk": "地铁出口 → 广州站站前公共广场 → 开放人行路缘。",
+    "intro": "广州火车站的站名和广场体现老客站的城市形象。近期有更新改造，附件旧图中的拍摄视线和进出路线未必仍在。将攻略放在站前公众区域，既可看历史地标，也能记录城市更新。",
+    "access": "地铁2或5号线广州火车站，跟广州站站前广场标识，避开车站正升级区域。",
+    "visit": "先到站前公开集散处确认导向和围挡。拍站名横向视线，再沿公众边界走看路口与人流。要拍列车请仅在管理方允许的公开区域，站内以出行安排优先。",
+    "practical": "避免人脸近拍与安检禁摄区域。工程与运营可能改变动线，出发前看车站最新公告。旧天桥轨道视野需当天确认。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "11"
+      }
+    ],
+    "sources": [
+      {
+        "label": "南方+到访报道 · 广州火车站更新实景",
+        "url": "https://static.nfnews.com/content/202601/27/c12116392.html?enterColumnId=14"
+      },
+      {
+        "label": "广州日报 · 火车站片区更新项目",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/02/03/3e1db749ef8946c9a4c5b98e9a1dc52e.html"
+      }
+    ],
+    "referenceUrl": "https://static.nfnews.com/content/202601/27/c12116392.html?enterColumnId=14",
+    "referenceLabel": "南方+到访报道 · 广州火车站更新实景",
+    "shots": [
+      {
+        "name": "站前广场朝站名",
+        "stand": "站在已经划为公众集散的广场一侧，面向站房与站名字幅。",
+        "subject": "老客站门面与行人尺度。",
+        "frame": "35毫米附近保立柱线，靠边寻找低干扰的前景。",
+        "light": "上午或阴天。",
+        "referenceUrl": "https://static.nfnews.com/content/202601/27/c12116392.html?enterColumnId=14",
+        "referenceLabel": "南方+到访报道 · 广州火车站更新实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道提供更新后的广州站实景。"
+      },
+      {
+        "name": "环市西路侧回拍广场",
+        "stand": "在地铁出口接站前的人行区域找与来向相反的视线，向内看广场。",
+        "subject": "地铁导向、站前城市交通和到达的人流。",
+        "frame": "使用2×把路牌与建筑主体压到同一画面。",
+        "light": "日间。",
+        "basisUrl": "https://static.nfnews.com/content/202601/27/c12116392.html?enterColumnId=14",
+        "basisLabel": "南方+到访报道 · 广州火车站更新实景",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "开放外沿侧看站房走势",
+        "stand": "沿地面公众外围从未被围蔽的人行步面斜看站房。",
+        "subject": "长站房的横向体量与发生变化的城市边界。",
+        "frame": "横幅选开口方向，避开车辆入口和施工带。",
+        "light": "下午。",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2026/02/03/3e1db749ef8946c9a4c5b98e9a1dc52e.html",
+        "basisLabel": "广州日报 · 火车站片区更新项目",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "小北人行天桥（铁路远眺）",
+    "district": "越秀区",
+    "address": "小北地铁站D口附近可公开通行的人行天桥",
+    "style": "城市铁道、远景线条、旧城纪实",
+    "transit": "地铁5号线小北站D口附近按公众步行导向找天桥。遇施工或变更时可从地面合法步行离开。",
+    "light": "上午｜下午｜阴天",
+    "walk": "小北站D口 → 公共行人天桥 → 公交或地铁返回。",
+    "intro": "照片里的主体是老城中的铁路弯道与两侧建筑。站在可合法停留的公共天桥上，从人行栏内侧观察远景。列车班次、车型和视野都可能变，空轨也能拍出线条。",
+    "access": "地铁5号线小北站D口附近按公众步行导向找天桥。遇施工或变更时可从地面合法步行离开。",
+    "visit": "先确认桥上是正常公共人行区。到桥上靠一侧找下面铁轨开口，拍完沿合法正常出口回到街面。",
+    "practical": "不靠近铁路设施地面，不跨任何隔离。桥上设备不伸过栏杆。以现场通行、围挡与铁路正常运营为准。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "37"
+      }
+    ],
+    "sources": [
+      {
+        "label": "图虫摄影师 · 小北拍列车的原作",
+        "url": "https://tuchong.com/16186141/115484983/"
+      },
+      {
+        "label": "到访摄影者 · 小北等拍车角度",
+        "url": "https://post.smzdm.com/p/al37qmr8/"
+      }
+    ],
+    "referenceUrl": "https://tuchong.com/16186141/115484983/",
+    "referenceLabel": "图虫摄影师 · 小北拍列车的原作",
+    "shots": [
+      {
+        "name": "公共桥上朝铁路弯道",
+        "stand": "走上可通行的公众天桥，在桥栏内侧选不阻碍步行的一段看弯道。",
+        "subject": "弯曲轨线和老楼体量，有车时可拍环境中的列车。",
+        "frame": "等效70毫米左右优先，只观察和手持。",
+        "light": "晴天柔侧光。",
+        "referenceUrl": "https://tuchong.com/16186141/115484983/",
+        "referenceLabel": "图虫摄影师 · 小北拍列车的原作",
+        "evidenceLevel": "同场景参考",
+        "evidence": "摄影师原作可核对小北铁路远眺类型。"
+      },
+      {
+        "name": "桥头公开降梯旁",
+        "stand": "从允许通行的桥头上端人行平面斜看道路与铁轨方向，留在人行范围。",
+        "subject": "公共梯步、楼房和更远的铁路。",
+        "frame": "用2×压缩城市细节，顺行不长时间停留。",
+        "light": "阴天或下午。",
+        "referenceUrl": "https://post.smzdm.com/p/al37qmr8/",
+        "referenceLabel": "到访摄影者 · 小北等拍车角度",
+        "evidenceLevel": "同场景参考",
+        "evidence": "游记包含公开行人站位线索，楼梯和围栏状况以现在为准。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,538 @@
+[
+  {
+    "name": "广州圆大厦",
+    "district": "荔湾区",
+    "address": "荔湾区东沙街道广州圆路1号，导航「广州圆大厦」",
+    "style": "超现实建筑｜几何｜对岸长焦",
+    "transit": "从西塱站换乘公交到广州圆大厦一带，也可从站口叫车到广州圆路；对岸取景另导航南浦滨江公共岸线。",
+    "light": "上午｜日落｜蓝调",
+    "walk": "近侧外观约 25–45 分钟。南浦对岸另计交通和踩点时间。",
+    "intro": "大楼的环形轮廓、中央开孔和珠江岸线提供三种尺度。近处适合拍立面比例，隔江才能把整个圆、天空和水面编排在一起。",
+    "access": "从西塱站换乘公交到广州圆大厦一带，也可从站口叫车到广州圆路；对岸取景另导航南浦滨江公共岸线。",
+    "visit": "近拍先沿广州圆路的公共人行道观察何处露出完整圆孔，再择开阔处退拍外立面。如果想保留水面和岸线，另留一程到南浦。隔江照片是否有完整倒影取决于潮汐、风和船流。",
+    "practical": "楼宇有办公和门禁区域。近拍用 24–70mm，隔江可带 70–200mm。避免在车道上后退找画幅。亮灯情况以当天实景为准。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "55"
+      }
+    ],
+    "sources": [
+      {
+        "label": "建筑师项目与实拍 · ArchDaily",
+        "url": "https://www.archdaily.com/464054/guangzhou-circle-joseph-di-pasquale-architect"
+      },
+      {
+        "label": "维基共享资源 · 广州圆实拍",
+        "url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Circle_Building.jpg"
+      },
+      {
+        "label": "图文报道 · 广州夜景",
+        "url": "https://gd.people.com.cn/n2/2021/0913/c123932-34911520.html"
+      }
+    ],
+    "referenceUrl": "https://www.archdaily.com/464054/guangzhou-circle-joseph-di-pasquale-architect",
+    "referenceLabel": "建筑师项目与实拍 · ArchDaily",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Circle_Building.jpg",
+    "caption": "广州圆大厦实拍 · 原图站位未标注",
+    "shots": [
+      {
+        "name": "广州圆路正面人行道",
+        "stand": "楼外广州圆路清楚看见圆孔的公共人行道",
+        "subject": "圆形立面、中央开孔",
+        "frame": "正对立面抬一点镜头，留出圆孔与顶缘。人物靠近镜头做小比例前景。",
+        "light": "晴朗上午",
+        "referenceUrl": "https://www.archdaily.com/464054/guangzhou-circle-joseph-di-pasquale-architect",
+        "referenceLabel": "建筑师项目与实拍 · ArchDaily",
+        "evidenceLevel": "同场景参考",
+        "evidence": "建筑师项目页提供实际外立面。"
+      },
+      {
+        "name": "楼外道路斜向远退位",
+        "stand": "沿公开人行道走到能看见侧缘和主体的斜前方",
+        "subject": "环形建筑的厚度和下部支撑",
+        "frame": "35–50mm 斜拍，保留侧缘。遇到树遮住圆孔时沿人行道平移。",
+        "light": "下午",
+        "referenceUrl": "https://www.archdaily.com/464054/guangzhou-circle-joseph-di-pasquale-architect",
+        "referenceLabel": "建筑师项目与实拍 · ArchDaily",
+        "evidenceLevel": "同场景参考",
+        "evidence": "项目实拍可对照不同方向的立面厚度。"
+      },
+      {
+        "name": "南浦滨江隔江正向",
+        "stand": "南浦滨江公共岸线上能完整看清圆孔的节点",
+        "subject": "广州圆全形、两岸与水面",
+        "frame": "用 70–135mm，先对齐轮廓，再试横图把近岸留下一条水带。",
+        "light": "日落前",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_Circle_Building.jpg",
+        "referenceLabel": "维基共享资源 · 广州圆实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "真实照片供对照建筑和江面比例。"
+      },
+      {
+        "name": "南浦岸线斜向蓝调",
+        "stand": "同一公共岸线沿步道从正向远眺处向一侧短走",
+        "subject": "圆楼、水面与两侧城市剪影",
+        "frame": "留住建筑右侧或左侧的环境。亮灯后选择 1/4 秒到几秒间的曝光变化。",
+        "light": "日落后",
+        "referenceUrl": "https://gd.people.com.cn/n2/2021/0913/c123932-34911520.html",
+        "referenceLabel": "图文报道 · 广州夜景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道提供珠江夜景和广州圆亮灯状态的同景参考。"
+      }
+    ]
+  },
+  {
+    "name": "石围塘火车站旧址",
+    "district": "荔湾区",
+    "address": "荔湾区芳村大道中石围塘路一带，地图检索「石围塘火车站旧址」",
+    "style": "铁路遗存｜灰调纪实｜旧城街拍",
+    "transit": "地铁 11 号线石围塘站出站后，按「石围塘火车站旧址」地图步行，注意与地铁站本身区分。",
+    "light": "阴天｜上午",
+    "walk": "旧址周边约 30–55 分钟，可接芳村街巷。",
+    "intro": "石围塘的题材是广三铁路的老站与周边街巷。先看站屋标识和建筑比例，再拍线路遗存和居民街景之间的空间关系。旧站在历史照片里的进入条件可能与今天不同。",
+    "access": "地铁 11 号线石围塘站出站后，按「石围塘火车站旧址」地图步行，注意与地铁站本身区分。",
+    "visit": "从地铁站沿公共街道到旧站周边。临街可见先拍外观，再沿管理界线观察是否有合法可停留的远眺视角。铁路遗迹开放或展陈时只走现场划定的参观区。",
+    "practical": "只使用公共街道和明确开放的参观区域。旧轨、砾石和月台以当天界线为准。阴天能把青砖、木构和铁锈留在同一曝光内。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "67"
+      },
+      {
+        "source": "Gemini",
+        "rowid": "GZ-251"
+      }
+    ],
+    "sources": [
+      {
+        "label": "荔湾区 · 石围塘火车站沿革",
+        "url": "https://www.lw.gov.cn/yshj/sdpt/betswq/lswh/content/post_9061058.html"
+      },
+      {
+        "label": "维基共享资源 · 旧站照片",
+        "url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Shiweitang_Zhan_2024-12-30_15.03.55.jpg"
+      },
+      {
+        "label": "维基共享资源 · 石围塘火车站图库",
+        "url": "https://commons.wikimedia.org/wiki/Category:Shiweitang_Railway_Station"
+      },
+      {
+        "label": "荔湾区 · 石围塘历史文化活动",
+        "url": "https://www.lw.gov.cn/zzzs/jddt/content/post_10791841.html"
+      }
+    ],
+    "referenceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Shiweitang_Zhan_2024-12-30_15.03.55.jpg",
+    "referenceLabel": "维基共享资源 · 旧站照片",
+    "shots": [
+      {
+        "name": "站屋临街正立面",
+        "stand": "牌坊、围栏或门禁外的公共道路上，选能看见旧站屋的宽处",
+        "subject": "旧站屋、屋檐、站名标识",
+        "frame": "35mm 横幅收站屋，50mm 留下站名。如果前面有围栏，把它作为低前景。",
+        "light": "阴天日上午",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Shiweitang_Zhan_2024-12-30_15.03.55.jpg",
+        "referenceLabel": "维基共享资源 · 旧站照片",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Shiweitang_Zhan_2024-12-30_15.03.55.jpg",
+        "caption": "石围塘旧站实拍 · 2024年12月，参观边界以现场为准",
+        "evidenceLevel": "同场景参考",
+        "evidence": "此图可核对旧站屋外观，实拍以管理边界为准。"
+      },
+      {
+        "name": "石围塘路街巷入口",
+        "stand": "沿石围塘路往旧站走时，在合法路口转回面向街道",
+        "subject": "旧站片区的街宽、房屋和店面",
+        "frame": "街口用 35mm 记录日常场景，等人流或单车拉开层次。",
+        "light": "上午",
+        "basisUrl": "https://www.lw.gov.cn/yshj/sdpt/betswq/lswh/content/post_9061058.html",
+        "basisLabel": "荔湾区 · 石围塘火车站沿革",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "从外侧远眺线路遗存",
+        "stand": "只在公共边界外可见的地面开阔处，或现场开放展陈边界",
+        "subject": "线路走向与旧站场纵深",
+        "frame": "可见时使用 70–100mm 沿线收窄；路段被围挡时留在站屋侧边记录设施。",
+        "light": "光线柔和时",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/Category:Shiweitang_Railway_Station",
+        "referenceLabel": "维基共享资源 · 石围塘火车站图库",
+        "evidenceLevel": "同场景参考",
+        "evidence": "图库含历史站场实拍，旧照片仅供辨认主体。"
+      },
+      {
+        "name": "旧站屋檐与旧标识",
+        "stand": "在看清旧站屋的公共道路范围内寻找能隔开遮挡的位置",
+        "subject": "墙体、旧式站牌、门窗节律",
+        "frame": "70–100mm 收取一组材料细节。用相邻两个窗格保持水平线稳定。",
+        "light": "阴天",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/Category:Shiweitang_Railway_Station",
+        "referenceLabel": "维基共享资源 · 石围塘火车站图库",
+        "evidenceLevel": "同场景参考",
+        "evidence": "原图库可对照建筑细部。"
+      }
+    ],
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Shiweitang_Zhan_2024-12-30_15.03.55.jpg"
+  },
+  {
+    "name": "花地湾站",
+    "district": "荔湾区",
+    "address": "荔湾区花地大道中，地铁 1 号线花地湾站及周边公共街面",
+    "style": "城市交通｜轨交纪实｜日常街拍",
+    "transit": "直接乘地铁 1 号线到花地湾站。从站牌确认出入口方向，站外换侧用人行过街设施。",
+    "light": "上午｜阴天｜傍晚",
+    "walk": "站外约 25–45 分钟。",
+    "intro": "附件主要收的是地铁从地下转入地面时的画面。媒体在 2026 年报道区间计划加装全封闭声屏障，过去观景台上看到的轨道车头列为历史构图。到站还能沿公共街面拍出入口、通勤线和花地湾街区的反差。",
+    "access": "直接乘地铁 1 号线到花地湾站。从站牌确认出入口方向，站外换侧用人行过街设施。",
+    "visit": "先从站内导向牌确认正常出站路径。到地面看沿花地大道的人行道、站口及周边街面，顺光一侧先拍。隔音设施若已遮挡，不为复刻旧画面绕进管理区。",
+    "practical": "附件所称二楼观景台的当前合法通行状态未找到可靠确认。阶段性隔音工程和设施以现场公告为准。相机勿伸入站台安全线或跨越防护栏。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "56"
+      },
+      {
+        "source": "Qwen",
+        "rowid": "57"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广州新花城 · 花地湾区间与声屏障报道",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/07/08/42fa2b87a236457bb9c36c912f33dbd0.html"
+      },
+      {
+        "label": "南方+ · 坑口至花地湾露天区间影像",
+        "url": "https://static.nfnews.com/content/202607/13/c12619700.html?enterColumnId=89"
+      },
+      {
+        "label": "站点导览 · 花地湾站",
+        "url": "https://www.ditietong.cn/cities/guangzhou/stations/huadiwan/guide"
+      },
+      {
+        "label": "广州新花城 · 花地湾周边街区",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/08/18/f0b227ab555e4764a52d7b67aa6dfb18.html"
+      }
+    ],
+    "referenceUrl": "https://static.nfnews.com/content/202607/13/c12619700.html?enterColumnId=89",
+    "referenceLabel": "南方+ · 坑口至花地湾露天区间影像",
+    "shots": [
+      {
+        "name": "花地湾站出入口正面",
+        "stand": "地面出入口外的人行道开阔侧，避开进出站方向",
+        "subject": "站名与顶棚、行人",
+        "frame": "35–50mm 一次收入口，另等单人经过再拍竖幅。",
+        "light": "上午或阴天",
+        "basisUrl": "https://www.ditietong.cn/cities/guangzhou/stations/huadiwan/guide",
+        "basisLabel": "站点导览 · 花地湾站",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "花地大道地面斜视",
+        "stand": "与出入口同侧的公共人行道，往平行道路的方向看",
+        "subject": "站口与长街、交通设施",
+        "frame": "用 50mm 取站口指示、绿化和车流的前后层次。保持在路缘内侧。",
+        "light": "傍晚",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2026/08/18/f0b227ab555e4764a52d7b67aa6dfb18.html",
+        "basisLabel": "广州新花城 · 花地湾周边街区",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "地面转换段历史构图",
+        "stand": "2026 年报道拍到的坑口至花地湾公开影像。原拍点当前可达性待核",
+        "subject": "隧道口与地面运行的 1 号线列车",
+        "frame": "参考旧图里的轨道汇聚线和正面车头。将照片用作轨交变化的对照，现场只使用公共可见部分。",
+        "light": "历史影像",
+        "referenceUrl": "https://static.nfnews.com/content/202607/13/c12619700.html?enterColumnId=89",
+        "referenceLabel": "南方+ · 坑口至花地湾露天区间影像",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道有改造前列车实拍，当前视野可能改变。"
+      }
+    ]
+  },
+  {
+    "name": "悦汇城",
+    "district": "荔湾区",
+    "address": "荔湾区西湾路150号，导航「悦汇城」",
+    "style": "现代商业建筑｜挑空中庭｜线条人像",
+    "transit": "地铁西村站出站后沿公共人行道前往。可直接导航到商场入口，室内与各楼层按当日楼层图走。",
+    "light": "阴天｜下午｜入夜",
+    "walk": "约 50–85 分钟。",
+    "intro": "悦汇城由原商业体改造。街外主要是体块和玻璃幕墙，进馆后，挑空中庭、层层退台和扶梯组成可以上下换位的建筑画面。下雨可把停留时间给室内，傍晚回入口看街景。",
+    "access": "地铁西村站出站后沿公共人行道前往。可直接导航到商场入口，室内与各楼层按当日楼层图走。",
+    "visit": "按大致从外到内、从低到高的顺序走。从西湾路的公共街面拍整体后先进中庭底层，找一侧扶梯，再上楼比较俯角。离场时回入口补拍有照明的门厅。",
+    "practical": "24–35mm 适合挑空空间，50mm 更适合栏边人像。以当日商场拍摄和营业规则为准。扶梯两端和出入口保持通畅。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "72"
+      }
+    ],
+    "sources": [
+      {
+        "label": "设计团队项目与摄影 · ArchDaily",
+        "url": "https://www.archdaily.cn/cn/962797/yan-zhou-yue-hui-cheng-da-yi-ming-liang-jian-zhu-shi-wu-suo"
+      },
+      {
+        "label": "建筑设计项目实拍 · Archina",
+        "url": "https://www.archina.com/index.php/works/index/show/id/8102"
+      },
+      {
+        "label": "广州新花城 · 悦汇城开业资料",
+        "url": "https://huacheng.gz-cmc.com/pages/2020/09/28/18629704bee84a3abea8b5d2cdfb964f.html"
+      }
+    ],
+    "referenceUrl": "https://www.archdaily.cn/cn/962797/yan-zhou-yue-hui-cheng-da-yi-ming-liang-jian-zhu-shi-wu-suo",
+    "referenceLabel": "设计团队项目与摄影 · ArchDaily",
+    "shots": [
+      {
+        "name": "西湾路外立面",
+        "stand": "站在商场外公共人行道有余宽的一段，看向外墙",
+        "subject": "玻璃幕墙、长立面与入口",
+        "frame": "24–35mm 连外墙和街边人行尺度一起拍。尽量把相机端平。",
+        "light": "阴天或入夜",
+        "referenceUrl": "https://www.archdaily.cn/cn/962797/yan-zhou-yue-hui-cheng-da-yi-ming-liang-jian-zhu-shi-wu-suo",
+        "referenceLabel": "设计团队项目与摄影 · ArchDaily",
+        "evidenceLevel": "同场景参考",
+        "evidence": "团队项目页展示街道侧建筑。"
+      },
+      {
+        "name": "入口门厅外沿",
+        "stand": "入口侧面留出人流位置，从广场或非门线位置看进去",
+        "subject": "玻璃门厅、室内外光线交界",
+        "frame": "竖图纳入门口与上方幕墙，等一人通过尺度更清楚。",
+        "light": "入夜前后",
+        "referenceUrl": "https://www.archina.com/index.php/works/index/show/id/8102",
+        "referenceLabel": "建筑设计项目实拍 · Archina",
+        "evidenceLevel": "同场景参考",
+        "evidence": "项目图库有入口构造实拍。"
+      },
+      {
+        "name": "主中庭底层侧边",
+        "stand": "站在挑空区域边缘，面向通透楼层",
+        "subject": "不同层退台、顶光和扶梯",
+        "frame": "先以 24mm 保持竖线，再降低机位收一条楼层线。避开临时活动装置。",
+        "light": "白天",
+        "referenceUrl": "https://www.archdaily.cn/cn/962797/yan-zhou-yue-hui-cheng-da-yi-ming-liang-jian-zhu-shi-wu-suo",
+        "referenceLabel": "设计团队项目与摄影 · ArchDaily",
+        "evidenceLevel": "同场景参考",
+        "evidence": "建筑师发布的中庭视角可用于核对。"
+      },
+      {
+        "name": "开放上层栏边",
+        "stand": "挑空中庭上层公共栏杆内侧，选能看见较多楼层叠线的一边",
+        "subject": "栏边曲线与楼板走势",
+        "frame": "取 28–50mm。首选斜俯角保留几层空间，围栏外不延伸相机。",
+        "light": "下午",
+        "referenceUrl": "https://www.archdaily.cn/cn/962797/yan-zhou-yue-hui-cheng-da-yi-ming-liang-jian-zhu-shi-wu-suo",
+        "referenceLabel": "设计团队项目与摄影 · ArchDaily",
+        "evidenceLevel": "同场景参考",
+        "evidence": "设计项目提供不同楼层关系。"
+      },
+      {
+        "name": "扶梯侧向观察点",
+        "stand": "在扶梯下口或对应侧边的宽处，离开日常通行动线",
+        "subject": "扶梯斜线、行人与中庭",
+        "frame": "50mm 让扶梯线贯穿角落。等待行人到上半段形成视觉落点。",
+        "light": "下午到夜间",
+        "referenceUrl": "https://www.archina.com/index.php/works/index/show/id/8102",
+        "referenceLabel": "建筑设计项目实拍 · Archina",
+        "evidenceLevel": "同场景参考",
+        "evidence": "项目照有扶梯与立体中庭场景。"
+      }
+    ]
+  },
+  {
+    "name": "珠影星光城",
+    "district": "海珠区",
+    "address": "海珠区新港中路珠影文化商业街区，客村站附近，导航「珠影星光城」",
+    "style": "电影街景｜城市生活｜招牌与夜色",
+    "transit": "乘地铁 3 或 8 号线到客村站，按珠影星光城导航走公开街道。",
+    "light": "上午｜傍晚",
+    "walk": "街区及外围约 30–55 分钟，避免将逛街导航导入施工地块。",
+    "intro": "以珠江电影制片厂所在的产业街区为背景，适合拍电影符号、电影商业入口和客村通勤。珠影地块有更新项目，历史厂房与施工管理地块的通行须区别核实。",
+    "access": "乘地铁 3 或 8 号线到客村站，按珠影星光城导航走公开街道。",
+    "visit": "从客村站出来先找星光城公开入口，再走到商业街中动线较宽的部分拍店招与街景。另沿新港中路人行道看珠影厂区公开可见的外侧，回客村时用傍晚街灯收尾。",
+    "practical": "媒体电影取景、历史剧院和当前公开商业街有不同范围。旧影像作对照，厂区以现场开闭与指示为准。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "127"
+      }
+    ],
+    "sources": [
+      {
+        "label": "海珠区 · 珠江电影制片厂和电影街区",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/post_9067046.html"
+      },
+      {
+        "label": "广州新花城 · 广州电影取景实景",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/11/23/d426abcc14234e599d2b32b87c29d3ce.html"
+      },
+      {
+        "label": "市规划和自然资源局 · 珠影片区更新",
+        "url": "https://ghzyj.gz.gov.cn/ywpd/cxgh/ghxkgsgb/pqgs1/2025/content/post_10699929.html"
+      },
+      {
+        "label": "广州新花城 · 珠影剧场改造报道",
+        "url": "https://huacheng.gz-cmc.com/pages/2025/10/09/SF145128086f9f1dcad53b4d17a6d454.html"
+      }
+    ],
+    "referenceUrl": "https://huacheng.gz-cmc.com/pages/2026/11/23/d426abcc14234e599d2b32b87c29d3ce.html",
+    "referenceLabel": "广州新花城 · 广州电影取景实景",
+    "shots": [
+      {
+        "name": "星光城临街公开入口",
+        "stand": "商业街入口旁的人行道宽处，避开招牌正前客流",
+        "subject": "电影商业入口与街边招牌",
+        "frame": "35mm 把招牌放在人物上方，地面利用入口铺装线延长纵深。",
+        "light": "上午",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2026/11/23/d426abcc14234e599d2b32b87c29d3ce.html",
+        "referenceLabel": "广州新花城 · 广州电影取景实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "电影场景报道有珠影街区实地画面。"
+      },
+      {
+        "name": "商业街侧向招牌",
+        "stand": "开放商业街内侧，选择能离开正中动线的停留处",
+        "subject": "商业街人流与电影主题构件",
+        "frame": "使用 50mm 将招牌或橱窗留一侧，等待邻近街灯亮起或行人走入。",
+        "light": "傍晚",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2026/11/23/d426abcc14234e599d2b32b87c29d3ce.html",
+        "referenceLabel": "广州新花城 · 广州电影取景实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "原报道可作珠影街区环境参考。"
+      },
+      {
+        "name": "新港中路沿街外观",
+        "stand": "从厂区公开边缘外的人行道，选择立面可见的宽段",
+        "subject": "珠影片区边界、外墙和标识",
+        "frame": "侧向取一段立面。遇施工封闭就转向街景，保留外侧环境。",
+        "light": "白天",
+        "basisUrl": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/post_9067046.html",
+        "basisLabel": "海珠区 · 珠江电影制片厂和电影街区",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "客村出口至星光城路段",
+        "stand": "客村站靠商业街一侧的公共人行道，避开路口狭窄处",
+        "subject": "地铁口客流、沿街灯箱、电影街区",
+        "frame": "用中焦压缩不同招牌的距离，优先拍人物剪影与环境轮廓。",
+        "light": "蓝调",
+        "basisUrl": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/post_9067046.html",
+        "basisLabel": "海珠区 · 珠江电影制片厂和电影街区",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "琶洲西区滨江街区",
+    "district": "海珠区",
+    "address": "海珠区阅江西路，琶醍和南风有轨电车站之间的公共江岸及滨江空中花园",
+    "style": "滨水现代建筑｜蓝调天际线｜空间线条",
+    "transit": "海珠有轨电车到南风或琶醍，按滨江空中花园导向步行，从开放入口上二层，再按指引回到江岸。",
+    "light": "下午｜日落｜蓝调",
+    "walk": "约 70–110 分钟，适合紧贴日落前后。",
+    "intro": "这里的摄影重点分为地面岸线、架高的公共观景面与琶洲数字产业建筑群。抬高一层可以带出绿化与高楼，回地面则更容易保留完整水面及对岸建筑比例。",
+    "access": "海珠有轨电车到南风或琶醍，按滨江空中花园导向步行，从开放入口上二层，再按指引回到江岸。",
+    "visit": "从南风附近先上开放的空中花园，边走边看靠江和靠楼方向。经开放通道下到滨江步道后往琶醍方向慢走，遇到公共艺术装置停一下。日落时判断看广州塔或转向对岸天际线，天色暗后从琶醍方向离场。",
+    "practical": "高台和江边的风会明显影响稳定，60 分钟内能完成上下两层，不赶时间可等入夜。当前开放入口以场地指示为准。夜景别堵通行带。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "GPT",
+        "rowid": "GZ091"
+      },
+      {
+        "source": "Qwen",
+        "rowid": "109"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广州新花城 · 琶洲滨江空中花园开放",
+        "url": "https://huacheng.gz-cmc.com/pages/2025/12/02/c1b6b6dd4ba946a88048f8a2d38a6ff4.html"
+      },
+      {
+        "label": "海珠区 · 滨江空中花园导览",
+        "url": "https://www.haizhu.gov.cn/hzdt/jdyw/pzj/content/mpost_10460574.html"
+      },
+      {
+        "label": "广州日报 · 滨江环境与产业区",
+        "url": "https://newspaper.gzdaily.cn/h5/html5/2025-09/09/content_869_895793.htm"
+      },
+      {
+        "label": "广州新花城 · 珠江之吻实拍",
+        "url": "https://huacheng.gz-cmc.com/pages/2025/12/15/SF148389636c1b118e844c4f778693c3.html"
+      }
+    ],
+    "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/12/02/c1b6b6dd4ba946a88048f8a2d38a6ff4.html",
+    "referenceLabel": "广州新花城 · 琶洲滨江空中花园开放",
+    "shots": [
+      {
+        "name": "空中花园近江护栏",
+        "stand": "空中花园面江一侧公共栏杆内，找景物通透的位置",
+        "subject": "珠江、远处楼群与步道",
+        "frame": "先横向构图保留足够水面，再用中焦抽取远岸。近处栏杆放低。",
+        "light": "日落前",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/12/02/c1b6b6dd4ba946a88048f8a2d38a6ff4.html",
+        "referenceLabel": "广州新花城 · 琶洲滨江空中花园开放",
+        "evidenceLevel": "同场景参考",
+        "evidence": "开放报道提供平台及珠江视野照片。"
+      },
+      {
+        "name": "空中花园近楼一侧",
+        "stand": "从同层换到朝琶洲办公建筑的公共通道",
+        "subject": "绿化、玻璃立面、架高步道",
+        "frame": "使用 28–35mm，把花池或步道放在左下角形成前景线。",
+        "light": "下午",
+        "referenceUrl": "https://www.haizhu.gov.cn/hzdt/jdyw/pzj/content/mpost_10460574.html",
+        "referenceLabel": "海珠区 · 滨江空中花园导览",
+        "evidenceLevel": "同场景参考",
+        "evidence": "政府导览含架高平台和周边建筑。"
+      },
+      {
+        "name": "滨江地面近南风侧",
+        "stand": "南风一侧进入阅江西路公开江边步道，在步道宽段面向对岸",
+        "subject": "行人、珠江与远岸高楼",
+        "frame": "35mm 让步道留在画幅下方。看准两组行人拉开距离再按快门。",
+        "light": "傍晚",
+        "referenceUrl": "https://newspaper.gzdaily.cn/h5/html5/2025-09/09/content_869_895793.htm",
+        "referenceLabel": "广州日报 · 滨江环境与产业区",
+        "evidenceLevel": "同场景参考",
+        "evidence": "滨江环境实拍给出地面步道和江岸关系。"
+      },
+      {
+        "name": "珠江之吻装置侧前",
+        "stand": "滨江公开可走的艺术装置周围，洞口或剪影方向因光线选择",
+        "subject": "公共艺术、江面与路人",
+        "frame": "从侧前拍装置的负空间，再换侧尝试把江景装进结构边缘。",
+        "light": "午后到蓝调",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/12/15/SF148389636c1b118e844c4f778693c3.html",
+        "referenceLabel": "广州新花城 · 珠江之吻实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道原图可对照装置及周边路面。"
+      },
+      {
+        "name": "近琶醍江边回望",
+        "stand": "沿岸往琶醍方向，留在滨江步道景观带上回看西区",
+        "subject": "江面折线与滨江项目建筑",
+        "frame": "50–100mm 缩短楼和水的视觉距离。日落后补拍水纹反光。",
+        "light": "蓝调",
+        "referenceUrl": "https://newspaper.gzdaily.cn/h5/html5/2025-09/09/content_869_895793.htm",
+        "referenceLabel": "广州日报 · 滨江环境与产业区",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道影像显示琶洲路段和滨江建筑的实际尺度。"
+      }
+    ]
+  }
+]

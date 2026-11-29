@@ -1,0 +1,267 @@
+[
+  {
+    "name": "新华大酒店旁天桥",
+    "district": "荔湾区",
+    "address": "人民南路与沿江西路交汇处，导航「新华大酒店（广州沿江西路店）」后走公共人行天桥",
+    "style": "港风交通纪实｜骑楼｜车流夜景",
+    "transit": "从地铁文化公园站往人民南路、沿江西路方向走，到路口找公共天桥楼梯。也可从沙面沿公开江岸步行到人民南路。",
+    "light": "下午｜蓝调",
+    "walk": "约 30–55 分钟，可接沿江西路。",
+    "intro": "桥面高度把江边大路、新华大酒店和车辆放进一个画面。这里主拍桥上跨路视角，走到地面还可补酒店骑楼和江滨街景。",
+    "access": "从地铁文化公园站往人民南路、沿江西路方向走，到路口找公共天桥楼梯。也可从沙面沿公开江岸步行到人民南路。",
+    "visit": "先在地面确认酒店入口和上桥点。上桥后比对两侧栏边，选择照片中酒店和转向车流一起出现的角度。下桥经公共通道到江边，面向街区补拍建筑正面。天色转暗后再返回桥面试车流。",
+    "practical": "使用 35–70mm 带环境，80mm 左右收楼窗和车流。天桥通道较窄时手持拍摄。过街用桥或正规斑马线。地处荔湾、越秀临界路口。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "39"
+      },
+      {
+        "source": "Gemini",
+        "rowid": "GZ-244"
+      }
+    ],
+    "sources": [
+      {
+        "label": "摄影者 · 新华大酒店天桥实拍",
+        "url": "https://post.smzdm.com/p/a2657w6p/"
+      },
+      {
+        "label": "YouTube · 人民南路路口步行影像",
+        "url": "https://www.youtube.com/watch?v=-cWw6wVHv94"
+      },
+      {
+        "label": "荔湾发布 · 沿江西历史建筑",
+        "url": "https://static.nfnews.com/content/202303/19/c7469748.html"
+      },
+      {
+        "label": "民政局 · 人民南路历史地名",
+        "url": "https://mzj.gz.gov.cn/attachment/7/7537/7537434/8753411.pdf"
+      }
+    ],
+    "referenceUrl": "https://post.smzdm.com/p/a2657w6p/",
+    "referenceLabel": "摄影者 · 新华大酒店天桥实拍",
+    "shots": [
+      {
+        "name": "天桥面向新华大酒店",
+        "stand": "天桥上视线正对新华酒店的公共栏杆内侧",
+        "subject": "酒店骑楼、路口车流、建筑纵深",
+        "frame": "横图把建筑摆在画面一侧，由行车线从下角引向建筑。",
+        "light": "蓝调",
+        "referenceUrl": "https://post.smzdm.com/p/a2657w6p/",
+        "referenceLabel": "摄影者 · 新华大酒店天桥实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "来源实拍了酒店正对面的人行天桥构图。"
+      },
+      {
+        "name": "桥上沿人民南路方向",
+        "stand": "同一天桥上视线能沿着街道走势展开的一段，靠栏内侧停留",
+        "subject": "地面车流和骑楼街口",
+        "frame": "用 50–85mm 压缩远端街道，前景可以留转弯车辆。",
+        "light": "傍晚",
+        "referenceUrl": "https://www.youtube.com/watch?v=-cWw6wVHv94",
+        "referenceLabel": "YouTube · 人民南路路口步行影像",
+        "evidenceLevel": "同场景参考",
+        "evidence": "视频记录人民南路、沿江西路一带的步行环境。"
+      },
+      {
+        "name": "酒店地面骑楼外缘",
+        "stand": "酒店临街外侧的人行道或开放廊道",
+        "subject": "拱券、立柱、门牌与行人",
+        "frame": "沿柱列斜拍，人物留在明暗交界线。雨天可拍廊下反光。",
+        "light": "下午",
+        "referenceUrl": "https://post.smzdm.com/p/a2657w6p/",
+        "referenceLabel": "摄影者 · 新华大酒店天桥实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "原帖提供酒店骑楼的取景参考。"
+      },
+      {
+        "name": "下桥江岸回看路口",
+        "stand": "沿江西路公开沿江人行空间，在不出防护边界处回望",
+        "subject": "人行天桥、酒店与珠江岸线环境",
+        "frame": "用 35mm 同框桥口与街区转角，让栏杆成为低前景。",
+        "light": "傍晚",
+        "basisUrl": "https://mzj.gz.gov.cn/attachment/7/7537/7537434/8753411.pdf",
+        "basisLabel": "民政局 · 人民南路历史地名",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "大新路骑楼",
+    "district": "越秀区",
+    "address": "越秀区大新路，以大新路345、347号骑楼至人民南路口周边公共街面为主",
+    "style": "老城纪实｜骑楼建筑｜商铺招牌",
+    "transit": "地铁文化公园站至大新路西段，或从一德路站出发按大新路路牌导航。两站之间可按实际目的地选走。",
+    "light": "清晨｜下午｜阴天",
+    "walk": "主要街段约 45–75 分钟。",
+    "intro": "大新路的骑楼立面和五金、零售等街面活动适合拍成小组照。一张远景交代车行路和人行廊的距离，接着用廊下细节记录货物、柱脚和柜面。",
+    "access": "地铁文化公园站至大新路西段，或从一德路站出发按大新路路牌导航。两站之间可按实际目的地选走。",
+    "visit": "从西端人民南路口看通往大新路的街道，沿足够宽的人行道找到传统风貌建筑名录中的345、347号骑楼。喜欢细节就沿街继续拍外露的窗、招牌和材料，往起义路方向走时留出接北京路或文明路的时间。",
+    "practical": "用 35mm 在转角交代环境，用 50–85mm 收细部。廊下店铺前留出搬运空间。需要把摊主或柜台拍入画时，先询问。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Gemini",
+        "rowid": "GZ-241"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广州市越秀区传统风貌建筑名录",
+        "url": "https://zh.wikisource.org/wiki/广州市规划和自然资源局越秀区分局关于公布越秀区第三批传统风貌建筑保护名录的通知"
+      },
+      {
+        "label": "街拍作者 · 大新路与人民南路步行视频",
+        "url": "https://www.youtube.com/watch?v=PAGhm3W_VDA"
+      },
+      {
+        "label": "街拍作者 · 大新路街道影像",
+        "url": "https://www.youtube.com/watch?v=ZLx-Gfl3CcA"
+      }
+    ],
+    "referenceUrl": "https://www.youtube.com/watch?v=PAGhm3W_VDA",
+    "referenceLabel": "街拍作者 · 大新路与人民南路步行视频",
+    "shots": [
+      {
+        "name": "大新路345与347号骑楼",
+        "stand": "门牌附近街外公共人行道，找到正面可见的开阔角度",
+        "subject": "民国骑楼两联外墙",
+        "frame": "留出相邻店面的一个开间。竖图保证线条，横图看与两侧立面的咬合。",
+        "light": "阴天或上午",
+        "basisUrl": "https://zh.wikisource.org/wiki/广州市规划和自然资源局越秀区分局关于公布越秀区第三批传统风貌建筑保护名录的通知",
+        "basisLabel": "广州市越秀区传统风貌建筑名录",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "人民南路交界街口",
+        "stand": "大新路进入人民南路的斑马线外人行道",
+        "subject": "两街交汇、骑楼连续廊道",
+        "frame": "35mm 取转角和远处街廊，等人群散开以显建筑。",
+        "light": "下午",
+        "referenceUrl": "https://www.youtube.com/watch?v=PAGhm3W_VDA",
+        "referenceLabel": "街拍作者 · 大新路与人民南路步行视频",
+        "evidenceLevel": "同场景参考",
+        "evidence": "现场漫步可对照骑楼街段和街口。"
+      },
+      {
+        "name": "大新路骑楼廊下",
+        "stand": "沿街有连续柱列的公共通行廊边",
+        "subject": "柱列、店面、街坊身影",
+        "frame": "站在廊边靠墙一侧，35–50mm 留柱列的重复节奏。遇雨优先拍明暗。",
+        "light": "下雨或阴天",
+        "referenceUrl": "https://www.youtube.com/watch?v=ZLx-Gfl3CcA",
+        "referenceLabel": "街拍作者 · 大新路街道影像",
+        "evidenceLevel": "同场景参考",
+        "evidence": "街道实拍供对照廊道环境。"
+      },
+      {
+        "name": "大新路建筑与商铺细节",
+        "stand": "在门牌一带选可停留的骑楼外侧或对面人行道",
+        "subject": "横额、窗花、招牌与旧铺",
+        "frame": "用 70–100mm 沿外墙取立面局部。把店招与较老的楼体纹理分开成组。",
+        "light": "上午",
+        "basisUrl": "https://zh.wikisource.org/wiki/广州市规划和自然资源局越秀区分局关于公布越秀区第三批传统风貌建筑保护名录的通知",
+        "basisLabel": "广州市越秀区传统风貌建筑名录",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "文明路骑楼",
+    "district": "越秀区",
+    "address": "越秀区文明路北京路口至文德路口，再向东步行可到钟楼及国民党一大旧址一带",
+    "style": "广府街景｜复古建筑｜糖水街纪实",
+    "transit": "西端可从地铁北京路站沿北京路走到文明路，东段可从农讲所站经德政路一带走入文明路。",
+    "light": "上午｜傍晚｜阴天",
+    "walk": "约 55–90 分钟。",
+    "intro": "文明路从北京路商业人流转向文德南历史文化街区，两侧骑楼、糖水铺和钟楼构成一段适合慢拍的城市街道。低光时廊下招牌更明显，白天可比较修复骑楼与日常商铺。",
+    "access": "西端可从地铁北京路站沿北京路走到文明路，东段可从农讲所站经德政路一带走入文明路。",
+    "visit": "从北京路口往东，先交代骑楼与人行街的交界，再到文德路口找对街角度。接着走向文明路历史建筑段，比对街口视线和廊下细节。走累可在公开营业的糖水铺休息。",
+    "practical": "28–35mm 用于街道纵深，50–85mm 取招牌、拱窗或钟楼。临街铺面前保持通道，路口拍摄站在等灯区域外侧。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Gemini",
+        "rowid": "GZ-241"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀区 · 文德南街区骑楼遗产报告",
+        "url": "https://www.yuexiu.gov.cn/attachment/7/7970/7970564/10681200.pdf"
+      },
+      {
+        "label": "街拍作者 · 大南路至文明路近年街景",
+        "url": "https://www.youtube.com/watch?v=ISS3IiJFcpk"
+      },
+      {
+        "label": "北京路文旅区 · 文德路与历史街区",
+        "url": "https://www.beijinglu.yuexiu.gov.cn/bjl/sj_bjl/lydl_bjl_sj/jd_bjl_sj/lslj_bjl_sj/index.shtml"
+      }
+    ],
+    "referenceUrl": "https://www.youtube.com/watch?v=ISS3IiJFcpk",
+    "referenceLabel": "街拍作者 · 大南路至文明路近年街景",
+    "shots": [
+      {
+        "name": "文明路北京路口",
+        "stand": "北京路与文明路交接的人行道边，顺文明路向东",
+        "subject": "从开阔商圈向两侧骑楼收拢的街景",
+        "frame": "用 28–35mm 让第一组柱列与行人穿行形成两层。",
+        "light": "上午",
+        "referenceUrl": "https://www.youtube.com/watch?v=ISS3IiJFcpk",
+        "referenceLabel": "街拍作者 · 大南路至文明路近年街景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "视频可看到北京路口过渡及文明路方向。"
+      },
+      {
+        "name": "文明路文德路交界",
+        "stand": "文德路口公共人行道留宽位置，选能拍两条街的一侧",
+        "subject": "街角骑楼、两街转折、沿街店铺",
+        "frame": "50mm 对准转角，再用 35mm 带上延伸的廊列。",
+        "light": "下午",
+        "referenceUrl": "https://www.youtube.com/watch?v=ISS3IiJFcpk",
+        "referenceLabel": "街拍作者 · 大南路至文明路近年街景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "实景视频提供文明路街段画面。"
+      },
+      {
+        "name": "文明路糖水铺段骑楼",
+        "stand": "沿糖水铺集中的公开廊边行走，选脚下不挡客的位置",
+        "subject": "招牌、外摆边缘、骑楼柱列",
+        "frame": "傍晚用 50mm 暖招牌当环境光。把店门及相邻一列廊柱一起保留。",
+        "light": "傍晚",
+        "referenceUrl": "https://www.youtube.com/watch?v=ISS3IiJFcpk",
+        "referenceLabel": "街拍作者 · 大南路至文明路近年街景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "视频包含糖水铺和沿街环境。"
+      },
+      {
+        "name": "消防钟楼街面仰角",
+        "stand": "文明路钟楼可见的公共街面，在站得稳的对侧进行",
+        "subject": "旧钟楼与低层骑楼形成的高差",
+        "frame": "50–85mm 收钟楼较完整的立面。向外退要经人行道或正规过街信号。",
+        "light": "白天",
+        "basisUrl": "https://www.yuexiu.gov.cn/attachment/7/7970/7970564/10681200.pdf",
+        "basisLabel": "越秀区 · 文德南街区骑楼遗产报告",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "文明路215号临街外观",
+        "stand": "大钟楼一带继续走至文明路215号，选公开可见的临街位置",
+        "subject": "历史院落外缘、入口、街道关系",
+        "frame": "拍环境可留一段街道，取建筑细节则注意窗和门楼保持垂直。馆内以开放安排为准。",
+        "light": "上午",
+        "basisUrl": "https://www.yuexiu.gov.cn/attachment/7/7970/7970564/10681200.pdf",
+        "basisLabel": "越秀区 · 文德南街区骑楼遗产报告",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,749 @@
+[
+  {
+    "name": "星寰国际商业中心",
+    "district": "越秀区",
+    "address": "海珠广场西侧，沿江西路与解放南路交会一带",
+    "style": "珠江桥景、屋顶退台、老城蓝调",
+    "transit": "地铁2或6号线海珠广场站D口后，沿星寰国际商业中心导视步行。进入商场后按开放指引上7层。",
+    "light": "上午｜下午｜阴天",
+    "walk": "海珠广场D口 → 商场 → 7层露台 → 江岸和老城方向 → 天字码头。",
+    "intro": "星寰7层公共屋面把低处珠江和老城街道放在同一个视野。广场、桥和沿江建筑的方向不同。建议先白天确认位置，再决定把夕阳留给哪一侧。",
+    "access": "地铁2或6号线海珠广场站D口后，沿星寰国际商业中心导视步行。进入商场后按开放指引上7层。",
+    "visit": "进楼先找到7层公共露台和下行通道。露台上依次看海珠桥与江面、海珠广场轴线，再留一组退台植物与路灯。下楼后可步行到天字码头。",
+    "practical": "部分边沿遇活动、雷雨或强风可能关闭。扶手内取景，人多时优先手持。屋顶当期展品与开放时段随场方。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "GPT",
+        "rowid": "GZ039"
+      },
+      {
+        "source": "Qwen",
+        "rowid": "41"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广州日报 · 星寰7层屋顶的现况",
+        "url": "https://huacheng.gz-cmc.com/pages/2025/11/30/SF14770884b98c1fc8113749c981a200.html"
+      },
+      {
+        "label": "B站 · 星寰7楼露台到达和实拍",
+        "url": "https://www.bilibili.com/video/BV1jzm5Y8EUw/"
+      },
+      {
+        "label": "旅客实拍 · 桥与星寰室内外",
+        "url": "https://hk.trip.com/moments/detail/guangzhou-152-119308762/"
+      }
+    ],
+    "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/11/30/SF14770884b98c1fc8113749c981a200.html",
+    "referenceLabel": "广州日报 · 星寰7层屋顶的现况",
+    "shots": [
+      {
+        "name": "7层向海珠桥",
+        "stand": "在露台靠海珠桥的一段围栏内侧，用正常站姿朝桥拍。",
+        "subject": "海珠桥、江面流光与对岸建筑。",
+        "frame": "手机2×稍压桥体，再保留一条水面。",
+        "light": "傍晚或蓝调。",
+        "referenceUrl": "https://www.bilibili.com/video/BV1jzm5Y8EUw/",
+        "referenceLabel": "B站 · 星寰7楼露台到达和实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "原作者视频展示7层露台和桥景。"
+      },
+      {
+        "name": "7层向海珠广场",
+        "stand": "沿屋顶开放的另一段走至看见广场轴线的围栏内侧。",
+        "subject": "广场地面、周边建筑和往来人流。",
+        "frame": "用1×竖图让道路从下方收向远处。",
+        "light": "白天。",
+        "referenceUrl": "https://hk.trip.com/moments/detail/guangzhou-152-119308762/",
+        "referenceLabel": "旅客实拍 · 桥与星寰室内外",
+        "evidenceLevel": "同场景参考",
+        "evidence": "旅客影像及文字确认广场方向可见。"
+      },
+      {
+        "name": "7层朝东看珠江",
+        "stand": "沿屋顶朝东的公开边线找江面视线，避免以栏杆挡去主要河段。",
+        "subject": "江湾随距离出现多层建筑，有能见度时远处可辨广州塔。",
+        "frame": "2×至3×等云开，优先把近景江岸也留一点。",
+        "light": "晴日傍晚。",
+        "referenceUrl": "https://hk.trip.com/moments/detail/guangzhou-152-119308762/",
+        "referenceLabel": "旅客实拍 · 桥与星寰室内外",
+        "evidenceLevel": "同场景参考",
+        "evidence": "图文明确说明能见度好时可与广州塔同框，日常视天气。"
+      },
+      {
+        "name": "屋顶退台与植物边",
+        "stand": "在7层屋面开放植物区外沿，沿台阶、座位与绿植斜拍。",
+        "subject": "绿屋顶的台地尺度和背景老城。",
+        "frame": "人站通行边缘，避免用超广角把植物木槽拉得变形。",
+        "light": "白天。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/11/30/SF14770884b98c1fc8113749c981a200.html",
+        "referenceLabel": "广州日报 · 星寰7层屋顶的现况",
+        "evidenceLevel": "同场景参考",
+        "evidence": "记者到场记录屋面植物与退台。"
+      },
+      {
+        "name": "商场进露台的公共开口",
+        "stand": "从商场内部通向露台的允许通道边，以入口作前景拍向室外。",
+        "subject": "冷色商业空间与室外亮天的对比。",
+        "frame": "等单人走过光线交界，手机用亮部测光。",
+        "light": "营业白天。",
+        "referenceUrl": "https://www.bilibili.com/video/BV1jzm5Y8EUw/",
+        "referenceLabel": "B站 · 星寰7楼露台到达和实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "到访视频可用于核对商场到露台的动线。"
+      }
+    ]
+  },
+  {
+    "name": "广东都城隍庙",
+    "district": "越秀区",
+    "address": "中山四路忠佑大街48号",
+    "style": "岭南灰塑、庙宇轴线、街巷人文",
+    "transit": "地铁1号线农讲所站或6号线北京路站后步行，导航忠佑大街48号。",
+    "light": "上午｜下午｜阴天",
+    "walk": "忠佑大街 → 山门 → 开放前院 → 主殿外檐 → 侧廊。",
+    "intro": "都城隍庙的空间从窄街进入庙门再转到院内，拍摄顺序可由街面材质递进到木构、灰塑与室内光线。庙宇处于日常使用中，先观察通行方向。",
+    "access": "地铁1号线农讲所站或6号线北京路站后步行，导航忠佑大街48号。",
+    "visit": "在忠佑大街保持街面视点拍山门外观。进入后按现场指引慢走，若院内开放可看前后屋檐和配殿方向，最后回到北京路片区。",
+    "practical": "开放、仪式及禁拍区域以现场为准。尊重敬香者的空间，未经同意不拍可辨识访客。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Kimi",
+        "rowid": "GZ289"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀区政府 · 广东都城隍庙",
+        "url": "https://www.yuexiu.gov.cn/zjyx/yxjd/zjwh/content/post_8665031.html"
+      },
+      {
+        "label": "北京路文化旅游区 · 历史建筑",
+        "url": "https://www.beijinglu.yuexiu.gov.cn/bjl/sj_bjl/lydl_bjl_sj/jd_bjl_sj/lsjz_bjl_sj/index.shtml"
+      }
+    ],
+    "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/zjwh/content/post_8665031.html",
+    "referenceLabel": "越秀区政府 · 广东都城隍庙",
+    "shots": [
+      {
+        "name": "忠佑大街正对庙门",
+        "stand": "朝忠佑大街48号走，从不影响进出的一侧对庙门。",
+        "subject": "牌匾、庙门和相邻街屋。",
+        "frame": "35毫米保两侧街面边界，等出入队伍稍短再拍。",
+        "light": "上午薄云。",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/zjwh/content/post_8665031.html",
+        "referenceLabel": "越秀区政府 · 广东都城隍庙",
+        "evidenceLevel": "同场景参考",
+        "evidence": "官方地点页可对照庙宇环境。"
+      },
+      {
+        "name": "山门侧边看屋脊",
+        "stand": "于山门外的公众侧道斜望檐线。",
+        "subject": "灰塑、瓦背和幢幢屋面。",
+        "frame": "用中焦截取局部，避免在街心阻碍通行。",
+        "light": "晴天上午或下午。",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/zjwh/content/post_8665031.html",
+        "basisLabel": "越秀区政府 · 广东都城隍庙",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "开放前院向主殿",
+        "stand": "在允许站立的前院一侧，拍主殿开间及屋顶。",
+        "subject": "一进院落的高低差、殿檐前影。",
+        "frame": "用1×横图收完整入口与屋檐，不妨碍上香。",
+        "light": "白天。",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/zjwh/content/post_8665031.html",
+        "basisLabel": "越秀区政府 · 广东都城隍庙",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "侧廊靠院门框",
+        "stand": "从准许进入的侧廊边找明暗交界，朝院内拍。",
+        "subject": "柱列穿过到亮院子，容易出框中框。",
+        "frame": "竖幅用一根柱作边框，手持拍摄。",
+        "light": "下午或阴天。",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/zjwh/content/post_8665031.html",
+        "basisLabel": "越秀区政府 · 广东都城隍庙",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "省港罢工委员会旧址",
+    "district": "越秀区",
+    "address": "越秀南路东园横路，导航省港罢工委员会旧址（公开资料见1号或3号）",
+    "style": "红楼、历史纪实、园林与浅水倒影",
+    "transit": "地铁6号线团一大广场站出站，循东园横路方向。",
+    "light": "上午｜下午｜阴天",
+    "walk": "团一大广场站 → 东园门楼 → 荷花池 → 红楼与工运丰碑。",
+    "intro": "东园保留的门楼、重建红楼和荷花池呈现同一段工运历史的三个层次。由入口到池岸再到展厅，比只拍门匾更容易拍出完整游记。",
+    "access": "地铁6号线团一大广场站出站，循东园横路方向。",
+    "visit": "自街面到东园门楼，进院后先拍门楼与红楼的前后位置，随后沿公众步道到荷花池与丰碑。需要室内内容时按馆内开放和展签。",
+    "practical": "同片区还有中华全国总工会旧址。导航请用完整馆名。节假日及团体安排以馆方公告为准，室内拍摄遵守展签。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "29"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀区政府 · 东园升级及设施",
+        "url": "https://www.yuexiu.gov.cn/zjyx/yxjd/gzjdgms/content/post_8663024.html"
+      },
+      {
+        "label": "广州日报 · 重展实拍",
+        "url": "https://huacheng.gz-cmc.com/pages/2021/09/01/7ccd3c5ac8784732bfcdb2c5d3fe9213.html"
+      },
+      {
+        "label": "粤港澳文旅资讯网 · 红楼与地址",
+        "url": "https://www.prdculture.org.cn/ygawlzxw/wzwhycr/202512/70b89d98e96f476f886e43aef243b32c.shtml"
+      }
+    ],
+    "referenceUrl": "https://huacheng.gz-cmc.com/pages/2021/09/01/7ccd3c5ac8784732bfcdb2c5d3fe9213.html",
+    "referenceLabel": "广州日报 · 重展实拍",
+    "shots": [
+      {
+        "name": "东园门楼街面",
+        "stand": "站在东园横路公共边缘正对门楼，给进出留空间。",
+        "subject": "东园门楼、砖石与现代街道。",
+        "frame": "用中等广角保正立面，优先看侧光。",
+        "light": "上午。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2021/09/01/7ccd3c5ac8784732bfcdb2c5d3fe9213.html",
+        "referenceLabel": "广州日报 · 重展实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "媒体有旧址实景。"
+      },
+      {
+        "name": "门楼内进院一侧",
+        "stand": "入门后从院内通行边缘回望门楼一侧。",
+        "subject": "门洞把巷外的光和院内框进同一张。",
+        "frame": "用竖幅卡住门缘，在门洞较亮处测光。",
+        "light": "白天。",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/gzjdgms/content/post_8663024.html",
+        "basisLabel": "越秀区政府 · 东园升级及设施",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "荷花池步道",
+        "stand": "在池前公开步道上斜看水面和红楼。",
+        "subject": "水池前景、园林与砖红色建筑。",
+        "frame": "借水面留一点倒影，风大时拍池岸树线。",
+        "light": "薄阴或下午。",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/gzjdgms/content/post_8663024.html",
+        "referenceLabel": "越秀区政府 · 东园升级及设施",
+        "evidenceLevel": "同场景参考",
+        "evidence": "官方图文同时确认荷花池和红楼。"
+      },
+      {
+        "name": "工运丰碑侧面",
+        "stand": "循院内标示至丰碑外的公共停留位，取纪念体块与院落。",
+        "subject": "增强纪念地辨识度的局部或中景。",
+        "frame": "用2×压碑面，从告示允许停留处拍。",
+        "light": "日间侧光。",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/gzjdgms/content/post_8663024.html",
+        "basisLabel": "越秀区政府 · 东园升级及设施",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "红楼外墙前",
+        "stand": "从红楼前可站区域侧向门窗系统取景。",
+        "subject": "两层红楼的立面节奏与开放院地。",
+        "frame": "横图先看是否要带回旧园门楼作为远角。",
+        "light": "下午或阴天。",
+        "referenceUrl": "https://www.prdculture.org.cn/ygawlzxw/wzwhycr/202512/70b89d98e96f476f886e43aef243b32c.shtml",
+        "referenceLabel": "粤港澳文旅资讯网 · 红楼与地址",
+        "evidenceLevel": "同场景参考",
+        "evidence": "粤港澳文旅公共资料确认红楼样貌及建筑属性。"
+      }
+    ]
+  },
+  {
+    "name": "广东科学馆大楼",
+    "district": "越秀区",
+    "address": "连新路171号，中山纪念堂西侧",
+    "style": "建国初期公共建筑、对称立面、老城街景",
+    "transit": "地铁2号线纪念堂站下，沿连新路至171号，按馆名找到南侧主入口。",
+    "light": "上午｜下午｜阴天",
+    "walk": "连新路门牌 → 南侧入口 → 沿街侧翼。",
+    "intro": "科学馆的建筑以明显中轴和工字形总平面布局为特征。攻略以街面和建筑公共外观为主。可以把主入口的正向构图与连新路上看侧翼的斜线配成一组。",
+    "access": "地铁2号线纪念堂站下，沿连新路至171号，按馆名找到南侧主入口。",
+    "visit": "先在连新路核对科学馆门牌和建筑朝向，再从公开街侧寻找能看到南侧入口的角度，沿外侧公众道路走到能看见侧翼的地方。",
+    "practical": "场馆接待活动和楼内开放状态以管理方为准。日常可以从公开街面拍建筑。交通干道边需保留行人通行位置。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Kimi",
+        "rowid": "GZ356"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广州市住建局 · 大楼平面、年代与建筑图",
+        "url": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/whss/content/post_2581232.html"
+      },
+      {
+        "label": "城市地名与历史建筑清单",
+        "url": "https://www.gz.gov.cn/zwgk/fggw/szfwj/content/post_8423912.html"
+      }
+    ],
+    "referenceUrl": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/whss/content/post_2581232.html",
+    "referenceLabel": "广州市住建局 · 大楼平面、年代与建筑图",
+    "shots": [
+      {
+        "name": "南侧主入口街面",
+        "stand": "靠公开路缘取南面入口，在公众通行区留出正向距离。",
+        "subject": "四层主体与中轴对称。",
+        "frame": "用2×或等效35毫米调整高度，避免仰拍到顶角塌下。",
+        "light": "上午或阴天。",
+        "referenceUrl": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/whss/content/post_2581232.html",
+        "referenceLabel": "广州市住建局 · 大楼平面、年代与建筑图",
+        "evidenceLevel": "同场景参考",
+        "evidence": "住建局历史建筑条目提供建筑外观和南向主入口。"
+      },
+      {
+        "name": "连新路外侧斜角",
+        "stand": "沿科学馆外侧公开人行道站在可看见侧翼位置，侧看两轴体量。",
+        "subject": "不同方向的开间和左右翼体量关系。",
+        "frame": "以街边树木作为前侧框景，避免拍入室内。",
+        "light": "下午。",
+        "basisUrl": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/whss/content/post_2581232.html",
+        "basisLabel": "广州市住建局 · 大楼平面、年代与建筑图",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "连新路门牌与围界",
+        "stand": "从人行道靠近171号门牌的一侧取门牌、墙体和背景立面。",
+        "subject": "小尺度街道标识与大体量公共建筑同框。",
+        "frame": "选择能读出门牌的窄竖幅，将沿街人流作为边缘。",
+        "light": "白天阴天。",
+        "basisUrl": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/whss/content/post_2581232.html",
+        "basisLabel": "广州市住建局 · 大楼平面、年代与建筑图",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "友谊剧院",
+    "district": "越秀区",
+    "address": "人民北路696号",
+    "style": "岭南庭院式剧场、门厅、演出灯景",
+    "transit": "地铁2号线越秀公园站出站，沿人民北路步行至友谊剧院。",
+    "light": "上午｜下午｜阴天",
+    "walk": "人民北路街面 → 主入口 → 允许开放的庭院与前厅。",
+    "intro": "佘畯南主持设计的友谊剧院把庭院感与现代剧场结构放在同一处。街面和入口可以独立拍，购票赶演出时可以多留几分钟看前场与庭院空间。",
+    "access": "地铁2号线越秀公园站出站，沿人民北路步行至友谊剧院。",
+    "visit": "由人民北路走到主入口外，先拍剧院招牌和较宽的建筑前场。入场时随票务指引，在准许停留的区域看前厅。庭院能否进入取决于运营安排。",
+    "practical": "入场按排期或购票，演出时尊重禁拍、禁闪光及观众通行。只拍外景可在人民北路公开步道完成。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Kimi",
+        "rowid": "GZ359"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广州市住建局 · 友谊剧院历史建筑档案",
+        "url": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/whss/content/post_2581233.html"
+      },
+      {
+        "label": "粤港澳文旅资讯网 · 场地与庭院",
+        "url": "https://www.prdculture.org.cn/ygawlzxw/yccdg/202406/82fa75c05edd466caf7b3969327b35f5.shtml"
+      }
+    ],
+    "referenceUrl": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/whss/content/post_2581233.html",
+    "referenceLabel": "广州市住建局 · 友谊剧院历史建筑档案",
+    "shots": [
+      {
+        "name": "人民北路正对入口",
+        "stand": "在人民北路公众路面较宽处朝剧院入口看。",
+        "subject": "西向入口、剧场招牌和外部建筑体量。",
+        "frame": "横幅保持主构造垂直，保留剧院前人行空间。",
+        "light": "下午至傍晚。",
+        "referenceUrl": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/whss/content/post_2581233.html",
+        "referenceLabel": "广州市住建局 · 友谊剧院历史建筑档案",
+        "evidenceLevel": "同场景参考",
+        "evidence": "住建局档案有历史建筑实景及方向。"
+      },
+      {
+        "name": "剧院入口台前一角",
+        "stand": "沿允许到的前场走到入口斜侧，取入口深度与檐线。",
+        "subject": "低檐口、演出布告和几何门面。",
+        "frame": "先取檐口线，再把零星行人安排到画面边缘。",
+        "light": "下午和开演前。",
+        "basisUrl": "https://www.prdculture.org.cn/ygawlzxw/yccdg/202406/82fa75c05edd466caf7b3969327b35f5.shtml",
+        "basisLabel": "粤港澳文旅资讯网 · 场地与庭院",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "庭院边缘",
+        "stand": "活动允许时沿公共观众通道到庭院边侧，拍开敞院落与旁侧楼体。",
+        "subject": "庭院式剧场的内外开合。",
+        "frame": "试1×给铺装保留一部分。营业不开放时从门区取景。",
+        "light": "白天或夜场前。",
+        "basisUrl": "https://www.prdculture.org.cn/ygawlzxw/yccdg/202406/82fa75c05edd466caf7b3969327b35f5.shtml",
+        "basisLabel": "粤港澳文旅资讯网 · 场地与庭院",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "前厅里朝入口",
+        "stand": "从有拍摄许可的前厅边线朝入口方向回拍。",
+        "subject": "室内顶面、入口光线和演出氛围。",
+        "frame": "手机手持并收短停留，别倚靠人流栏。",
+        "light": "开演前。",
+        "basisUrl": "https://www.prdculture.org.cn/ygawlzxw/yccdg/202406/82fa75c05edd466caf7b3969327b35f5.shtml",
+        "basisLabel": "粤港澳文旅资讯网 · 场地与庭院",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "大小马站书院群",
+    "district": "越秀区",
+    "address": "小马站、流水井一带，书院分布于相邻街巷",
+    "style": "广府书院、窄巷、牌匾和文保记录",
+    "transit": "地铁1或2号线公园前站出，按北京路西侧的小马站和流水井导向步行。",
+    "light": "上午｜下午｜阴天",
+    "walk": "小马站 → 见大书院 → 流水井 → 考亭和冠英 → 北京路。",
+    "intro": "书院各有门牌，间隔很短。作为一处步行攻略把考亭书院、冠英家塾和见大书院串联，现场容易按编号依次辨认。留意街区活化项目公示和施工围挡。",
+    "access": "地铁1或2号线公园前站出，按北京路西侧的小马站和流水井导向步行。",
+    "visit": "先沿小马站找到见大书院，再转流水井看相隔一巷的考亭与冠英。走完这段可以接北京路千年古道。若开放有变化，以能够从公共巷内观察的几家为主。",
+    "practical": "书院牌面和居住、馆用边界分开处理，勿越围挡或进入未开放的内部。项目逐步修缮，以当日公告为准。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Kimi",
+        "rowid": "GZ362"
+      },
+      {
+        "source": "Kimi",
+        "rowid": "GZ363"
+      },
+      {
+        "source": "Kimi",
+        "rowid": "GZ364"
+      }
+    ],
+    "sources": [
+      {
+        "label": "北京路文化旅游区 · 书院群建筑、门牌和现场图",
+        "url": "https://www.beijinglu.yuexiu.gov.cn/bjl/sj_bjl/lydl_bjl_sj/jd_bjl_sj/gsyq_bjl_sj/index.shtml"
+      },
+      {
+        "label": "越秀区政府 · 街区保护活化项目公示",
+        "url": "https://www.yuexiu.gov.cn/yxdt/tzgg/content/post_10987472.html"
+      },
+      {
+        "label": "羊城晚报 · 书院群历史资料",
+        "url": "https://ysln.ycwb.com/content/2025-02/06/content_53222244.html"
+      }
+    ],
+    "referenceUrl": "https://www.beijinglu.yuexiu.gov.cn/bjl/sj_bjl/lydl_bjl_sj/jd_bjl_sj/gsyq_bjl_sj/index.shtml",
+    "referenceLabel": "北京路文化旅游区 · 书院群建筑、门牌和现场图",
+    "shots": [
+      {
+        "name": "小马站21号见大书院门外",
+        "stand": "站在小马站21号对面的公开可通行侧，近处人多时取窄角度。",
+        "subject": "民居街巷中的书院门面和门牌。",
+        "frame": "手机2×注意检查竖线，留一角铺地看清年代与社区关系。",
+        "light": "上午或阴天。",
+        "referenceUrl": "https://www.beijinglu.yuexiu.gov.cn/bjl/sj_bjl/lydl_bjl_sj/jd_bjl_sj/gsyq_bjl_sj/index.shtml",
+        "referenceLabel": "北京路文化旅游区 · 书院群建筑、门牌和现场图",
+        "evidenceLevel": "同场景参考",
+        "evidence": "官方导览核对见大书院地址和现场环境。"
+      },
+      {
+        "name": "流水井35号考亭书院",
+        "stand": "转到流水井35号，在不挡巷道的一侧朝建筑入口拍。",
+        "subject": "小型书院的直接外观和巷道尺度。",
+        "frame": "以正面为主。对面空间过窄可用35毫米附近从侧向拍。",
+        "light": "日间柔光。",
+        "basisUrl": "https://www.beijinglu.yuexiu.gov.cn/bjl/sj_bjl/lydl_bjl_sj/jd_bjl_sj/gsyq_bjl_sj/index.shtml",
+        "basisLabel": "北京路文化旅游区 · 书院群建筑、门牌和现场图",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "流水井38号冠英家塾",
+        "stand": "过相邻巷口走至流水井38号外面，朝有书塾牌匾的方向取景。",
+        "subject": "书塾沿街立面和相邻旧墙。",
+        "frame": "中焦取牌面与木作关系，不掠入住户空间。",
+        "light": "上午。",
+        "referenceUrl": "https://www.beijinglu.yuexiu.gov.cn/bjl/sj_bjl/lydl_bjl_sj/jd_bjl_sj/gsyq_bjl_sj/index.shtml",
+        "referenceLabel": "北京路文化旅游区 · 书院群建筑、门牌和现场图",
+        "evidenceLevel": "同场景参考",
+        "evidence": "官方导览介绍冠英家塾及牌匾。"
+      },
+      {
+        "name": "两院之间的公共巷口",
+        "stand": "在考亭与冠英相隔的公共巷口向纵深拍，维持正常通行。",
+        "subject": "书院相邻关系与狭窄老城道路一并入镜。",
+        "frame": "让左右的墙体保留可辨边线。",
+        "light": "午后较柔时。",
+        "basisUrl": "https://www.beijinglu.yuexiu.gov.cn/bjl/sj_bjl/lydl_bjl_sj/jd_bjl_sj/gsyq_bjl_sj/index.shtml",
+        "basisLabel": "北京路文化旅游区 · 书院群建筑、门牌和现场图",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "流动的施工与街巷边界",
+        "stand": "随现有行人路线走到公开信息牌，面向可见的旧墙与活化说明。",
+        "subject": "街区保护过程与老建筑对照。",
+        "frame": "图文纪实取构件与公告标题，工程边界外拍。",
+        "light": "白天。",
+        "basisUrl": "https://www.yuexiu.gov.cn/yxdt/tzgg/content/post_10987472.html",
+        "basisLabel": "越秀区政府 · 街区保护活化项目公示",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "一方东山文化创意园",
+    "district": "越秀区",
+    "address": "东山口庙前西街片区，导航一方东山",
+    "style": "旧建筑商街、潮流街拍、展览和人像",
+    "transit": "地铁1或6号线东山口站，沿庙前西街步行至园区开放入口。",
+    "light": "上午｜下午｜阴天",
+    "walk": "庙前西街 → 园区入口 → 公共商街 → 二期开放空间。",
+    "intro": "一方东山把老商圈空间转成园区式公共商业与艺术动线。与东山口新河浦的里巷相比，这里有独立园区入口和较集中的当代门面、活动空间。前后可以连着拍。",
+    "access": "地铁1或6号线东山口站，沿庙前西街步行至园区开放入口。",
+    "visit": "从庙前西街的园区口进入，先看一期沿街商铺，再找园内公开通道及二期开放区。光线好时优先在门面和屋檐两侧拍。留到最后的室内内容由当期展览决定。",
+    "practical": "店内及展厅根据当期规定，路面商拍先问园区。与附近街区一起走时优先将私人院落和商用开放入口区区分。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "GPT",
+        "rowid": "GZ003"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀区政府 · 一方东山园区",
+        "url": "https://www.yuexiu.gov.cn/zjyx/yxjd/bgjq/content/post_8666813.html"
+      },
+      {
+        "label": "B站原作 · 一方东山与庙前西街 Citywalk",
+        "url": "https://www.bilibili.com/video/BV1P64y1L7Hg/"
+      },
+      {
+        "label": "信息时报 · 二期园区开放实景",
+        "url": "https://xxsb.gz-cmc.com/pages/2025/09/27/9f80105ad5d14e12817cbccbf68e9184.html"
+      }
+    ],
+    "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/bgjq/content/post_8666813.html",
+    "referenceLabel": "越秀区政府 · 一方东山园区",
+    "shots": [
+      {
+        "name": "庙前西街园口",
+        "stand": "沿庙前西街接近主入口，在公开街面的安全侧从斜前方拍。",
+        "subject": "旧街界面、园区入口和人流。",
+        "frame": "用1×拍入口与旁边几米立面，不在门前等太久。",
+        "light": "上午或下午。",
+        "referenceUrl": "https://www.bilibili.com/video/BV1P64y1L7Hg/",
+        "referenceLabel": "B站原作 · 一方东山与庙前西街 Citywalk",
+        "evidenceLevel": "同场景参考",
+        "evidence": "原作者街拍动线包含园区与相邻街道。"
+      },
+      {
+        "name": "一期商业橱窗外侧",
+        "stand": "从园内公开步道在临街商铺的侧缘找玻璃和墙线。",
+        "subject": "实物及倒影与走动人物的城市街拍。",
+        "frame": "取一个环境中景，避开过亮广告及可识别顾客。",
+        "light": "下午。",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/bgjq/content/post_8666813.html",
+        "basisLabel": "越秀区政府 · 一方东山园区",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "二期公开文化空间入口",
+        "stand": "循园区二期导向，到允许候场或通行的边缘向主口拍。",
+        "subject": "开放活动场所与老城中嵌入的新结构。",
+        "frame": "横竖各尝试一张，现场换展时别跨施工带。",
+        "light": "下午至傍晚。",
+        "referenceUrl": "https://xxsb.gz-cmc.com/pages/2025/09/27/9f80105ad5d14e12817cbccbf68e9184.html",
+        "referenceLabel": "信息时报 · 二期园区开放实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "到访报道确认二期开园和设施布局。"
+      },
+      {
+        "name": "园内街角回望庙前西街",
+        "stand": "从园内接街的小空间回望外侧人行道。",
+        "subject": "老街屋檐与新店面在同一框景。",
+        "frame": "手机2×收入口处人物，拍一次自然走动。",
+        "light": "斜侧光。",
+        "basisUrl": "https://www.bilibili.com/video/BV1P64y1L7Hg/",
+        "basisLabel": "B站原作 · 一方东山与庙前西街 Citywalk",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "高第街与许地",
+    "district": "越秀区",
+    "address": "高第街及许地旧巷，近北京南路与起义路",
+    "style": "旧式商街、许氏建筑群、街巷纪实",
+    "transit": "地铁6号线北京路站或2/6号线海珠广场站后步行，导航高第街许地。",
+    "light": "上午｜下午｜阴天",
+    "walk": "高第街主街 → 许地门楼 → 家庙外 → 故居旧址巷口。",
+    "intro": "高第街上是商业街景，许地窄巷里留存许氏家庙、门楼和故居旧址。由一条热闹街拐入很静的巷子，整组照片可用这段空间变化串起来。",
+    "access": "地铁6号线北京路站或2/6号线海珠广场站后步行，导航高第街许地。",
+    "visit": "从公共街面追踪高第街牌与路口，找到许地门楼后进开放公共巷道。走访许氏家庙和许广平故居旧址外部，不妨在巷内观察灰砖、旧门和连续墙面。",
+    "practical": "改造可能分段围蔽。仅走通行明确的公共巷，家庙、故居内部和私有住处按现场许可。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Gemini",
+        "rowid": "GZ-237"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广东省侨办 · 许地修缮与家庙",
+        "url": "https://www.qb.gd.gov.cn/jrqx/content/post_989362.html"
+      },
+      {
+        "label": "越秀区政府 · 高第街保护调查",
+        "url": "https://www.yuexiu.gov.cn/yxdt/tzgg/content/post_9173305.html"
+      },
+      {
+        "label": "到访摄影游记 · 高第街许地",
+        "url": "https://gs.ctrip.com/html5/you/travels/152/4048018.html"
+      }
+    ],
+    "referenceUrl": "https://gs.ctrip.com/html5/you/travels/152/4048018.html",
+    "referenceLabel": "到访摄影游记 · 高第街许地",
+    "shots": [
+      {
+        "name": "高第街入口商业线",
+        "stand": "在高第街主街的人行区域靠公开入口观察商街的纵深。",
+        "subject": "骑楼商铺与过去商业街的尺度。",
+        "frame": "光暗较大用中焦保持两侧店门细节。",
+        "light": "上午。",
+        "referenceUrl": "https://gs.ctrip.com/html5/you/travels/152/4048018.html",
+        "referenceLabel": "到访摄影游记 · 高第街许地",
+        "evidenceLevel": "同场景参考",
+        "evidence": "到访游记含高第街实景。"
+      },
+      {
+        "name": "许地门楼前公开巷",
+        "stand": "找到许地门楼，在街口斜侧公开地面拍。",
+        "subject": "门楼作为进入街中街的地标。",
+        "frame": "横图保门楼及其出入口位置，不堵窄巷。",
+        "light": "阴天。",
+        "basisUrl": "https://www.qb.gd.gov.cn/jrqx/content/post_989362.html",
+        "basisLabel": "广东省侨办 · 许地修缮与家庙",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "拜庭许大夫家庙外",
+        "stand": "沿巷找家庙标示，停在可通行地面从侧前方望外观。",
+        "subject": "家庙构件夹在居住和城市旧街之间。",
+        "frame": "部分构件用2×从一侧拍细节。",
+        "light": "上午薄云。",
+        "referenceUrl": "https://www.qb.gd.gov.cn/jrqx/content/post_989362.html",
+        "referenceLabel": "广东省侨办 · 许地修缮与家庙",
+        "evidenceLevel": "同场景参考",
+        "evidence": "侨办图文可核对家庙与许地修缮形态。"
+      },
+      {
+        "name": "许广平故居旧址巷边",
+        "stand": "在现场指示所示的33–35号一带，仅在公开巷道取外观门牌和周围。",
+        "subject": "门牌、旧墙及居民巷尺度。",
+        "frame": "竖幅让入巷墙面形成引导线，不窥住宅窗。",
+        "light": "白天。",
+        "basisUrl": "https://www.yuexiu.gov.cn/yxdt/tzgg/content/post_9173305.html",
+        "basisLabel": "越秀区政府 · 高第街保护调查",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ]
+  },
+  {
+    "name": "杨箕玉虚宫",
+    "district": "越秀区",
+    "address": "梅花村街道杨箕村雄镇大街2号",
+    "style": "社区庙宇、石刻、岭南屋脊和新旧街景",
+    "transit": "地铁1或5号线杨箕站后按雄镇大街2号导航。沿公众村街步行。",
+    "light": "上午｜下午｜阴天",
+    "walk": "杨箕站 → 雄镇大街 → 玉虚宫门楼 → 开放院落。",
+    "intro": "杨箕玉虚宫在社区街巷中有独立牌面。文物名录明确登记宫内石刻，常见画面则是青瓦庙宇和周围现代社区的并置。适合近景纪实，若顺路可再走梅花村老住宅。",
+    "access": "地铁1或5号线杨箕站后按雄镇大街2号导航。沿公众村街步行。",
+    "visit": "从雄镇大街先找宫门，拍现在的巷口与周围楼群。开门并允许参观时遵循指引到院内和石刻周边，再从原公众街巷离开。",
+    "practical": "仪式和社区活动时留出通道，不用灯直拍参拜者。石刻和庙宇内部以现场开放为准。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Gemini",
+        "rowid": "GZ-235"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀区政府 · 杨箕玉虚宫石刻文物名录",
+        "url": "https://www.yuexiu.gov.cn/yxdt/rdzt/zdlyxxgk/shgysyjs/content/post_3523038.html"
+      },
+      {
+        "label": "Wikimedia Commons · 杨箕玉虚宫外观",
+        "url": "https://commons.wikimedia.org/wiki/File:Guangzhou_Yangji_Yuxugong_20230428.142529.jpg"
+      }
+    ],
+    "referenceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_Yangji_Yuxugong_20230428.142529.jpg",
+    "referenceLabel": "Wikimedia Commons · 杨箕玉虚宫外观",
+    "shots": [
+      {
+        "name": "雄镇大街门面",
+        "stand": "从雄镇大街2号外侧公众路面看玉虚宫门楼。",
+        "subject": "门头、灰瓦、神庙和社区街巷。",
+        "frame": "35毫米斜取门楼，正路安静时再补一张近正视。",
+        "light": "上午或阴天。",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_Yangji_Yuxugong_20230428.142529.jpg",
+        "referenceLabel": "Wikimedia Commons · 杨箕玉虚宫外观",
+        "evidenceLevel": "同场景参考",
+        "evidence": "授权实拍直接对应杨箕玉虚宫外观。",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Yangji_Yuxugong_20230428.142529.jpg"
+      },
+      {
+        "name": "宫外转角看楼群",
+        "stand": "站在宫门邻接的公开街巷转弯，侧看屋檐与周边楼体。",
+        "subject": "旧檐线和现代居住楼形成新旧叠层。",
+        "frame": "手机1×保屋脊和一段街面，不让背景高楼盖过门楼。",
+        "light": "下午。",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_Yangji_Yuxugong_20230428.142529.jpg",
+        "referenceLabel": "Wikimedia Commons · 杨箕玉虚宫外观",
+        "evidenceLevel": "同场景参考",
+        "evidence": "同地外观图可核对屋檐，转弯视线依现场。"
+      },
+      {
+        "name": "公众院内石刻一侧",
+        "stand": "在现场确认允许进入和拍摄时，从石刻参观线外靠旁边观察。",
+        "subject": "庙内石刻、文字与空间关系。",
+        "frame": "用2×控制透视，暗面保持手持，不用闪光灯。",
+        "light": "白天散射光。",
+        "basisUrl": "https://www.yuexiu.gov.cn/yxdt/rdzt/zdlyxxgk/shgysyjs/content/post_3523038.html",
+        "basisLabel": "越秀区政府 · 杨箕玉虚宫石刻文物名录",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      }
+    ],
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Yangji_Yuxugong_20230428.142529.jpg"
+  }
+]

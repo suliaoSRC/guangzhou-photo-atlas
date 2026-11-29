@@ -500,12 +500,27 @@ def published_baseline(catalog):
     return places
 
 
+def validate_shots(path, name, shots):
+    for field in ('name', 'stand', 'subject', 'frame', 'light'):
+        if any(not shot.get(field) for shot in shots):
+            raise ValueError(f'{path.name}: {name} 有机位缺少 {field}')
+    for field in ('name', 'stand'):
+        if len({shot[field].strip() for shot in shots}) != len(shots):
+            raise ValueError(f'{path.name}: {name} 有重复机位 {field}')
+    for shot in shots:
+        if shot.get('referenceKind') == 'subject-text' and shot.get('referenceUrl'):
+            shot['basisUrl'] = shot.pop('referenceUrl')
+            shot['basisLabel'] = shot.pop('referenceLabel', '查看地物资料')
+
+
 def expanded_places(baseline):
     keys = {name_key(p['name'], p['district'][:-1]) for p in baseline}
     places = []
     fields = ('name', 'district', 'address', 'style', 'light', 'transit', 'walk',
               'intro', 'access', 'visit', 'practical', 'sources', 'shots')
-    for path in sorted((ROOT / 'data').glob('expansion-*.json')):
+    paths = sorted((ROOT / 'data').glob('expansion-*.json'),
+                   key=lambda path: (path.name.startswith('expansion-import-'), path.name))
+    for path in paths:
         for item in json.loads(path.read_text(encoding='utf-8-sig')):
             if article := item.pop('article', None):
                 item = {**article, **item}
@@ -520,23 +535,35 @@ def expanded_places(baseline):
             if key in keys:
                 raise ValueError(f'{path.name}: 地点重复 {name}（{district}区）')
             keys.add(key)
-            for field in ('name', 'stand', 'subject', 'frame', 'light'):
-                if any(not shot.get(field) for shot in item['shots']):
-                    raise ValueError(f'{path.name}: {name} 有机位缺少 {field}')
-            for field in ('name', 'stand'):
-                if len({shot[field].strip() for shot in item['shots']}) != len(item['shots']):
-                    raise ValueError(f'{path.name}: {name} 有重复机位 {field}')
-            for shot in item['shots']:
-                if shot.get('referenceKind') == 'subject-text' and shot.get('referenceUrl'):
-                    shot['basisUrl'] = shot.pop('referenceUrl')
-                    shot['basisLabel'] = shot.pop('referenceLabel', '查看地物资料')
+            validate_shots(path, name, item['shots'])
             item['district'] = district + '区'
             if item.get('tag') not in STYLE:
                 item['tag'] = classify(name + ' ' + (item.get('tag') or ''))
             item['quality'] = '详查'
-            item['edition'] = '2026-11-expansion'
+            item['edition'] = 'attachment-import' if item.get('importBatch') else '2026-11-expansion'
             places.append(item)
     return places
+
+
+def add_attachment_shots(places):
+    by_id = {p['id']: p for p in places}
+    count = 0
+    for path in sorted((ROOT / 'data').glob('attachment-shots*.json')):
+        for addition in json.loads(path.read_text(encoding='utf-8-sig')):
+            place = by_id[addition['placeId']]
+            validate_shots(path, place['name'], addition['shots'])
+            existing_names = {s['name'].strip() for s in place['shots']}
+            existing_stands = {s['stand'].strip() for s in place['shots']}
+            for shot in addition['shots']:
+                if shot['name'].strip() in existing_names or shot['stand'].strip() in existing_stands:
+                    raise ValueError(f"{path.name}: {place['name']} 已收录 {shot['name']}")
+                shot['importBatch'] = True
+                place['shots'].append(shot)
+                count += 1
+            old_urls = {source['url'] for source in place['sources']}
+            place['sources'].extend(source for source in addition.get('sources', []) if source['url'] not in old_urls)
+            place['quality'] = '详查'
+    return count
 
 
 def build(skip_images):
@@ -544,8 +571,6 @@ def build(skip_images):
     baseline = published_baseline(make_places())
     expansion = expanded_places(baseline)
     places = baseline + expansion
-    if not skip_images:
-        enrich(places)
     ids = set()
     for item in places:
         item['id'] = item.get('id') or '-'.join(lazy_pinyin(item['district'][:-1] + item['name'])).lower()
@@ -557,10 +582,14 @@ def build(skip_images):
             index += 1
         ids.add(unique)
         item['id'] = unique
+    supplements = add_attachment_shots(places)
+    if not skip_images:
+        enrich(places)
+    for item in places:
         item['nav'] = map_link(item['name'], item['district'])
         for shot in item['shots']:
             shot['nav'] = map_link(item['name'], item['district'], shot)
-            if item.get('edition'):
+            if item.get('edition') or shot.get('importBatch'):
                 shot['navPrecision'] = ('coordinate' if '/marker?' in shot['nav'] else
                                         'landmark' if shot.get('mapName') else 'place')
     aliases = {p['name']: p['id'] for p in places}
@@ -574,12 +603,16 @@ def build(skip_images):
     shot_photos = sum(bool(shot.get('photo')) for shot in shots)
     originals = sum(bool(shot.get('referenceUrl') or shot.get('photoPage')) and not shot.get('photo') for shot in shots)
     expansion_shots = [shot for item in expansion for shot in item['shots']]
+    imports = [item for item in expansion if item.get('importBatch')]
     data = {'places': places, 'routes': routes, 'counts': {'places': len(places), 'shots': len(shots),
              'photos': photos_count, 'shotPhotos': shot_photos, 'originals': originals,
              'missing': len(shots) - shot_photos - originals,
              'expansionPlaces': len(expansion), 'expansionShots': len(expansion_shots),
              'expansionWithFive': sum(len(p['shots']) >= 5 for p in expansion),
              'expansionWithTwenty': sum(len(p['shots']) >= 20 for p in expansion),
+             'importedPlaces': len(imports),
+             'importedShots': sum(len(p['shots']) for p in imports),
+             'attachmentShots': supplements,
              'detailed': sum(p['quality'] == '详查' for p in places)}, 'updated': '2026-11-30'}
     out = DOCS / 'data.json.new'
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')

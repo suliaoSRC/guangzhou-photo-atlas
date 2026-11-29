@@ -1,0 +1,233 @@
+[
+  {
+    "name": "教育路何氏书院旧址",
+    "district": "越秀区",
+    "address": "越秀区教育路75号，历史建筑保护重点为临街门楼",
+    "style": "岭南文化｜门楼细节｜旧城纪实",
+    "transit": "地铁公园前站出站，走吉祥路、教育路方向，按门牌定位到75号。",
+    "light": "上午｜阴天",
+    "walk": "约 15–25 分钟。",
+    "intro": "教育路这处历史建筑以门楼和原物石匾辨认。现存外观规模较小，适合在教育路散步时拍一张街巷与门楼关系，再拍局部。它和流水井的庐江书院是不同门牌。",
+    "access": "地铁公园前站出站，走吉祥路、教育路方向，按门牌定位到75号。",
+    "visit": "沿教育路看清门牌后，在门楼可见的公开人行道停留。先保留整个门楼，再移到斜对面拍材料。附近可步行接大小马站书院群或药洲遗址。",
+    "practical": "该处没有核实到自由入内的参观安排。临街门楼为拍摄主体。通道窄时让行，拍摄避免对准有人居住的门窗内侧。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Kimi",
+        "rowid": "GZ361"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀区 · 教育路75号门楼价值评估含现状图",
+        "url": "https://www.yuexiu.gov.cn/attachment/7/7424/7424719/9173262.pdf"
+      },
+      {
+        "label": "广州规划和自然资源局 · 北京路历史文化街区保护规划",
+        "url": "https://ghzyj.gz.gov.cn/attachment/7/7455/7455589/9233715.pdf"
+      }
+    ],
+    "referenceUrl": "https://www.yuexiu.gov.cn/attachment/7/7424/7424719/9173262.pdf",
+    "referenceLabel": "越秀区 · 教育路75号门楼价值评估含现状图",
+    "shots": [
+      {
+        "name": "教育路门楼临街整体",
+        "stand": "教育路75号门楼公开街面可见处，依当天周围停放情况左右移动",
+        "subject": "门楼和所在街巷",
+        "frame": "取 35mm 正面或轻微斜角，把相邻街墙留一小段说明尺度。",
+        "light": "阴天",
+        "referenceUrl": "https://www.yuexiu.gov.cn/attachment/7/7424/7424719/9173262.pdf",
+        "referenceLabel": "越秀区 · 教育路75号门楼价值评估含现状图",
+        "evidenceLevel": "同场景参考",
+        "evidence": "可在价值评估内查找教育路何氏书塾旧址及门楼现状照片。"
+      },
+      {
+        "name": "门楼石匾与外墙细部",
+        "stand": "从同侧沿街短移到门洞外斜向前方，只使用公开街面",
+        "subject": "门楣原物、墙材与边缘",
+        "frame": "70–100mm 记录匾额与构件。不要仰得过高，尽量保留字形比例。",
+        "light": "柔和日光",
+        "referenceUrl": "https://www.yuexiu.gov.cn/attachment/7/7424/7424719/9173262.pdf",
+        "referenceLabel": "越秀区 · 教育路75号门楼价值评估含现状图",
+        "evidenceLevel": "同场景参考",
+        "evidence": "评估报告介绍并记录原物石匾和门楼。"
+      }
+    ]
+  },
+  {
+    "name": "淘金路与淘金社区",
+    "district": "越秀区",
+    "address": "越秀区华乐街淘金路与淘金东路公共街面，主站位以淘金女雕像附近为起点",
+    "style": "社区纪实｜老城坡道｜墙绘人像",
+    "transit": "地铁 5 号线淘金站出站后沿淘金路北行，地图上定位淘金社区或淘金女雕像再按当日交通指引走。",
+    "light": "上午｜下午",
+    "walk": "约 50–80 分钟。",
+    "intro": "淘金社区的日常画面在坡道、雕像和街坊经营的店面之间。2026 年区里发布的摄影活动记录了淘金女雕像、特色花箱和社区主题墙绘，这些主体与华侨新村的独立院落建筑可以分别拍摄。",
+    "access": "地铁 5 号线淘金站出站后沿淘金路北行，地图上定位淘金社区或淘金女雕像再按当日交通指引走。",
+    "visit": "先到淘金女雕像周边辨认公共通行线，接着沿淘金路拍底商与坡道。往淘金东路走一小段看坡势和住宅外缘。再按社区公开张贴或地图指示找墙绘，居民楼和内部庭院按管理规则通行。",
+    "practical": "上午街面较清净。按天气选择避免逆光的墙绘侧。用 35mm 交代坡度，用 50mm 对准人物和花箱。拍摄避免影响居民和上落货。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "32"
+      }
+    ],
+    "sources": [
+      {
+        "label": "越秀区 · 淘金社区摄影作品与更新地点",
+        "url": "https://www.yuexiu.gov.cn/ggfw/whfwkx/content/post_10667292.html"
+      },
+      {
+        "label": "广州越秀发布 · 淘金路及周边街巷",
+        "url": "https://static.nfnews.com/content/202512/05/c11968548.html?enterColumnId=2138"
+      },
+      {
+        "label": "街拍作者 · 淘金路街面影像",
+        "url": "https://www.youtube.com/watch?v=9DVbRDNTDG4"
+      }
+    ],
+    "referenceUrl": "https://www.yuexiu.gov.cn/ggfw/whfwkx/content/post_10667292.html",
+    "referenceLabel": "越秀区 · 淘金社区摄影作品与更新地点",
+    "shots": [
+      {
+        "name": "淘金女雕像外侧",
+        "stand": "淘金女雕像的公开步道，站在人行区边缘",
+        "subject": "雕像、花丛与社区入口环境",
+        "frame": "35mm 把花坛放下角，留出雕像上方的环境。",
+        "light": "白天",
+        "referenceUrl": "https://www.yuexiu.gov.cn/ggfw/whfwkx/content/post_10667292.html",
+        "referenceLabel": "越秀区 · 淘金社区摄影作品与更新地点",
+        "evidenceLevel": "同场景参考",
+        "evidence": "摄影展报道记录淘金女雕像景观。"
+      },
+      {
+        "name": "淘金路底商街边",
+        "stand": "沿淘金路在人行道可停留处斜向店铺与人行线路",
+        "subject": "花箱、底商招牌和送货行人",
+        "frame": "用 50mm 拍转角人物，花箱置于下方或侧前景。",
+        "light": "上午",
+        "referenceUrl": "https://www.yuexiu.gov.cn/ggfw/whfwkx/content/post_10667292.html",
+        "referenceLabel": "越秀区 · 淘金社区摄影作品与更新地点",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道记录社区底商和花箱，具体店型随经营变动。"
+      },
+      {
+        "name": "淘金东路坡道人行侧",
+        "stand": "淘金东路有明显高差的一段，从人行道朝上或朝下观察",
+        "subject": "坡道、街树、两侧楼体",
+        "frame": "用 35mm 顺坡拍，避免把机位挪到车行面。",
+        "light": "下午",
+        "basisUrl": "https://static.nfnews.com/content/202512/05/c11968548.html?enterColumnId=2138",
+        "basisLabel": "广州越秀发布 · 淘金路及周边街巷",
+        "evidenceLevel": "地物资料",
+        "evidence": "依据公开资料确认主体。现场站位和构图为拍摄建议。"
+      },
+      {
+        "name": "社区猫咪主题墙绘",
+        "stand": "从社区公开通道按墙绘现状找到主题画，留在公共地面",
+        "subject": "猫咪涂鸦与经过的街坊",
+        "frame": "横幅给墙绘留完整图案，人物在画面一角作环境尺度。",
+        "light": "阴天",
+        "referenceUrl": "https://www.yuexiu.gov.cn/ggfw/whfwkx/content/post_10667292.html",
+        "referenceLabel": "越秀区 · 淘金社区摄影作品与更新地点",
+        "evidenceLevel": "同场景参考",
+        "evidence": "摄影活动介绍有该壁画，具体可达位置以现场为准。"
+      }
+    ]
+  },
+  {
+    "name": "敬梓里文创社区",
+    "district": "荔湾区",
+    "address": "荔湾区光复北路敬梓里2号，一期老楼；二期入口在中山七路68-1号",
+    "style": "西关改造｜旧楼材质｜独立品牌空间",
+    "transit": "从地铁西门口站出站后沿中山七路步行，或从陈家祠站沿中山七路往光复北路走。到光复北路后按「敬梓里2号」定位一期。",
+    "light": "上午｜阴天｜午后",
+    "walk": "一期和二期约 50–90 分钟。",
+    "intro": "这里由西关居住空间改造成文创场所。一期藏在街背，适合用门巷、旧水泥墙和尺度紧凑的室内做前后对照。二期临中山七路，进入条件、品牌和摆设以当天为准。",
+    "access": "从地铁西门口站出站后沿中山七路步行，或从陈家祠站沿中山七路往光复北路走。到光复北路后按「敬梓里2号」定位一期。",
+    "visit": "在中山七路先识别公开二期入口，再从光复北路进到一期所在的敬梓里门巷。营业且允许拍摄时，按开放楼层慢走，先拍外墙，再拍公共楼梯、材料和市集陈设。",
+    "practical": "一期和二期经营时段可能不同。店内商品和人物先征求许可，门前狭窄处保持通行。遇闭店可拍公开巷口及老楼外观。",
+    "importBatch": true,
+    "inputRefs": [
+      {
+        "source": "Qwen",
+        "rowid": "19"
+      }
+    ],
+    "sources": [
+      {
+        "label": "广州日报 · 敬梓里文创社区现场图文",
+        "url": "https://huacheng.gz-cmc.com/pages/2020/12/17/800addd17824400fb13f912758775719.html"
+      },
+      {
+        "label": "广州网信办 · 敬梓里建筑与室内图文",
+        "url": "https://www.gzwxb.gov.cn/context/contextId/202971"
+      },
+      {
+        "label": "访客 · 敬梓里一二期位置和内景",
+        "url": "https://post.smzdm.com/zz/p/a44z2vnw/"
+      }
+    ],
+    "referenceUrl": "https://huacheng.gz-cmc.com/pages/2020/12/17/800addd17824400fb13f912758775719.html",
+    "referenceLabel": "广州日报 · 敬梓里文创社区现场图文",
+    "shots": [
+      {
+        "name": "光复北路敬梓里巷口",
+        "stand": "光复北路转入敬梓里的一侧，站在公开路边",
+        "subject": "巷牌、街面与背后的老楼",
+        "frame": "35mm 先交代大街到小巷的转折，再用竖图强调窄巷比例。",
+        "light": "阴天",
+        "referenceUrl": "https://www.gzwxb.gov.cn/context/contextId/202971",
+        "referenceLabel": "广州网信办 · 敬梓里建筑与室内图文",
+        "evidenceLevel": "同场景参考",
+        "evidence": "原文记录一期入口和老楼环境。"
+      },
+      {
+        "name": "一期两层老楼外墙",
+        "stand": "敬梓里2号临公开通道的外墙斜前",
+        "subject": "旧水泥、旧窗与新创意空间",
+        "frame": "用平视取一块旧墙和出入的现代元素，同画幅保留材料反差。",
+        "light": "上午",
+        "referenceUrl": "https://www.gzwxb.gov.cn/context/contextId/202971",
+        "referenceLabel": "广州网信办 · 敬梓里建筑与室内图文",
+        "evidenceLevel": "同场景参考",
+        "evidence": "图文明确介绍一期两层旧楼原始外墙。"
+      },
+      {
+        "name": "一期开放室内通道",
+        "stand": "营业允许时，从店铺公共通行的一侧看向邻近空间",
+        "subject": "旧楼内空间、陈设和通道",
+        "frame": "使用 24–35mm，人站在通道边，构图留出原结构接缝。",
+        "light": "午后",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2020/12/17/800addd17824400fb13f912758775719.html",
+        "referenceLabel": "广州日报 · 敬梓里文创社区现场图文",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道给出一期改造后空间，店铺以当天为准。"
+      },
+      {
+        "name": "中山七路二期入口",
+        "stand": "中山七路68-1号公开入口附近人行道",
+        "subject": "沿街入口和旧街连续线",
+        "frame": "用 35–50mm 从侧面记录入口和沿街背景。",
+        "light": "下午",
+        "referenceUrl": "https://post.smzdm.com/zz/p/a44z2vnw/",
+        "referenceLabel": "访客 · 敬梓里一二期位置和内景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "访客图文给出二期独立入口地址和所见。"
+      },
+      {
+        "name": "二期开放楼层公共空间",
+        "stand": "营业且明确开放的楼层过厅，沿场内指引走",
+        "subject": "多个独立品牌空间与室内线路",
+        "frame": "从通道边取悬挂标识和门洞，尽量用环境照避免可辨访客正脸。",
+        "light": "午后",
+        "referenceUrl": "https://post.smzdm.com/zz/p/a44z2vnw/",
+        "referenceLabel": "访客 · 敬梓里一二期位置和内景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "访客图文记录二期开放楼层与品牌，须复核当天通行。"
+      }
+    ]
+  }
+]

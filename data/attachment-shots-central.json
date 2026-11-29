@@ -1,0 +1,178 @@
+[
+  {
+    "placeId": "tian-he-huo-lu-shan-sen-lin-gong-yuan",
+    "shots": [
+      {
+        "name": "华快观光点远望车流",
+        "stand": "火炉山按开放登山路线到华快观光点，从步道边的开敞位置望向快速路。",
+        "subject": "山林开口中的快速路与城市交通。",
+        "frame": "保留近树和蜿蜒道路，等待一辆亮色车辆进入画面。",
+        "light": "晴天下午至蓝调，返程预留天光。",
+        "mapName": "火炉山森林公园 华快观光点远望车流",
+        "basisUrl": "https://www.bilibili.com/video/BV1xb4y1z7Bf/",
+        "evidence": "B站作者实拍火炉山；具体站位按步道标识。",
+        "referenceUrl": "https://www.bilibili.com/video/BV1xb4y1z7Bf/",
+        "referenceLabel": "B站作者实拍火炉山；具体站位按步道标识。",
+        "inputRefs": [
+          {
+            "source": "Kimi",
+            "rowid": "GZ017"
+          }
+        ],
+        "evidenceLevel": "原页场景参考"
+      }
+    ]
+  },
+  {
+    "placeId": "li-wan-ju-long-cun",
+    "shots": [
+      {
+        "name": "毓秀桥的村涌一侧",
+        "stand": "沿聚龙村公共村道走到毓秀桥，在桥旁可通行的水岸停下。",
+        "subject": "古桥、村屋与河涌。",
+        "frame": "把桥身横放在画面中段，上方留一排民居，下方给水面留空。",
+        "light": "早晨收倒影",
+        "mapName": "聚龙村 毓秀桥的村涌一侧",
+        "basisUrl": "https://www.thepaper.cn/newsDetail_forward_26363367",
+        "evidence": "村落报道；该桥构图为建议站位。",
+        "inputRefs": [
+          {
+            "source": "Kimi",
+            "rowid": "GZ107"
+          }
+        ],
+        "evidenceLevel": "地物资料"
+      },
+      {
+        "name": "聚龙街心公园回望巷口",
+        "stand": "在聚龙村街心公园的开放休息区朝村巷方向。",
+        "subject": "街坊活动与老宅街巷。",
+        "frame": "将有阴影的树或坐凳放在前景，远处的屋檐交代地点。",
+        "light": "傍晚",
+        "mapName": "聚龙村 聚龙街心公园回望巷口",
+        "basisUrl": "https://www.thepaper.cn/newsDetail_forward_26363367",
+        "evidence": "村落报道；街心公园构图为建议站位。",
+        "inputRefs": [
+          {
+            "source": "Kimi",
+            "rowid": "GZ108"
+          }
+        ],
+        "evidenceLevel": "地物资料"
+      },
+      {
+        "name": "聚龙古村5号院",
+        "stand": "聚龙村民居5号院；未订房、未获允许时止步村巷。",
+        "subject": "老宅天井、墙体与室内采光。",
+        "frame": "从开放门廊斜拍天井边缘，让湿润的青砖和屋顶天光形成反差。",
+        "light": "阴天或上午柔光",
+        "mapName": "聚龙村 聚龙古村5号院",
+        "basisUrl": "https://www.adaymag.com/2020/05/13/village-mansion-guangzhou.html",
+        "evidence": "经营空间旧貌图集；仅作已获准进入时的建筑参考。",
+        "referenceUrl": "https://www.adaymag.com/2020/05/13/village-mansion-guangzhou.html",
+        "referenceLabel": "经营空间旧貌图集；仅作已获准进入时的建筑参考。",
+        "inputRefs": [
+          {
+            "source": "Kimi",
+            "rowid": "GZ234"
+          }
+        ],
+        "evidenceLevel": "原页场景参考"
+      }
+    ]
+  },
+  {
+    "placeId": "li-wan-li-wan-bo-wu-guan",
+    "shots": [
+      {
+        "name": "逢源北街民俗馆门廊",
+        "stand": "在逢源北街82、84号附近依馆方指引进入西关民俗馆开放区。",
+        "subject": "西关大屋门厅、青砖与民俗陈列。",
+        "frame": "先沿街拍入口尺度，获准后再从门廊斜看内院明暗。",
+        "light": "上午柔光",
+        "mapName": "荔湾博物馆 逢源北街民俗馆门廊",
+        "basisUrl": "https://www.xiaohongshu.com/explore/6ad8a7e0000000002c01ff89",
+        "evidence": "同地点参访图文，门廊视线为建议站位。",
+        "inputRefs": [
+          {
+            "source": "GPT",
+            "rowid": "GZ061"
+          }
+        ],
+        "evidenceLevel": "地物资料"
+      }
+    ]
+  },
+  {
+    "placeId": "hai-zhu-hai-yin-da-qiao",
+    "shots": [
+      {
+        "name": "滨江东路找桥塔重合",
+        "stand": "沿滨江东路公共岸线行走，向海印桥和广州塔方向观察。",
+        "subject": "与海印桥结构重叠的广州塔。",
+        "frame": "沿岸小步侧移，使塔身落在桥梁轮廓间，把江面留在前景。",
+        "light": "傍晚有天光时",
+        "mapName": "海印大桥 滨江东路找桥塔重合",
+        "basisUrl": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/post_9227268.html",
+        "evidence": "海珠发布图集 · 滨江路（摄影 Ti_Amo_Yu）",
+        "referenceUrl": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/post_9227268.html",
+        "referenceLabel": "海珠发布图集 · 滨江路（摄影 Ti_Amo_Yu）",
+        "inputRefs": [
+          {
+            "source": "GPT",
+            "rowid": "GZ092"
+          }
+        ],
+        "evidenceLevel": "原页场景参考"
+      }
+    ]
+  },
+  {
+    "placeId": "li-wan-yue-hai-guan-jiu-zhi-guang-dong-hai-guan-bo-wu-guan",
+    "shots": [
+      {
+        "name": "沿江西路街对面看大钟楼",
+        "stand": "在粤海关旧址对面公共人行道或临江步道上，保持在车道外。",
+        "subject": "临江海关建筑、钟面与蓝调时段的车流。",
+        "frame": "选屋脊不被灯杆遮挡的位置，等一辆车横过建筑下缘后按快门。",
+        "light": "亮灯后约半小时内",
+        "mapName": "粤海关旧址（广东海关博物馆） 沿江西路街对面看大钟楼",
+        "basisUrl": "https://my.trip.com/moments/detail/guangzhou-152-129487898?locale=zh-MY",
+        "evidence": "作者蓝调建筑图文；车流的取景时机为建议。",
+        "referenceUrl": "https://my.trip.com/moments/detail/guangzhou-152-129487898?locale=zh-MY",
+        "referenceLabel": "作者蓝调建筑图文；车流的取景时机为建议。",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-032"
+          }
+        ],
+        "evidenceLevel": "原页场景参考"
+      }
+    ]
+  },
+  {
+    "placeId": "hai-zhu-hai-xin-qiao",
+    "shots": [
+      {
+        "name": "北岸引桥回看曲拱",
+        "stand": "在海心桥北端开放引桥的公共步行区，避开楼梯口。",
+        "subject": "前方曲拱与桥面共同拉出的弧线。",
+        "frame": "面向主跨把护栏留成两条引导线，等行人走入中段。",
+        "light": "上午侧光或蓝调",
+        "mapName": "海心桥 北岸引桥回看曲拱",
+        "basisUrl": "https://www.gz.gov.cn/zlgz/wlzx/tpxw/content/post_7350247.html",
+        "evidence": "广州市政府图集 · 海心桥步行视角",
+        "referenceUrl": "https://www.gz.gov.cn/zlgz/wlzx/tpxw/content/post_7350247.html",
+        "referenceLabel": "广州市政府图集 · 海心桥步行视角",
+        "inputRefs": [
+          {
+            "source": "Gemini",
+            "rowid": "GZ-067"
+          }
+        ],
+        "evidenceLevel": "原页场景参考"
+      }
+    ]
+  }
+]

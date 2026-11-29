@@ -1,0 +1,84 @@
+[
+  {
+    "placeId": "yue-xiu-ai-qun-da-sha",
+    "sources": [
+      {
+        "label": "文史广东 · 爱群大厦东楼与西楼照片",
+        "url": "https://www.gdwsw.gov.cn/wsgdsdjy/content/post_26063.html"
+      },
+      {
+        "label": "广州市商务局 · 爱群改造和旋转餐厅",
+        "url": "https://sw.gz.gov.cn/ztzl/gnmy/zxlzh/content/post_8789509.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "新爱群东楼街面正向",
+        "stand": "沿江西路113号公开人行道安全宽段，看向原西楼东侧的较新高层立面",
+        "subject": "1966年建成的新爱群东楼及现代立面",
+        "frame": "用 35–50mm 正视楼体让竖线稳定。若中焦幅面有限，先带出底部公共街面，再单拍窗格和结构。",
+        "light": "上午或阴天",
+        "mapName": "新爱群大厦",
+        "referenceUrl": "https://www.gdwsw.gov.cn/wsgdsdjy/content/post_26063.html",
+        "referenceLabel": "文史广东 · 新旧楼的历史与实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "参考报道区分东、西两座楼并附爱群实景，拍摄使用公共街面。",
+        "inputRefs": [
+          {
+            "source": "Kimi",
+            "rowid": "GZ366"
+          }
+        ]
+      },
+      {
+        "name": "长堤步道看爱群新旧楼",
+        "stand": "沿江西路对应爱群大厦的公共沿江步道，沿岸左右移动至两栋楼都可见",
+        "subject": "新爱群与爱群西楼的高度和建筑分期",
+        "frame": "先用 35mm 将江边交通与两栋楼放在一起，用 50mm 拍弧形西楼和东楼的接缝变化。",
+        "light": "傍晚到蓝调",
+        "referenceUrl": "https://www.gdwsw.gov.cn/wsgdsdjy/content/post_26063.html",
+        "referenceLabel": "文史广东 · 爱群大厦实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道照片可对照楼体，原图站位未明确。",
+        "inputRefs": [
+          {
+            "source": "Kimi",
+            "rowid": "GZ366"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-hong-cheng-gong-yuan",
+    "sources": [
+      {
+        "label": "海珠区 · 二沙岛与广州塔拍摄参考",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/post_9227268.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "二沙岛东端花池与广州塔",
+        "stand": "晴澜路宏城公园朝江的公开步道，沿花池边缘找广州塔向右或左错开的视线",
+        "subject": "季节性花卉、珠江边环境和广州塔",
+        "frame": "蹲至花池上缘至肩高之间，以 50–85mm 带花与塔。没有花期时改用草地、树丛或步道作为前景。",
+        "light": "早晨或下午侧光",
+        "basisUrl": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/post_9227268.html",
+        "basisLabel": "海珠区 · 珠江周边取景",
+        "evidenceLevel": "地物资料",
+        "evidence": "花池显色和花期以当日情况为准。",
+        "inputRefs": [
+          {
+            "source": "Kimi",
+            "rowid": "GZ016"
+          },
+          {
+            "source": "Gemini",
+            "rowid": "GZ-070"
+          }
+        ]
+      }
+    ]
+  }
+]

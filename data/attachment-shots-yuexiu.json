@@ -1,0 +1,355 @@
+[
+  {
+    "placeId": "yue-xiu-dong-shan-kou-xin-he-pu",
+    "sources": [
+      {
+        "label": "越秀区政府 · 启明社区更新实景",
+        "url": "https://www.yuexiu.gov.cn/yxdt/bmxx/content/post_9950365.html"
+      },
+      {
+        "label": "越秀区政府 · 新河浦历史文化街区评估",
+        "url": "https://www.yuexiu.gov.cn/yxdt/tzgg/content/post_9812168.html"
+      },
+      {
+        "label": "访客行走照片 · 新河浦及东山口",
+        "url": "https://hk.trip.com/moments/detail/guangzhou-152-119945515/"
+      }
+    ],
+    "shots": [
+      {
+        "name": "新河浦涌边的跨水小桥",
+        "stand": "由新河浦路走到有公开步行空间的跨涌桥或其桥头，从内侧找水道方向。",
+        "subject": "涌面、旧屋外墙与树冠。",
+        "frame": "向远侧用1×横幅，晴天稍压水面高光。",
+        "light": "下午。",
+        "mapName": "新河浦涌",
+        "referenceUrl": "https://hk.trip.com/moments/detail/guangzhou-152-119945515/",
+        "referenceLabel": "访客行走照片 · 新河浦及东山口",
+        "evidence": "到访游记可对照东山口建筑和滨水街段，具体桥头仍要现场选。"
+      },
+      {
+        "name": "寺贝通津转入新河浦横路",
+        "stand": "站在公开转角靠人行一侧，向两条支巷中较少车行的一条拍。",
+        "subject": "红砖、窄路与院墙树影。",
+        "frame": "用2×控制巷中纵深，门窗只拍外部。",
+        "light": "上午至下午。",
+        "mapName": "寺贝通津",
+        "basisUrl": "https://www.yuexiu.gov.cn/yxdt/tzgg/content/post_9812168.html",
+        "basisLabel": "越秀区政府 · 新河浦历史文化街区评估",
+        "evidence": "公开资料确认主体，取景站位为现场建议。"
+      },
+      {
+        "name": "启明大马路的旧宅与社区路口",
+        "stand": "从东华东路进入启明大马路，在开放支路口找红砖或带窗栏的墙面。",
+        "subject": "较松弛的居民街巷与洋楼外部特征。",
+        "frame": "手机1×先收入口尺度，等同行者从亮处经过。",
+        "light": "上午薄云。",
+        "mapName": "启明大马路",
+        "referenceUrl": "https://www.yuexiu.gov.cn/yxdt/bmxx/content/post_9950365.html",
+        "referenceLabel": "越秀区政府 · 启明社区更新实景",
+        "evidence": "官方更新报道提供启明社区实景，不记录精确相机脚点。"
+      },
+      {
+        "name": "龟岗大马路市场侧走拍",
+        "stand": "从公开走道沿市场外侧看转角，不进受管控面积。",
+        "subject": "日常买菜和商铺工序与东山街巷环境。",
+        "frame": "中焦取环境，不把一整排顾客的脸作为主体。",
+        "light": "早市或傍晚。",
+        "mapName": "龟岗大马路",
+        "basisUrl": "https://www.yuexiu.gov.cn/yxdt/tzgg/content/post_9812168.html",
+        "basisLabel": "越秀区政府 · 新河浦历史文化街区评估",
+        "evidence": "公开资料确认主体，取景站位为现场建议。"
+      },
+      {
+        "name": "均益路接东华东路骑楼",
+        "stand": "从均益路一侧接东华东路，在沿街公众通道面向骑楼一段。",
+        "subject": "立柱、连续门面和老城日常。",
+        "frame": "压低角度让地面和柱列带出纵深，避免占店门口。",
+        "light": "上午。",
+        "mapName": "东华东路",
+        "basisUrl": "https://www.yuexiu.gov.cn/yxdt/tzgg/content/post_9812168.html",
+        "basisLabel": "越秀区政府 · 新河浦历史文化街区评估",
+        "evidence": "公开资料确认主体，取景站位为现场建议。"
+      },
+      {
+        "name": "烟墩路与保安前街坡段",
+        "stand": "在公开巷路衔接处找树影旁的一段宽地，面向房屋外墙。",
+        "subject": "植被、坡面及静态街巷。",
+        "frame": "竖幅留顶部树冠，住户密集时拍空巷。",
+        "light": "下午。",
+        "mapName": "烟墩路",
+        "basisUrl": "https://www.yuexiu.gov.cn/yxdt/tzgg/content/post_9812168.html",
+        "basisLabel": "越秀区政府 · 新河浦历史文化街区评估",
+        "evidence": "公开资料确认主体，取景站位为现场建议。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-dong-shan-hu-gong-yuan",
+    "sources": [
+      {
+        "label": "住建局 · 东湖公园船闸及实拍",
+        "url": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/gyld/content/post_2573829.html"
+      },
+      {
+        "label": "越秀区政府 · 东山湖公园游览内容",
+        "url": "https://www.yuexiu.gov.cn/zjyx/yxgk/sjyx/content/post_10230602.html"
+      },
+      {
+        "label": "南方+ · 轨道站与东山湖风光实拍",
+        "url": "https://static.nfnews.com/content/202602/19/c12180468.html?enterColumnId=14"
+      }
+    ],
+    "shots": [
+      {
+        "name": "九曲桥的桥头折线",
+        "stand": "沿公园内部导向抵达九曲桥一端，在靠湖的开阔铺面朝桥的折线。",
+        "subject": "连续桥段、湖面与较远城市背景。",
+        "frame": "用1×横图让第一段桥身成为引导，顺风时注意脚下。",
+        "light": "清晨至下午。",
+        "mapName": "东山湖公园九曲桥",
+        "referenceUrl": "https://static.nfnews.com/content/202602/19/c12180468.html?enterColumnId=14",
+        "referenceLabel": "南方+ · 轨道站与东山湖风光实拍",
+        "evidence": "同湖实拍与站园环境可帮助确认方向，塔是否同框看遮挡。"
+      },
+      {
+        "name": "东湖船闸的公开岸线",
+        "stand": "按船闸地标导视从公园人行区到可见船闸的位置。",
+        "subject": "历史园林水工设施及与水岸的关系。",
+        "frame": "用2×斜拍可见结构，不跨水工设施护栏。",
+        "light": "薄云白天。",
+        "mapName": "东湖公园船闸",
+        "referenceUrl": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/gyld/content/post_2573829.html",
+        "referenceLabel": "住建局 · 东湖公园船闸及实拍",
+        "evidence": "住建局档案标明该船闸和原始图。"
+      },
+      {
+        "name": "南岸开阔处望五拱桥",
+        "stand": "沿公园可通行湖岸走到能辨五拱桥的开阔边缘。",
+        "subject": "对岸桥拱与湖水形成水上层次。",
+        "frame": "横幅预留水面，并调整桥在画面中的高度。",
+        "light": "下午较静。",
+        "mapName": "东山湖公园五拱桥",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxgk/sjyx/content/post_10230602.html",
+        "basisLabel": "越秀区政府 · 东山湖公园游览内容",
+        "evidence": "公开资料确认主体，取景站位为现场建议。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-liu-hua-hu-gong-yuan",
+    "sources": [
+      {
+        "label": "流花湖园方 · 公园与湖区环境",
+        "url": "https://www.yuexiu.gov.cn/zjyx/yxjd/csgy/content/post_8664915.html"
+      },
+      {
+        "label": "住建局 · 流花湖红桥及葵堤",
+        "url": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/gyld/content/post_2573832.html"
+      },
+      {
+        "label": "住建局 · 流花西苑",
+        "url": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/gyld/content/post_2573833.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "湖岸面向白色水上建筑",
+        "stand": "沿公开湖岸找到能看见白色建筑的开口，站在岸线内侧朝水面。",
+        "subject": "白色建筑和湖面树影。",
+        "frame": "横幅把主体放在一侧，适量留水面。",
+        "light": "清晨、日暮或阴天。",
+        "mapName": "流花湖公园小白宫",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/csgy/content/post_8664915.html",
+        "referenceLabel": "流花湖园方 · 公园与湖区环境",
+        "evidence": "附件图对应流花湖白色建筑的水上场景。今天视线、树荫和水况以现场为准。",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:GZ_%E5%BB%A3%E5%B7%9E_Guangzhou_%E8%B6%8A%E7%A7%80_Yuexiu_%E6%B5%81%E8%8A%B1%E8%B7%AF_LiuHua_Road_%E6%B5%81%E8%8A%B1%E6%B9%96%E5%85%AC%E5%9C%92_Liuhuahu_Park_white_house_n_Lake_June_2024_R12S_01.jpg"
+      },
+      {
+        "name": "红桥与葵堤的岸边",
+        "stand": "循公共园路找红桥与葵堤，从能看到桥体和岸树的铺面取景。",
+        "subject": "桥、葵树和历史公园岸线。",
+        "frame": "从侧方接桥身方向，横图留下水面。",
+        "light": "下午柔光。",
+        "mapName": "流花湖公园红桥",
+        "referenceUrl": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/gyld/content/post_2573832.html",
+        "referenceLabel": "住建局 · 流花湖红桥及葵堤",
+        "evidence": "住建局图文可对照红桥和葵堤。"
+      },
+      {
+        "name": "流花西苑公开区域",
+        "stand": "按公园导览去流花西苑，确认游线开放后从展陈外人行处望庭院。",
+        "subject": "岭南园林、盆景与建筑的尺度。",
+        "frame": "用2×选一处层次清楚的盆景与背景，在人行道边拍。",
+        "light": "日间阴天。",
+        "mapName": "流花西苑",
+        "referenceUrl": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/gzslsjzygd/gyld/content/post_2573833.html",
+        "referenceLabel": "住建局 · 流花西苑",
+        "evidence": "建筑档案有西苑参考图，开放按园方。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-yue-xiu-gong-yuan",
+    "sources": [
+      {
+        "label": "广州市委网信办 · 越秀公园海东京畿园实景",
+        "url": "https://www.gzwxb.gov.cn/context/contextId/200282"
+      },
+      {
+        "label": "新花城 · 越秀公园摄影者现场机位",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/07/27/ba43c3a0cc094a66a92a5ac99a9af3f6.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "海东京畿园门口",
+        "stand": "在越秀公园依导览找到韩国园，从开放庭园门槛外的公共步面斜看门头。",
+        "subject": "韩国庭园的门楼及园景与越秀山周边相邻。",
+        "frame": "用1×稳住垂直线，人多时只拍门与瓦尖。",
+        "light": "上午和阴天。",
+        "mapName": "海东京畿园",
+        "referenceUrl": "https://www.gzwxb.gov.cn/context/contextId/200282",
+        "referenceLabel": "广州市委网信办 · 越秀公园海东京畿园实景",
+        "evidence": "市网信办图文对照海东京畿园的实际景物。"
+      },
+      {
+        "name": "北秀湖畔公开座椅区",
+        "stand": "沿园内标识至北秀湖边，沿歌舞台所在的开放段找可通行边缘。",
+        "subject": "座椅排布、树阴与老公园的生活片段。",
+        "frame": "2×从侧面压缩座位，不打扰休憩与活动。",
+        "light": "下午。",
+        "mapName": "越秀公园北秀歌舞台",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2026/07/27/ba43c3a0cc094a66a92a5ac99a9af3f6.html",
+        "basisLabel": "新花城 · 越秀公园摄影者现场机位",
+        "evidence": "公开资料确认主体，取景站位为现场建议。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-lu-hu-gong-yuan",
+    "sources": [
+      {
+        "label": "麓湖公园 · 湖景和潋滟桥周边原图",
+        "url": "https://www.baiyunshan.com.cn/lhgy/jqdt/202601/cac45d01c2834c7c9b953b44152b1391.shtml"
+      }
+    ],
+    "shots": [
+      {
+        "name": "潋滟桥靠湖公开岸线",
+        "stand": "按麓湖导览找潋滟桥附近的公众岸边，从安全停留区回看桥体。",
+        "subject": "桥影、水面、周围林木与天气渐变。",
+        "frame": "晚些有倒影时在相同构图等一阵静风。",
+        "light": "清晨或下午。",
+        "mapName": "麓湖公园潋滟桥",
+        "referenceUrl": "https://www.baiyunshan.com.cn/lhgy/jqdt/202601/cac45d01c2834c7c9b953b44152b1391.shtml",
+        "referenceLabel": "麓湖公园 · 湖景和潋滟桥周边原图",
+        "evidence": "园方实景用于比对麓湖水面、植被和桥段。"
+      },
+      {
+        "name": "自悠廊疏林栈道",
+        "stand": "从已开放的自悠廊段走到人行栈道旁，在不扰通行的宽处拍树列。",
+        "subject": "湖边林列和湿地色彩，冬季可见落羽杉季相。",
+        "frame": "竖图保树干线，雨后用自然色压掉过亮水面。",
+        "light": "阴天或冬日下午。",
+        "mapName": "麓湖公园自悠廊",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Luhu_Park_20251222.jpg",
+        "referenceUrl": "https://www.baiyunshan.com.cn/lhgy/jqdt/202601/cac45d01c2834c7c9b953b44152b1391.shtml",
+        "referenceLabel": "麓湖公园 · 湖景和潋滟桥周边原图",
+        "evidence": "园方现场图展现麓湖植栽和水岸。"
+      }
+    ]
+  },
+  {
+    "placeId": "hai-zhu-hai-xin-qiao",
+    "sources": [
+      {
+        "label": "广州城投 · 海心桥设计与项目原图",
+        "url": "https://www.gzci.net/groupbusiness/info.aspx?itemid=282&lcid=7"
+      },
+      {
+        "label": "海珠区政府 · 海心桥实际参观信息",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/lyjd/csmp/content/mpost_9195706.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "桥中段人行区顺桥取景",
+        "stand": "从开放入口走至桥身中段，在普通公众行路靠安全一侧观察桥面弧线。",
+        "subject": "白色桥体延伸、沿岸高楼和对向人流。",
+        "frame": "竖构图借栏杆向中心引导，窄段不停留太久。",
+        "light": "日落前或蓝调。",
+        "mapName": "海心桥",
+        "referenceUrl": "https://www.gzci.net/groupbusiness/info.aspx?itemid=282&lcid=7",
+        "referenceLabel": "广州城投 · 海心桥设计与项目原图",
+        "evidence": "设计方及场馆原图能对照桥线。"
+      },
+      {
+        "name": "拱肋近侧回看桥面",
+        "stand": "沿非封闭步行道到较宽处，从内侧对准拱线弧边，避开结构空档和围护。",
+        "subject": "拱架与主塔方向的几何关系。",
+        "frame": "手机1×侧拍保留完整一段拱线，角度不连续摆动。",
+        "light": "阴天或蓝调。",
+        "mapName": "海心桥",
+        "referenceUrl": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/lyjd/csmp/content/mpost_9195706.html",
+        "referenceLabel": "海珠区政府 · 海心桥实际参观信息",
+        "evidence": "官方桥梁实景可帮助辨认构造。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-bei-jing-lu-bu-xing-jie",
+    "sources": [
+      {
+        "label": "北京路文化旅游区 · 千年古道和历史建筑",
+        "url": "https://www.beijinglu.yuexiu.gov.cn/bjl/sj_bjl/lydl_bjl_sj/jd_bjl_sj/lsjz_bjl_sj/index.shtml"
+      }
+    ],
+    "shots": [
+      {
+        "name": "千年古道玻璃观察窗旁",
+        "stand": "沿北京路找到公众开放的古道透明展示段，从玻璃外边可停留的边线向下看。",
+        "subject": "旧铺路石与现代步行街共处。",
+        "frame": "手机2×靠近不接触玻璃，晴天偏侧躲倒影。",
+        "light": "阴天或上午。",
+        "mapName": "北京路千年古道遗址",
+        "basisUrl": "https://www.beijinglu.yuexiu.gov.cn/bjl/sj_bjl/lydl_bjl_sj/jd_bjl_sj/lsjz_bjl_sj/index.shtml",
+        "basisLabel": "北京路文化旅游区 · 千年古道和历史建筑",
+        "evidence": "公开资料确认主体，取景站位为现场建议。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-er-sha-dao-yi-shu-gong-yuan",
+    "sources": [
+      {
+        "label": "越秀区政府 · 二沙岛和公园布局",
+        "url": "https://www.yuexiu.gov.cn/zjyx/yxjd/bgjq/content/post_8667845.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "中央草坪公开园路",
+        "stand": "进入二沙岛艺术公园后，沿中央草坪外公开园路选较宽的一段朝内取景。",
+        "subject": "公园草地与树冠透视，可拍行走或草地活动。",
+        "frame": "1×让草坪占画面下部，活动期间从通行线外看。",
+        "light": "上午或午后。",
+        "mapName": "二沙岛艺术公园",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/bgjq/content/post_8667845.html",
+        "basisLabel": "越秀区政府 · 二沙岛和公园布局",
+        "evidence": "公开资料确认主体，取景站位为现场建议。"
+      },
+      {
+        "name": "滨江侧公众步道",
+        "stand": "沿艺术公园的开放连接线接近江岸，在护栏内从侧面看江和绿地。",
+        "subject": "近处树线、江面及对岸建筑。",
+        "frame": "手机2×压缩远楼，留江面作间隔。",
+        "light": "傍晚。",
+        "mapName": "二沙岛艺术公园滨江步道",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/bgjq/content/post_8667845.html",
+        "basisLabel": "越秀区政府 · 二沙岛和公园布局",
+        "evidence": "公开资料确认主体，取景站位为现场建议。"
+      }
+    ]
+  }
+]
