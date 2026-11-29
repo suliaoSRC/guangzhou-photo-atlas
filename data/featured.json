@@ -1,0 +1,776 @@
+[
+  {
+    "name": "海心沙",
+    "district": "天河区",
+    "address": "珠江新城临江大道南侧 · 海心沙亚运公园",
+    "tag": "水岸与湿地",
+    "style": "珠江天际线、夜景、逆光剪影",
+    "light": "日落前｜蓝调｜夜景",
+    "transit": "APM 海心沙站进岛。也可从花城广场沿新中轴向南或从二沙岛沿连通步道到达。",
+    "walk": "先在岛上找向北拍摄的轴线，再走向亚运公园中央向南取景。东端或桥头封控时沿现场指引折返。",
+    "sources": [
+      {
+        "label": "海珠发布 · 中轴联游路线",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/mpost_9227268.html"
+      },
+      {
+        "label": "抖音 · 海心沙夜景实拍",
+        "url": "https://www.douyin.com/video/7653112662423634417"
+      }
+    ],
+    "shots": [
+      {
+        "name": "中轴线上向北看珠江新城",
+        "stand": "图源摄影者坐标约 23.113139, 113.318428。走到岛内中央轴线附近，从面向高楼的开放铺装区架构图。",
+        "subject": "向北约 3°，把西塔、东塔和中轴线高楼纳入同一张。",
+        "frame": "手机 1× 横构图起步，保持建筑垂直，蓝调等灯光层次。",
+        "light": "蓝调",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Zhujiang_New_Town_from_Haixinsha_Island_2.jpg"
+      },
+      {
+        "name": "亚运公园中央向南拍广州塔",
+        "stand": "抵达公园中央开放区域，沿安全边界找到塔身与喷泉前景重合的位置。",
+        "subject": "向南，条件合适可拍喷泉、塔灯与天幕同框。",
+        "frame": "保留水柱顶部的余量，1× 试拍。喷泉安排看当天公告。",
+        "light": "夜景",
+        "referenceUrl": "https://www.douyin.com/video/7653112662423634417",
+        "referenceLabel": "抖音原视频 · 喷泉与广州塔"
+      }
+    ],
+    "feature": true
+  },
+  {
+    "name": "花城广场",
+    "district": "天河区",
+    "address": "珠江新城 · 花城大道与珠江东路、珠江西路一带",
+    "tag": "建筑与街拍",
+    "style": "垂直中轴、城市几何、广州塔环境人像",
+    "light": "下午｜蓝调",
+    "transit": "APM 大剧院站或花城大道站。拍楼梯优先从大剧院站 E 口到花城汇。",
+    "walk": "可由花城大道附近沿轴线向南，经过花城汇、广东省博物馆及大剧院附近，再去海心沙。",
+    "sources": [
+      {
+        "label": "B站 · Rimo 的五机位路线",
+        "url": "https://www.bilibili.com/video/BV12CEyziER1/"
+      },
+      {
+        "label": "海珠发布 · 珠江新中轴线路",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/mpost_9227268.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "花城大道站附近的中轴线",
+        "stand": "原图站位约 23.120858, 113.319319。从花城大道站附近地面步道寻找南端塔尖。",
+        "subject": "约向 150° 取景，将树阵、开阔中轴与广州塔叠在一起。",
+        "frame": "1× 横幅容纳广场两边，树阵作透视线。",
+        "light": "白天",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Huacheng_Square_and_Canton_Tower_near_Huacheng_Dadao_Station.jpg"
+      },
+      {
+        "name": "花城汇 11 号出口的台阶",
+        "stand": "从大剧院站 E 口找花城汇 11 号出口楼梯，在侧边公共区域向塔调整站位。",
+        "subject": "塔身从台阶上方升起，人站在阶梯边可拍环境人像。",
+        "frame": "手机 1× 竖拍，阶梯留作前景；等通行间隙拍。",
+        "light": "下午",
+        "referenceUrl": "https://www.bilibili.com/video/BV12CEyziER1/",
+        "referenceLabel": "B站原视频 · 机位 1"
+      },
+      {
+        "name": "花城汇南区上行扶梯",
+        "stand": "从 11 号出口附近找南区上行扶梯；从安全的平地边缘观察塔和扶梯线条。",
+        "subject": "用扶梯扶手作引导线，塔落在画面上部。",
+        "frame": "手机 1× 竖幅，地平线保持平稳。",
+        "light": "下午",
+        "referenceUrl": "https://www.bilibili.com/video/BV12CEyziER1/",
+        "referenceLabel": "B站原视频 · 机位 2"
+      }
+    ],
+    "feature": true
+  },
+  {
+    "name": "广州塔",
+    "district": "海珠区",
+    "address": "阅江西路 222 号",
+    "tag": "建筑与街拍",
+    "style": "建筑仰拍、城市制高点、沿江日落",
+    "light": "日落前｜蓝调",
+    "transit": "地铁 3 号线或 APM 广州塔站，走地面广场。登塔前确认票种对应观景区域。",
+    "walk": "先从地面绕到无遮挡的广场看塔身，再按票进入观景区。日落车程和登塔安检都留余量。",
+    "sources": [
+      {
+        "label": "广州市文旅局 · A 级景区名录",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/jqml/content/post_11108636.html"
+      },
+      {
+        "label": "海珠发布 · 广州塔拍摄视角",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/mpost_9227268.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "塔上俯拍珠江日落",
+        "stand": "在所购门票允许进入的观景区域寻找河道向远处延伸的窗面。原图记录在广州塔上，具体楼层未标。",
+        "subject": "高处俯视珠江，河道引向晚霞，跨桥和城区成为中景。",
+        "frame": "广角横幅捕捉曲线；隔玻璃可遮挡室内反光。",
+        "light": "日落前",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:View_of_Pearl_River_From_Canton_Tower.jpg"
+      }
+    ],
+    "feature": true
+  },
+  {
+    "name": "猎德大桥",
+    "district": "海珠区",
+    "address": "阅江西路与珠江上猎德大桥相接处",
+    "tag": "建筑与街拍",
+    "style": "桥梁引导线、电车、蓝调城市风光",
+    "light": "下午｜蓝调",
+    "transit": "可从广州塔一带乘海珠有轨电车向猎德大桥南岸步行，或从地铁猎德站向江边走北岸。",
+    "walk": "从南岸阅江西路找人行楼梯，走人行道过桥，或者在南岸沿江进入琶醍。",
+    "sources": [
+      {
+        "label": "广州新花城 · 摄影师机位实拍",
+        "url": "https://huacheng.gz-cmc.com/mp/2025/01/18/cb0e0690ccd00001dfa61d0cb1ad19b9.html"
+      },
+      {
+        "label": "海珠发布 · 广州塔打卡",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/mpost_9227268.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "南侧人行楼梯向广州塔",
+        "stand": "阅江西路猎德大桥南侧，走上桥的公共人行楼梯，在护栏内朝西侧塔身取景。",
+        "subject": "塔身和桥下的有轨电车同框，楼梯高度改变前后景重叠程度。",
+        "frame": "等列车进入画面。1× 带环境，也可用 2× 收紧塔与列车。",
+        "light": "下午｜蓝调",
+        "referenceUrl": "https://huacheng.gz-cmc.com/mp/2025/01/18/cb0e0690ccd00001dfa61d0cb1ad19b9.html",
+        "referenceLabel": "广州新花城 · 南侧楼梯照片"
+      },
+      {
+        "name": "北岸临江公园斜看桥身",
+        "stand": "桥北沿临江大道进入临江公园，在岸边公共步道上横移。",
+        "subject": "桥塔与主缆切割天空，江面保留倒影，对岸叠入天际线。",
+        "frame": "桥体斜穿画面时优先横构图，给水面留约三分之一。",
+        "light": "蓝调",
+        "referenceUrl": "https://huacheng.gz-cmc.com/mp/2025/01/18/cb0e0690ccd00001dfa61d0cb1ad19b9.html",
+        "referenceLabel": "广州新花城 · 北岸临江公园照片"
+      }
+    ],
+    "feature": true
+  },
+  {
+    "name": "珠江琶醍",
+    "district": "海珠区",
+    "address": "新港东路磨碟沙大街 118 号 · 珠江琶醍",
+    "tag": "水岸与湿地",
+    "style": "江边夜色、工业风、桥与电车",
+    "light": "日落前｜蓝调",
+    "transit": "海珠有轨电车琶醍站，或从猎德大桥南岸沿阅江西路向东。",
+    "walk": "先在沿江步道看桥，再到园区公共台阶拍电车与桥。夜间可沿沿江公共通道原路回站。",
+    "sources": [
+      {
+        "label": "广州新花城 · 台阶实拍",
+        "url": "https://huacheng.gz-cmc.com/mp/2025/01/18/cb0e0690ccd00001dfa61d0cb1ad19b9.html"
+      },
+      {
+        "label": "抖音精选 · 夜景路线",
+        "url": "https://jingxuan.douyin.com/m/video/7606348364174696569"
+      }
+    ],
+    "shots": [
+      {
+        "name": "园区台阶看猎德大桥",
+        "stand": "从沿江步道走到琶醍临江公共台阶，留在可停留的阶梯侧边。",
+        "subject": "看猎德大桥、电车与珠江新城三层结构。",
+        "frame": "横幅留轨道入口，等车进画再按快门。",
+        "light": "蓝调",
+        "referenceUrl": "https://huacheng.gz-cmc.com/mp/2025/01/18/cb0e0690ccd00001dfa61d0cb1ad19b9.html",
+        "referenceLabel": "广州新花城 · 琶醍台阶实拍"
+      }
+    ],
+    "feature": false
+  },
+  {
+    "name": "海珠湖公园",
+    "district": "海珠区",
+    "address": "新滘中路与广州大道南一带",
+    "tag": "水岸与湿地",
+    "style": "环湖人像、花景、远塔同框",
+    "light": "清晨｜日落前",
+    "transit": "地铁大塘站，下车沿海珠湖公园标识步行到入口。入口及开放以公园当日公告为准。",
+    "walk": "先走入口至花畔塔影一带，再沿开放环湖步道按体力走一段。回程可沿原入口离开。",
+    "sources": [
+      {
+        "label": "海珠发布 · 花畔塔影机位",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/mpost_9227268.html"
+      },
+      {
+        "label": "抖音 · 花海与塔实拍",
+        "url": "https://www.douyin.com/video/7690723107351670479"
+      }
+    ],
+    "shots": [
+      {
+        "name": "花畔塔影",
+        "stand": "公园内找花畔塔影标识，站游步道内靠花景一边，向北找广州塔。",
+        "subject": "低处保留花面，远处塔身划破天际线，季节决定花况。",
+        "frame": "2× 竖幅压近塔身，对焦人或花朵，耐心等步道空隙。",
+        "light": "清晨",
+        "referenceUrl": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/mpost_9227268.html",
+        "referenceLabel": "海珠发布 · NO.02 两张实拍",
+        "mapName": "海珠湖公园花畔塔影"
+      }
+    ],
+    "feature": false
+  },
+  {
+    "name": "永庆坊",
+    "district": "荔湾区",
+    "address": "恩宁路 99 号 · 永庆坊",
+    "tag": "岭南与古建",
+    "style": "骑楼街拍、水乡倒影、岭南夜色",
+    "light": "下午｜蓝调",
+    "transit": "1/6 号线黄沙站或 1 号线长寿路站，可沿恩宁路骑楼步行进入。",
+    "walk": "沿恩宁路先拍骑楼，再转入永庆坊沿涌步道，步行至粤剧艺术博物馆北侧外部桥位。",
+    "sources": [
+      {
+        "label": "广州新花城 · 月亮桥摄影",
+        "url": "https://huacheng.gz-cmc.com/pages/2024/01/17/SF11400309658ae17eaf2b453298c9c6.html"
+      },
+      {
+        "label": "荔湾区公共休闲场地门牌及范围",
+        "url": "https://www.lw.gov.cn/ywdt/tzgg/content/post_10144947.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "粤剧艺术博物馆北门外看叠月桥",
+        "stand": "从博物馆北门沿涌边走离桥一段，在栏杆内回望桥洞。",
+        "subject": "桥底暖光与水面倒影组合为月牙形，水面静时轮廓更清楚。",
+        "frame": "用 1× 到 2× 留桥洞与倒影，降低机位前先确保脚下稳。",
+        "light": "亮灯后",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2024/01/17/SF11400309658ae17eaf2b453298c9c6.html",
+        "referenceLabel": "广州新花城 · 叠月桥照片",
+        "mapName": "永庆坊月亮桥"
+      }
+    ],
+    "feature": true
+  },
+  {
+    "name": "沙面",
+    "district": "荔湾区",
+    "address": "沙面岛 · 沙面大街、沙面南街",
+    "tag": "建筑与街拍",
+    "style": "欧式建筑、树影、街头纪实",
+    "light": "上午｜阴天",
+    "transit": "地铁 1/6 号线黄沙站，过连桥进岛。也可从 6/8 号线文化公园站步行进入。",
+    "walk": "岛内从沙面大街中轴走到沙面堂，再到南侧沿江步道。平行街巷按光线选择往返。",
+    "sources": [
+      {
+        "label": "广州最值得一去的地方 · 沙面",
+        "url": "https://www.gzwxb.gov.cn/context/contextId/200738"
+      },
+      {
+        "label": "荔湾区公共休闲场地",
+        "url": "https://www.lw.gov.cn/ywdt/tzgg/content/post_10144947.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "沙面堂街侧拍尖顶",
+        "stand": "沿沙面大街到沙面堂，在教堂外公共路面找塔尖与树枝错开的角度。",
+        "subject": "浅墙、尖拱和树影，适合竖构图的复古建筑主题。",
+        "frame": "1× 垂直拍，退到对侧人行空间避免过度仰拍。",
+        "light": "上午",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Shamian_2012.11.15_09-50-24.jpg",
+        "referenceUrl": null,
+        "referenceLabel": null,
+        "mapName": "沙面堂"
+      }
+    ],
+    "feature": true
+  },
+  {
+    "name": "石室圣心大教堂",
+    "district": "越秀区",
+    "address": "一德路旧部前 56 号",
+    "tag": "岭南与古建",
+    "style": "哥特双塔、立面几何、玫瑰窗细节",
+    "light": "上午｜阴天",
+    "transit": "6 号线一德路站后步行到旧部前。",
+    "walk": "先在院外寻找正面城市环境，再按当日开放安排到正面院落。礼拜期间遵守现场指引。",
+    "sources": [
+      {
+        "label": "广州城市摄影地点",
+        "url": "https://www.gzwxb.gov.cn/context/contextId/200738"
+      },
+      {
+        "label": "2026 年正面实拍及说明",
+        "url": "https://commons.wikimedia.org/wiki/File:Sacred_Heart_Cathedral_Guangzhou_front_facade_2026_dllu.jpg"
+      }
+    ],
+    "shots": [
+      {
+        "name": "正立面双塔与玫瑰窗",
+        "stand": "站教堂正立面中轴方向的公共位置，前后移动直到双塔完整且墙面线条清楚。",
+        "subject": "正面双尖塔夹住中央玫瑰窗，近可做花岗岩肌理。",
+        "frame": "用 1× 竖幅；尽量后退，把手机举直。",
+        "light": "上午",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Sacred_Heart_Cathedral_Guangzhou_front_facade_2026_dllu.jpg"
+      }
+    ],
+    "feature": false
+  },
+  {
+    "name": "沙湾古镇",
+    "district": "番禺区",
+    "address": "沙湾街大巷涌路 · 古镇南门",
+    "tag": "岭南与古建",
+    "style": "岭南祠堂、石巷纪实、木雕灰塑",
+    "light": "上午｜阴天",
+    "transit": "可从地铁番禺广场站换乘番 6 路到沙湾古镇南门一带，以交通 App 当天方案为准。",
+    "walk": "南门游客中心起步，先到留耕堂，再绕广东音乐馆和石板巷，从入口方向返回。展馆检查当日联票。",
+    "sources": [
+      {
+        "label": "绿美广州 · 推荐游览路线",
+        "url": "https://sthjj.gz.gov.cn/mlzg/dmgz/mlxc/content/mpost_10592184.html"
+      },
+      {
+        "label": "番禺游览资料",
+        "url": "https://static.nfnews.com/content/202511/29/c11952277.html?enterColumnId=12168"
+      },
+      {
+        "label": "港铁高铁 · 接驳指引",
+        "url": "https://www.highspeed.mtr.com.hk/res/pdf/Attraction-Guide-Guangzhou_sc.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "留耕堂头门",
+        "stand": "入古镇后按导览找留耕堂，在头门前可停留的公共铺装位置正对门轴。",
+        "subject": "看堂匾、木门、灰砖与完整的饰脊。",
+        "frame": "24–35mm 等效留全屋脊，2× 拍屋脊灰塑和门框。",
+        "light": "上午",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Ho_Ancestral_Hall_A.jpg",
+        "referenceUrl": null,
+        "referenceLabel": null,
+        "mapName": "留耕堂"
+      },
+      {
+        "name": "广东音乐馆方向的麻石巷",
+        "stand": "由留耕堂沿公开游览巷道走向广东音乐馆，选石巷视线开阔的转角。",
+        "subject": "用灰墙、石板和纵深呈现古镇肌理，人物可作为比例参照。",
+        "frame": "手机 1× 竖拍，夹墙作框，挑阴天或阴影稳定时。",
+        "light": "阴天",
+        "referenceUrl": "https://sthjj.gz.gov.cn/mlzg/dmgz/mlxc/content/mpost_10592184.html",
+        "referenceLabel": "绿美广州 · 古镇街巷及游览资料"
+      }
+    ],
+    "feature": true
+  },
+  {
+    "name": "大岭村",
+    "district": "番禺区",
+    "address": "石楼镇大岭村",
+    "tag": "岭南与古建",
+    "style": "岭南水乡、宗祠、灰砖与石桥",
+    "light": "上午｜阴天",
+    "transit": "以石楼镇大岭村为导航终点。公交到大岭村一带后从村口步行，返程也可预留网约车。",
+    "walk": "沿鱼骨状古街主轴进村，先走到龙津桥，再到安和街显宗祠，沿公共里巷返回。",
+    "sources": [
+      {
+        "label": "广州民政 · 大岭村建筑与街巷",
+        "url": "https://mzj.gz.gov.cn/zt/2025/gzxcdmzdd/content/post_10269645.html"
+      },
+      {
+        "label": "番禺文旅线路 · 大岭村及莲花山",
+        "url": "https://static.nfnews.com/content/202511/29/c11952277.html?enterColumnId=12168"
+      }
+    ],
+    "shots": [
+      {
+        "name": "龙津桥石拱",
+        "stand": "到大岭村龙津桥，在桥侧可通行岸边寻找石拱完整露出的角度。",
+        "subject": "石拱、石栏和村落底色，可用水岸植物作前景。",
+        "frame": "用 1× 横拍，或用 2× 收拢到拱和石材细节。",
+        "light": "上午",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Panyu_Daling_Cun_Longjin_Qiao_20221003.163836.jpg",
+        "referenceUrl": null,
+        "referenceLabel": null,
+        "mapName": "大岭村龙津桥"
+      },
+      {
+        "name": "安和街显宗祠的头门",
+        "stand": "到安和街西侧显宗祠门前，站在公共空间正拍或略偏拍。",
+        "subject": "祠堂门楼、四层斗拱和雕饰，近距可抓木构纹理。",
+        "frame": "先用 1× 保留门楼，再用 2× 顺门楣扫细节。",
+        "light": "午后斜光",
+        "referenceUrl": "https://mzj.gz.gov.cn/zt/2025/gzxcdmzdd/content/post_10269645.html",
+        "referenceLabel": "广州市民政局 · 显宗祠实拍",
+        "mapName": "显宗祠"
+      }
+    ],
+    "feature": true
+  },
+  {
+    "name": "莲花山",
+    "district": "番禺区",
+    "address": "石楼镇 · 莲花山旅游区",
+    "tag": "公园与山野",
+    "style": "采石崖、地质风光、古塔与开阔江空",
+    "light": "上午｜阴天",
+    "transit": "可从 4 号线石碁站接驳番禺公交至莲花山一带。购票前确认当日开放入口。",
+    "walk": "进入后按导览先走燕子岩采石景观，再上莲花塔或观音景区。上下坡预留体力。",
+    "sources": [
+      {
+        "label": "广州网信办 · 莲花山与交通指引",
+        "url": "https://www.gzwxb.gov.cn/context/contextId/200738"
+      },
+      {
+        "label": "番禺文旅线路 · 莲花山",
+        "url": "https://static.nfnews.com/content/202511/29/c11952277.html?enterColumnId=12168"
+      }
+    ],
+    "shots": [
+      {
+        "name": "燕子岩凉亭与采石崖",
+        "stand": "到燕子岩段开放步道，沿护栏找能把崖壁与凉亭框在一起的位置。",
+        "subject": "深色岩壁与亭子形成尺度对照，可表现旧采石遗迹的深度。",
+        "frame": "1× 横幅把岩壁吃进画面，遇强反差可优先保亭子高光。",
+        "light": "阴天",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%E8%8E%B2%E8%8A%B1%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BAp%EF%BC%8C%E7%87%95%E5%AD%90%E5%B2%A9%E5%87%89%E4%BA%AD_-_panoramio.jpg",
+        "referenceUrl": null,
+        "referenceLabel": null,
+        "mapName": "莲花山燕子岩"
+      }
+    ],
+    "feature": true
+  },
+  {
+    "name": "余荫山房",
+    "district": "番禺区",
+    "address": "南村镇 · 余荫山房",
+    "tag": "岭南与古建",
+    "style": "岭南园林、门洞借景、静水倒影",
+    "light": "上午｜阴天",
+    "transit": "可到地铁板桥站一带，再按地图建议乘公交或步行到景区入口。",
+    "walk": "先由入口入原园，经桥廊到池边，在深柳堂附近拍门框，再到玲珑水榭一侧找水面。",
+    "sources": [
+      {
+        "label": "广州市园林局 · 余荫山房取景与空间",
+        "url": "https://lyylj.gz.gov.cn/kpyd/zhzy/content/post_10158272.html"
+      },
+      {
+        "label": "广州文旅 · 番禺岭南路线",
+        "url": "https://wglj.gz.gov.cn/attachment/7/7809/7809724/10250675.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "池边斜拍桥廊与水榭",
+        "stand": "从主体古园的池边公共园路找桥廊与水榭错开的站位，避免在狭窄桥廊停住。",
+        "subject": "短桥、檐廊和池水组成层次，阴天易保住灰瓦细节。",
+        "frame": "相机 24–35mm 或手机 1×，保留建筑在水里的完整倒影。",
+        "light": "上午｜阴天",
+        "referenceUrl": "https://lyylj.gz.gov.cn/kpyd/zhzy/content/post_10158272.html",
+        "referenceLabel": "广州市园林局 · 桥廊与园景图"
+      }
+    ],
+    "feature": true
+  },
+  {
+    "name": "宝墨园",
+    "district": "番禺区",
+    "address": "沙湾街紫坭村 · 宝墨园",
+    "tag": "岭南与古建",
+    "style": "岭南园林、游廊透视、彩色水景",
+    "light": "上午｜下午",
+    "transit": "可从番禺市桥一带换乘前往宝墨园的公交，终点按线路实时查询。自驾导航景区游客入口。",
+    "walk": "从主门进园，优先走水边和桥，再从长廊绕回入口。拍完可视开放情况去相邻南粤苑。",
+    "sources": [
+      {
+        "label": "广州网信办 · 宝墨园",
+        "url": "https://www.gzwxb.gov.cn/context/contextId/200738"
+      },
+      {
+        "label": "园林文件集",
+        "url": "https://commons.wikimedia.org/wiki/Category:Baomo_Garden"
+      }
+    ],
+    "shots": [
+      {
+        "name": "荔景桥",
+        "stand": "园内按导览前往荔景桥一带，从水边步道找桥身完整的站位。",
+        "subject": "园林桥、塘面与层叠楼廊，可以合拍建筑与倒影。",
+        "frame": "1× 横拍保留桥两端，2× 收拢桥孔或栏杆。",
+        "light": "下午",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/Category:Baomo_Garden",
+        "referenceLabel": "Wikimedia Commons · 园内桥、亭、廊等实拍"
+      }
+    ],
+    "feature": false
+  },
+  {
+    "name": "黄埔军校旧址纪念馆",
+    "district": "黄埔区",
+    "address": "长洲街军校路 170 号大院",
+    "tag": "岭南与古建",
+    "style": "民国建筑、黑白纪实、院落轴线",
+    "light": "上午｜阴天",
+    "transit": "地铁 7 号线长洲站后按地图换乘岛内公交或打车到军校路。两馆接驳车查当天运营。",
+    "walk": "先拍门楼，从许可入口进入后按展线走过校本部院落，再考虑在江边公共步道停留。",
+    "sources": [
+      {
+        "label": "黄埔区 · 长洲公共交通与景点",
+        "url": "https://www.hp.gov.cn/2021gb/zz/zwyw/content/post_9705789.html"
+      },
+      {
+        "label": "黄埔区 · 两馆巴士",
+        "url": "https://www.hp.gov.cn/gzhpczj/gkmlpt/content/10/10497/post_10497098.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "军校门楼中轴",
+        "stand": "到军校旧址大门前，在横向公共空间站在主门轴线上。",
+        "subject": "白墙灰瓦、校名与左右构筑物形成对称。",
+        "frame": "1× 或 35mm 左右水平拍，尽量保留树冠和地面留白。",
+        "light": "上午",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Whampoa_Military_Academy_Gate.jpg"
+      }
+    ],
+    "feature": true
+  },
+  {
+    "name": "辛亥革命纪念馆",
+    "district": "黄埔区",
+    "address": "长洲岛金洲北路 563 号",
+    "tag": "艺术与人文",
+    "style": "现代纪念性建筑、广场透视",
+    "light": "上午｜阴天",
+    "transit": "地铁 7 号线长洲站，按地图匹配纪念馆方向步行或公交接驳。",
+    "walk": "从广场远端拍主体，再按当日预约安排入馆。拍完可核对两馆巴士是否营运。",
+    "sources": [
+      {
+        "label": "黄埔区 · 馆舍资料与实拍",
+        "url": "https://www.hp.gov.cn/zjhp/hpjd/content/post_3610416.html"
+      },
+      {
+        "label": "黄埔区 · 两馆巴士",
+        "url": "https://www.hp.gov.cn/gzhpczj/gkmlpt/content/10/10497/post_10497098.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "馆前广场正看主体",
+        "stand": "从纪念馆正面入口外的公共广场往后走，直到建筑轮廓完整。",
+        "subject": "广场硬质铺装和纪念性体量形成对比，人可留很小作为比例。",
+        "frame": "优先横拍，保持建筑竖直。",
+        "light": "上午",
+        "referenceUrl": "https://www.hp.gov.cn/zjhp/hpjd/content/post_3610416.html",
+        "referenceLabel": "黄埔区 · 馆舍外观照片"
+      }
+    ],
+    "feature": false
+  },
+  {
+    "name": "深井村",
+    "district": "黄埔区",
+    "address": "长洲街深井村 · 金洲大道附近",
+    "tag": "岭南与古建",
+    "style": "黄埔水乡、村落纪实、慢街拍",
+    "light": "上午｜阴天",
+    "transit": "地铁 7 号线深井站，过街后按地图步行到村落公共入口。",
+    "walk": "从村口进入公共巷道，沿街走向文塔公园再回金洲大道。优先留在公开道路。",
+    "sources": [
+      {
+        "label": "黄埔区 · 金洲大道与岛上文物",
+        "url": "https://www.hp.gov.cn/2021gb/zz/zwyw/content/post_9705789.html"
+      },
+      {
+        "label": "广州名城保护规划 · 深井传统村落",
+        "url": "https://ghzyj.gz.gov.cn/sjb/zw/zcfg/content/post_10604962.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "金洲大道进入村落的旧巷",
+        "stand": "从临金洲大道的公共入口步入村，选择保留老立面且有侧向光的一段巷道。",
+        "subject": "灰墙、旧屋檐和纵深，各类民居形成街巷轮廓。",
+        "frame": "1× 竖幅保留地面线条，等穿行者走到画面中段。",
+        "light": "上午｜阴天"
+      }
+    ],
+    "feature": false
+  },
+  {
+    "name": "南沙天后宫",
+    "district": "南沙区",
+    "address": "天后路 88 号",
+    "tag": "岭南与古建",
+    "style": "滨海庙宇、石像与山门、仪式感轴线",
+    "light": "上午｜日落前",
+    "transit": "地铁 4 号线南沙客运港站后，按步行导航走天后路的公开入口。入宫和上层寺区依景区票务。",
+    "walk": "从山脚广场拍天后像，再按开放安排沿台阶登高。下山后接南沙湾滨海步道。",
+    "sources": [
+      {
+        "label": "南沙区 · A级景区和开放信息",
+        "url": "https://www.gzns.gov.cn/zwgk/zdlyxxgk/lyscjgzfxx/cyzl/content/post_10886089.html"
+      },
+      {
+        "label": "南沙区 · 滨海岸线导览",
+        "url": "https://www.gzns.gov.cn/gzjg/fdjg/mzwkfjsglj/gzdt/content/post_10467242.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "山脚广场仰拍妈祖石像",
+        "stand": "由天后宫入口进入山麓广场，在石像前方的公共铺装区横移取景。",
+        "subject": "以天后石像为主，留出底座和天空并观察周围树冠的边缘。",
+        "frame": "1× 竖幅，可后退减少近距离变形。",
+        "light": "上午",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_%E5%8D%97%E6%B2%99%E5%8D%80_Nansha_%E5%A4%A9%E5%90%8E%E5%BB%9F%E5%B1%B1_Tianhou_Temple_%E5%AA%BD%E7%A5%96%E8%81%96%E5%83%8F_Mazu_stone_statue_June_2023_Px3_07.jpg"
+      }
+    ],
+    "feature": true
+  },
+  {
+    "name": "蒲洲花园",
+    "district": "南沙区",
+    "address": "南沙街 · 天后路、蒲洲渔港之间",
+    "tag": "水岸与湿地",
+    "style": "滨海人像、开阔海平线、园路树影",
+    "light": "日落前｜阴天",
+    "transit": "4 号线南沙客运港站后走公开滨海步道，导航选蒲洲花园公共入口。",
+    "walk": "从园内道路穿到堤顶慢行道，在观海平台停留，再向蒲洲渔港方向沿岸步行。",
+    "sources": [
+      {
+        "label": "南沙区 · 观海平台和慢行道",
+        "url": "https://www.gzns.gov.cn/gzjg/fdjg/mzwkfjsglj/gzdt/content/post_10467242.html"
+      },
+      {
+        "label": "南沙区 · 看海线路",
+        "url": "https://www.gzns.gov.cn/zwgk/zwdt/content/post_10542380.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "滨海慢行道的观海平台",
+        "stand": "从花园接上堤顶慢行道，在蒲洲花园段的开放观海平台朝河口取景。",
+        "subject": "拍开阔水天线、近岸浅滩和远处船只。",
+        "frame": "1× 横构图压低水天线，2× 拍独立船只。日落色温按当日云量调整。",
+        "light": "日落前",
+        "referenceUrl": "https://www.gzns.gov.cn/gzjg/fdjg/mzwkfjsglj/gzdt/content/post_10467242.html",
+        "referenceLabel": "南沙区 · 岸线工程及照片"
+      }
+    ],
+    "feature": true
+  },
+  {
+    "name": "南沙湿地",
+    "district": "南沙区",
+    "address": "万顷沙镇新港大道 701 号",
+    "tag": "水岸与湿地",
+    "style": "观鸟、湿地纪实、红树林",
+    "light": "清晨｜冬季",
+    "transit": "先到地铁万顷沙站，再按当天公交或网约车方案到新港大道景区入口；提前看返程接驳。",
+    "walk": "按开放导览走滨水步道；如果购买船票，按指定栈桥上船。出行前确认开放时段与船班。",
+    "sources": [
+      {
+        "label": "南沙区 · 大湾区中央湿地公园",
+        "url": "https://www.gzns.gov.cn/zwgk/zdlyxxgk/lyscjgzfxx/cyzl/content/post_10886089.html"
+      },
+      {
+        "label": "广东文旅 · 南沙滨海湿地景区",
+        "url": "https://xcfjd.gtpr.cn/scenic/show_265.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "开放水边看湿地层次",
+        "stand": "从游客入口按园区导览进入开放亲水步道，在有栏杆的可停驻位置观察。",
+        "subject": "芦苇和开阔水道对比明显，低扰动条件下有机会入画水鸟。",
+        "frame": "先拍 1× 环境；观鸟用长焦，保持距离。",
+        "light": "清晨｜冬季",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:南沙湿地木栈道_-_Wooden_Boardwalk_in_Nansha_Wetland_-_2012.03_-_panoramio.jpg",
+        "caption": "南沙湿地木栈道实拍，具体拍摄脚点未记录",
+        "referenceUrl": "https://xcfjd.gtpr.cn/scenic/show_265.html",
+        "referenceLabel": "广东文旅 · 湿地实拍与游览资料"
+      }
+    ],
+    "feature": true
+  },
+  {
+    "name": "潘鹤雕塑艺术园",
+    "district": "海珠区",
+    "address": "后滘西大街一带 · 潘鹤雕塑艺术园",
+    "tag": "艺术与人文",
+    "style": "林下艺术、人文细节、雕塑环境像",
+    "light": "阴天｜下午",
+    "transit": "建议先导航到潘鹤雕塑艺术园入口，并在出发前查开放公告。大塘一带可按地图接驳。",
+    "walk": "沿开放步道走，优先观察树荫、雕像之间的小桥和竹径。",
+    "sources": [
+      {
+        "label": "X · Neverland 的园内雕塑原帖",
+        "url": "https://x.com/goguangzhou/status/2028659124339105999"
+      }
+    ],
+    "shots": [
+      {
+        "name": "林下公共步道边的雕塑",
+        "stand": "沿园内允许通行的步道，在雕塑附近留出距离，找树冠作为背景。",
+        "subject": "青铜人像、树影与小桥可以形成有层次的艺术纪实。",
+        "frame": "1× 先交代环境，2× 留表情与材质。",
+        "light": "阴天",
+        "referenceUrl": "https://x.com/goguangzhou/status/2028659124339105999",
+        "referenceLabel": "X 原帖 · 园内素材，平台可能要求登录"
+      }
+    ],
+    "feature": false
+  },
+  {
+    "name": "东山口新河浦",
+    "district": "越秀区",
+    "address": "恤孤院路、新河浦路、培正路一带",
+    "tag": "建筑与街拍",
+    "style": "民国红砖、坡道街拍、环境人像",
+    "light": "上午｜下午",
+    "transit": "地铁 1/6 号线东山口站。以恤孤院路进入新河浦片区，返程可沿培正路走回。",
+    "walk": "从柏园外部和坡巷开始，向培正路街侧行走，再沿新河浦路折返。以人行道为主要拍摄范围。",
+    "sources": [
+      {
+        "label": "小红书原作者 · 东山口九图",
+        "url": "https://www.rednote.com/zh/discovery/item/69ba91db000000001a02c86a"
+      },
+      {
+        "label": "广州历史文化名城保护规划",
+        "url": "https://ghzyj.gz.gov.cn/sjb/zw/zcfg/content/post_10604962.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "柏园旁的坡巷",
+        "stand": "在恤孤院路柏园一侧找顺坡的小巷，站在公共路面朝上坡取景。",
+        "subject": "用坡道压出距离，红砖、绿植与人物可形成层次。",
+        "frame": "手机 1× 竖幅拍长线条，人靠一侧避免遮挡路口。",
+        "light": "下午",
+        "referenceUrl": "https://www.rednote.com/zh/discovery/item/69ba91db000000001a02c86a",
+        "referenceLabel": "小红书原帖 · 第 8 图",
+        "mapName": "柏园"
+      },
+      {
+        "name": "培正中学对面",
+        "stand": "在培正路学校对面的公共人行空间，找黄色外墙和街坡能同时入画的地方。",
+        "subject": "街道坡面、旧墙和沿街植被，可拍岭南城市日常。",
+        "frame": "1× 保留环境，避开明显的学生近景。",
+        "light": "下午",
+        "referenceUrl": "https://www.rednote.com/zh/discovery/item/69ba91db000000001a02c86a",
+        "referenceLabel": "小红书原帖 · 第 9 图",
+        "mapName": "广州培正中学"
+      }
+    ],
+    "feature": true
+  }
+]

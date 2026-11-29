@@ -1,0 +1,233 @@
+[
+  {
+    "name": "南海神庙",
+    "district": "黄埔区",
+    "address": "庙头旭日街22号",
+    "tag": "岭南与古建",
+    "style": "祭海建筑、门楼轴线、廊庑人文",
+    "light": "上午｜阴天",
+    "transit": "乘地铁 13 号线南海神庙站，按导航走庙头公共街道到入口。",
+    "walk": "从正门沿中轴拍头门、仪门、礼亭和大殿。体力允许再绕到西南章丘岗的浴日亭。",
+    "sources": [
+      {
+        "label": "广州文旅 · 南海神庙",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/4a/content/post_8930792.html"
+      },
+      {
+        "label": "广州市民政局 · 庙头与浴日亭",
+        "url": "https://mzj.gz.gov.cn/zt/2025/gzxcdmzdd/content/post_10252682.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "头门正面",
+        "stand": "从中轴牌坊方向走到头门外公共通道，找门框和台阶展开的位置。",
+        "subject": "红墙、柱子和灰瓦屋脊有强烈层次。",
+        "frame": "1× 横构图给檐线留边，使用对称取景。",
+        "light": "上午",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Nanhaishen_Miao_2013.10.01_10-23-54.jpg"
+      },
+      {
+        "name": "章丘岗浴日亭",
+        "stand": "从神庙西南侧按公开步道往章丘岗，站在可停留的平台拍亭身。",
+        "subject": "拍诗碑所在的亭和周围坡地，结合历史地景交代方位。",
+        "frame": "1× 带树和坡地，2× 拍诗碑细部。",
+        "light": "白天",
+        "referenceUrl": "https://mzj.gz.gov.cn/zt/2025/gzxcdmzdd/content/post_10252682.html",
+        "referenceLabel": "广州民政 · 浴日亭"
+      }
+    ]
+  },
+  {
+    "name": "香雪公园",
+    "district": "黄埔区",
+    "address": "萝岗街萝峰村 · 香雪公园",
+    "tag": "公园与山野",
+    "style": "冬日赏梅、园林花卉、花树人像",
+    "light": "冬季｜上午",
+    "transit": "地铁 6 号线香雪站，可按运营方信息换乘黄埔有轨电车到香雪公园站。",
+    "walk": "由正门进梅园，先找疏密不同的梅林，再走公园主路看文脉景点。赏花期以当季发布为准。",
+    "sources": [
+      {
+        "label": "黄埔区档案馆 · 梅花历史与实拍",
+        "url": "https://www.hp.gov.cn/gzjg/qt/hpqgjdag/xxgk/content/post_10633683.html"
+      },
+      {
+        "label": "黄埔区 · 有轨电车线路",
+        "url": "https://www.hp.gov.cn/2021gb/zz/bmdt/content/post_10322478.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "梅林主游线看枝干层次",
+        "stand": "从香雪公园正门进入，沿公园允许通行的梅林步道，找树间开口。",
+        "subject": "白色梅花海、深色枝干和人物形成黑白层次。",
+        "frame": "2× 压缩梅林纵深，单枝可用更长焦段对干净背景。",
+        "light": "上午｜冬季",
+        "referenceUrl": "https://www.hp.gov.cn/gzjg/qt/hpqgjdag/xxgk/content/post_10633683.html",
+        "referenceLabel": "黄埔区档案馆 · 香雪公园与花况实拍"
+      }
+    ]
+  },
+  {
+    "name": "广东科学中心",
+    "district": "番禺区",
+    "address": "广州大学城科普路168号",
+    "tag": "艺术与人文",
+    "style": "建筑线条、科技场馆、湖面城市景观",
+    "light": "上午｜阴天",
+    "transit": "可从地铁 4 号线大学城北站出发换乘前往广东科学中心的公交，车次以地图为准。",
+    "walk": "从主入口广场先拍整座建筑，再沿允许的室外空间走向生态湖。进馆依预约及展示安排。",
+    "sources": [
+      {
+        "label": "广州市科技局 · 场地与交通",
+        "url": "https://kjj.gz.gov.cn/kpzl/kpjd/content/post_2666697.html"
+      },
+      {
+        "label": "Wikimedia Commons · 场馆实拍",
+        "url": "https://commons.wikimedia.org/wiki/Category:Guangdong_Science_Center"
+      }
+    ],
+    "shots": [
+      {
+        "name": "正面开敞广场",
+        "stand": "站在面向正门的广场公共铺装区，后退取建筑全高。",
+        "subject": "实体建筑、玻璃表皮和展开的顶部造型。",
+        "frame": "手机 1× 横构图，垂直线或道路前景保持规整。",
+        "light": "上午",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangdong_Science_Center_(FRONT).jpg"
+      },
+      {
+        "name": "开放中庭",
+        "stand": "入馆后在中庭公众可通行的开敞面停留，确保进出通道畅通。",
+        "subject": "室内多层空间的线条、栏杆和层高。",
+        "frame": "手机 1× 横竖各拍一张。展厅内按场馆规则拍摄。",
+        "light": "室内",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:GDSC_%E4%B8%AD%E5%BA%AD.jpg"
+      }
+    ]
+  },
+  {
+    "name": "岭南印象园",
+    "district": "番禺区",
+    "address": "大学城外环西路 · 小谷围岛",
+    "tag": "岭南与古建",
+    "style": "岭南仿古街景、非遗纪实、屋檐人像",
+    "light": "上午｜阴天",
+    "transit": "从大学城南站出站后按地图选择公交或步行到园区公开入口。",
+    "walk": "先沿园区主街走，按开放安排再去非遗展区。岔巷短，可先拍街区全景再回收门窗细节。",
+    "sources": [
+      {
+        "label": "广州文旅 · 岭南印象园",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/4a/content/post_8928826.html"
+      },
+      {
+        "label": "场景照片集",
+        "url": "https://commons.wikimedia.org/wiki/Category:Lingnan_Impression_Garden"
+      }
+    ],
+    "shots": [
+      {
+        "name": "仿古主街两侧檐线",
+        "stand": "从入口走到街面后在开放的侧缘站定，沿街找骑楼和瓦檐递进的角度。",
+        "subject": "岭南街巷建筑与游人剪影；晴天侧面转成深浅分明的影子。",
+        "frame": "1× 保留街巷纵深，2× 取灯笼或门窗。",
+        "light": "上午",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/Category:Lingnan_Impression_Garden",
+        "referenceLabel": "场景实拍图集"
+      }
+    ]
+  },
+  {
+    "name": "大夫山森林公园",
+    "district": "番禺区",
+    "address": "番禺市桥以西、钟村一带 · 大夫山森林公园",
+    "tag": "公园与山野",
+    "style": "森林水景、低机位园路、户外纪实",
+    "light": "清晨｜下午",
+    "transit": "先确定进出用南门还是北门，再按高德选对应公交与步行路线。园内走完全程较远。",
+    "walk": "从离返程最近的大门进，沿水边和林道走一圈。只拍一两个点时留在同一片区。",
+    "sources": [
+      {
+        "label": "广州生态环境局 · 徒步和路线选点",
+        "url": "https://sthjj.gz.gov.cn/hbyd/zjhjb/content/post_10428718.html"
+      },
+      {
+        "label": "Commons · 大夫山实拍",
+        "url": "https://commons.wikimedia.org/wiki/Category:Dafushan_Forest_Park"
+      }
+    ],
+    "shots": [
+      {
+        "name": "园内石桥与水面",
+        "stand": "沿开放的园内水岸步道找到有石桥的视角。照片记录了石桥外观，精确拍摄脚点未标。",
+        "subject": "浅色石桥从绿荫间横跨水面。",
+        "frame": "1× 横拍留两岸植物，阴天利用树影压低反差。",
+        "light": "清晨",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:GZ_Da_Fu_Shan_Garden_%E5%A4%A7%E5%A4%AB%E5%B1%B1%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9C%92_Stone_bridge.jpg"
+      }
+    ]
+  },
+  {
+    "name": "大稳村",
+    "district": "南沙区",
+    "address": "东涌镇大稳村 · 市南路、稳发路一带",
+    "tag": "水岸与湿地",
+    "style": "沙田水乡、田园日常、鱼塘与河涌",
+    "light": "上午｜下午",
+    "transit": "东涌镇方向，导航稳发路的大稳村公开入口，按实时线路找村口公交或短途接驳。",
+    "walk": "从村口地名图确认开放线路，沿公共路看果园农田与水网。村道容易走岔，可原路回村口。",
+    "sources": [
+      {
+        "label": "南沙区 · 大稳村与稳发路",
+        "url": "https://www.gzns.gov.cn/zwgk/rdzt/nanshafangan/nszxd/content/post_9618062.html"
+      },
+      {
+        "label": "广州文旅 · 乡村旅游重点村",
+        "url": "https://wglj.gz.gov.cn/zlxz/content/post_10607537.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "稳发路入村的田园边缘",
+        "stand": "由市南路拐入稳发路，在村内可通行的路边或公共空地取景。",
+        "subject": "果园、农田与村落一起展开，有作物季节差。",
+        "frame": "1× 沿田垄拍透视，人物在公共路边入画。",
+        "light": "下午",
+        "referenceUrl": "https://www.gzns.gov.cn/zwgk/rdzt/nanshafangan/nszxd/content/post_9618062.html",
+        "referenceLabel": "南沙区 · 大稳村地名与田园现场"
+      }
+    ]
+  },
+  {
+    "name": "大角山滨海公园",
+    "district": "南沙区",
+    "address": "南沙湾 · 南横一带",
+    "tag": "水岸与湿地",
+    "style": "滨海漫步、河口水面、山海环境像",
+    "light": "上午｜日落前",
+    "transit": "从地铁 4 号线南沙客运港站出发，按地图选择可通行入口和沿海步行路径。",
+    "walk": "从靠南沙湾岸线的公开入口进，在慢行道循岸线走，折返或接天后宫方向。",
+    "sources": [
+      {
+        "label": "南沙区 · 南沙湾滨海线",
+        "url": "https://www.gzns.gov.cn/gzjg/fdjg/mzwkfjsglj/gzdt/content/post_10467242.html"
+      },
+      {
+        "label": "南沙区 · 滨海岸线与景点描述",
+        "url": "https://www.gzns.gov.cn/zwgk/zwdt/content/post_10542380.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "沿岸公共步道的水面",
+        "stand": "走到可通行的滨海开敞段，沿栏杆移动，找岸线弧度完整的位置。",
+        "subject": "可把近岸曲线和开阔水面放在同一张里，弱风天气更容易看到水面层次。",
+        "frame": "手机 1× 横幅，等远处船离开近岸景物后再拍。",
+        "light": "日落前",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/Category:Nansha_Bay",
+        "referenceLabel": "南沙湾实拍图集"
+      }
+    ]
+  }
+]

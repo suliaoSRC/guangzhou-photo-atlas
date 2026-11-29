@@ -1,0 +1,630 @@
+[
+  {
+    "name": "广州海事博物馆",
+    "district": "黄埔区",
+    "address": "庙头旭日街南海神庙附近",
+    "tag": "艺术与人文",
+    "style": "港口博物馆、建筑体量",
+    "light": "上午",
+    "transit": "从 13 号线南海神庙站步行，导航馆的开放入口。",
+    "walk": "先在馆前找全景，按预约入馆；出馆可顺路走到南海神庙和扶胥河。",
+    "sources": [
+      {
+        "label": "黄埔区 · 五色旅游线路",
+        "url": "https://www.hp.gov.cn/xwzx/mtxx/content/post_9241525.html"
+      },
+      {
+        "label": "黄埔区 · 海丝水岸人文线",
+        "url": "https://www.hp.gov.cn/xwzx/bmdt/content/post_11032516.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "博物馆公共入口外",
+        "stand": "在馆前公共铺装外侧留出距离，从人行区观察展馆整体。",
+        "subject": "建筑主体和前方开阔空间，能与同一站的古庙照片形成一组。",
+        "frame": "1× 留前景，竖直墙线贴近画面边缘。",
+        "light": "上午"
+      }
+    ]
+  },
+  {
+    "name": "扶胥河古运河水岸",
+    "district": "黄埔区",
+    "address": "黄埔区南岗一带 · 扶胥河古运河",
+    "tag": "水岸与湿地",
+    "style": "滨水夜景、历史埠头",
+    "light": "蓝调",
+    "transit": "以融德里或拟拍的埠头作为地图终点，按当天公交路线到就近入口。",
+    "walk": "从有明确导览的埠头上岸线步道，按时段选择鹿步港、安利、十字滘的一段。",
+    "sources": [
+      {
+        "label": "黄埔区 · 海丝水岸人文线",
+        "url": "https://www.hp.gov.cn/xwzx/bmdt/content/post_11032516.html"
+      },
+      {
+        "label": "广州文旅 · 2026 年 20 条路线",
+        "url": "https://wglj.gz.gov.cn/gzdt/wlzc/content/post_11009341.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "安利埠头附近的滨水路线",
+        "stand": "在安利埠头一带沿公开碧道行走，找能看到上下游的岸角。",
+        "subject": "古运河岸线、步道和不同距离的水岸节点。",
+        "frame": "蓝调时横构图留反光；游船和灯光秀按运营方当天安排。",
+        "light": "蓝调"
+      }
+    ]
+  },
+  {
+    "name": "融德里历史文化街区",
+    "district": "黄埔区",
+    "address": "南岗街·融德里",
+    "tag": "岭南与古建",
+    "style": "古建街巷、旧商埠纪实",
+    "light": "上午｜阴天",
+    "transit": "地图搜索南岗融德里，从公开街口步行。",
+    "walk": "先沿公开街道看门面，接运河步道向外走一段，再折回入口。",
+    "sources": [
+      {
+        "label": "黄埔区 · 新八景与景区特征",
+        "url": "https://www.hp.gov.cn/xwzx/zwyw/content/post_10389762.html"
+      },
+      {
+        "label": "黄埔区 · 五色旅游线路",
+        "url": "https://www.hp.gov.cn/xwzx/mtxx/content/post_9241525.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "街区临河古建段",
+        "stand": "从公开主街向古运河一侧绕，找旧建筑连续的街段。",
+        "subject": "连续的灰瓦、门楼与运河水岸同组。",
+        "frame": "1× 沿檐线拍透视，2× 寻找修缮保留下来的细部。",
+        "light": "上午｜阴天"
+      }
+    ]
+  },
+  {
+    "name": "幸福里历史文化街区",
+    "district": "黄埔区",
+    "address": "文冲街·幸福里",
+    "tag": "岭南与古建",
+    "style": "古村宗祠、砖墙和炮楼",
+    "light": "上午",
+    "transit": "地铁文冲站一带按地图前往街区公开入口。",
+    "walk": "进街区先看祠堂外观，再沿公开巷道寻找炮楼，沿原路或街巷环线返回。",
+    "sources": [
+      {
+        "label": "黄埔区 · 新八景与景区特征",
+        "url": "https://www.hp.gov.cn/xwzx/zwyw/content/post_10389762.html"
+      },
+      {
+        "label": "黄埔区 · 五色旅游线路",
+        "url": "https://www.hp.gov.cn/xwzx/mtxx/content/post_9241525.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "公开巷道的祠堂前",
+        "stand": "从街区导览找宗祠和炮楼，优先在巷子口能完整呈现建筑的位置站定。",
+        "subject": "祠门灰墙与旁边新旧街巷，适合街拍配一张展现城市更新的图。",
+        "frame": "1× 横拍全景，2× 留檐口、门扇或石构件。",
+        "light": "上午"
+      }
+    ]
+  },
+  {
+    "name": "迳下乡村旅游景区",
+    "district": "黄埔区",
+    "address": "龙湖街迳下村高和场上街102号",
+    "tag": "公园与山野",
+    "style": "田园、稻田小火车、山水纪实",
+    "light": "上午｜下午",
+    "transit": "导航到迳下村景区入口，地铁到知识城一带后按地图接驳，返程先查车次。",
+    "walk": "村口进，沿农田公共动线到小火车或院士谷方向，再沿来路回村口。",
+    "sources": [
+      {
+        "label": "黄埔区 · 新八景与景区特征",
+        "url": "https://www.hp.gov.cn/xwzx/zwyw/content/post_10389762.html"
+      },
+      {
+        "label": "黄埔区 · 五色旅游线路",
+        "url": "https://www.hp.gov.cn/xwzx/mtxx/content/post_9241525.html"
+      },
+      {
+        "label": "广州文旅 · A级景区与地址",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/jqml/content/post_11108636.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "稻田小火车的公开停靠区域",
+        "stand": "从村内游览主路到稻田小火车一带，在允许拍摄的边缘观察田块。",
+        "subject": "低矮作物、坡地和农田上的小火车。",
+        "frame": "用 1× 留山线和田块，2× 等小火车与田垄交叉。",
+        "light": "上午｜下午"
+      }
+    ]
+  },
+  {
+    "name": "天鹿湖森林公园",
+    "district": "黄埔区",
+    "address": "联和街天鹿一带·天鹿湖森林公园",
+    "tag": "公园与山野",
+    "style": "岭南森林、藤本花卉",
+    "light": "春季｜阴天",
+    "transit": "定位具体森林公园入口，按当天公交换乘，不同上山口步行距离不同。",
+    "walk": "上山循禾雀花区域路标，先拍林相再拍花；非花期就以森林环境为主。",
+    "sources": [
+      {
+        "label": "黄埔区 · 新八景与景区特征",
+        "url": "https://www.hp.gov.cn/xwzx/zwyw/content/post_10389762.html"
+      },
+      {
+        "label": "黄埔区 · 绿地系统与现状公园",
+        "url": "https://www.hp.gov.cn/gkmlpt/content/10/10205/post_10205238.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "禾雀花生长段的公开步道",
+        "stand": "上主步道后找花期导览。在可停驻路肩抬头看垂挂的花穗。",
+        "subject": "串串花穗悬垂，树干和林冠作深色背景。",
+        "frame": "手机 2× 或短长焦收进不同花穗，侧光时找一簇亮花。",
+        "light": "春季｜阴天"
+      }
+    ]
+  },
+  {
+    "name": "广州茶博馆",
+    "district": "黄埔区",
+    "address": "黄埔区·广州茶博馆",
+    "tag": "艺术与人文",
+    "style": "展陈、茶器与馆舍人文",
+    "light": "室内",
+    "transit": "导览搜索广州茶博馆，参观前关注馆方的开馆、预约与交通。",
+    "walk": "依两个主题展走参观线，馆外先拍整体，进馆再做细节纪实。",
+    "sources": [
+      {
+        "label": "黄埔区 · 新八景与景区特征",
+        "url": "https://www.hp.gov.cn/xwzx/zwyw/content/post_10389762.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "馆方允许摄影的展陈入口",
+        "stand": "从接待入口到主题展区，留意公开展示柜的反射和参观动线。",
+        "subject": "可见茶贸易主题展示及馆内器物细节。",
+        "frame": "贴近垂直角度控制玻璃反光，拍摄遵守展区指引。",
+        "light": "室内"
+      }
+    ]
+  },
+  {
+    "name": "龙头山森林公园",
+    "district": "黄埔区",
+    "address": "黄埔区穗东街庙头、南湾附近",
+    "tag": "公园与山野",
+    "style": "林道、山脊与郊野风光",
+    "light": "清晨｜阴天",
+    "transit": "以地图识别的开放登山口为终点，由黄埔东路一带步行或公交接驳。",
+    "walk": "从入口上山，按当地导览走可通行主步道，预留全程往返时间。",
+    "sources": [
+      {
+        "label": "黄埔区 · 五色旅游线路",
+        "url": "https://www.hp.gov.cn/xwzx/mtxx/content/post_9241525.html"
+      },
+      {
+        "label": "黄埔区 · 绿地系统与现状公园",
+        "url": "https://www.hp.gov.cn/gkmlpt/content/10/10205/post_10205238.html"
+      },
+      {
+        "label": "黄埔区 · 海丝水岸人文线",
+        "url": "https://www.hp.gov.cn/xwzx/bmdt/content/post_11032516.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "主游线的公开林下路段",
+        "stand": "从确认开放的登山口上主步道，找道路曲率较明显、树干清楚的一段。",
+        "subject": "树冠遮阴、山路曲线与行人剪影。",
+        "frame": "1× 竖幅让林道从近景引入，中午可在树下拍。",
+        "light": "清晨｜阴天"
+      }
+    ]
+  },
+  {
+    "name": "南湾水乡",
+    "district": "黄埔区",
+    "address": "穗东街南湾社区",
+    "tag": "岭南与古建",
+    "style": "水乡街拍、沿涌倒影",
+    "light": "上午｜下午",
+    "transit": "以南湾水乡公开街口为终点，可由黄埔东路侧接驳。",
+    "walk": "沿公开涌岸走一段，再从村口附近返回。",
+    "sources": [
+      {
+        "label": "黄埔区 · 五色旅游线路",
+        "url": "https://www.hp.gov.cn/xwzx/mtxx/content/post_9241525.html"
+      },
+      {
+        "label": "黄埔区 · 绿地系统与现状公园",
+        "url": "https://www.hp.gov.cn/gkmlpt/content/10/10205/post_10205238.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "老村临涌公共路",
+        "stand": "从村口沿涌边步行，靠栏杆或宽阔公共铺装找有旧建筑倒影的角度。",
+        "subject": "河涌、临水旧屋与小桥。",
+        "frame": "横构图上下留出倒影，转角找平行灰墙。",
+        "light": "上午｜下午"
+      }
+    ]
+  },
+  {
+    "name": "水声水库",
+    "district": "黄埔区",
+    "address": "黄埔区·水声水库环线",
+    "tag": "水岸与湿地",
+    "style": "湖山、栈道、林荫步行",
+    "light": "清晨｜阴天",
+    "transit": "地图搜索水声水库公开步道入口。台阶和坡路按园区导览选择。",
+    "walk": "从彩虹阶梯进入，经过古榕、水榭、林下环线后视体力折返或绕行。",
+    "sources": [
+      {
+        "label": "广州市生态环境局 · 徒步导览",
+        "url": "https://sthjj.gz.gov.cn/hbyd/zjhjb/content/post_10428718.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "水榭云歌附近公开木栈道",
+        "stand": "沿环线从彩虹阶梯向水榭云歌一带走，在栈道内找宽阔停留点。",
+        "subject": "湖面、背后山线和递进的木栈道。",
+        "frame": "1× 横幅交代湖面与路面，选择无风清晨拍倒影。",
+        "light": "清晨｜阴天"
+      }
+    ]
+  },
+  {
+    "name": "黄埔红岭头红茶创意园",
+    "district": "黄埔区",
+    "address": "黄埔区岭头村一带",
+    "tag": "公园与山野",
+    "style": "茶园脊线、稻田、近郊山色",
+    "light": "上午｜下午",
+    "transit": "接近岭头村后按当天线路或自驾到公开入口。",
+    "walk": "茶园路与村口组成一圈，先登观景台再经过稻田，从起点返回。",
+    "sources": [
+      {
+        "label": "广州市生态环境局 · 徒步导览",
+        "url": "https://sthjj.gz.gov.cn/hbyd/zjhjb/content/post_10428718.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "清风茶园观景台",
+        "stand": "从红茶创意园经村口广场入清风茶园，沿标识到观景台。",
+        "subject": "俯看连续茶垄，选择季节可叠远处稻田颜色。",
+        "frame": "横幅保留行列方向，用 2× 截取茶垄和山脊。",
+        "light": "上午｜下午"
+      }
+    ]
+  },
+  {
+    "name": "滴水岩森林公园",
+    "district": "番禺区",
+    "address": "沙湾街·滴水岩森林公园",
+    "tag": "公园与山野",
+    "style": "林间轻徒步、沙湾田园",
+    "light": "上午｜阴天",
+    "transit": "沙湾古镇附近再按地图接驳到当前可用的公园门口。",
+    "walk": "先走林道，选视野好的位置停留，按入口方向折回或与沙湾古镇串游。",
+    "sources": [
+      {
+        "label": "广州市生态环境局 · 徒步导览",
+        "url": "https://sthjj.gz.gov.cn/hbyd/zjhjb/content/post_10428718.html"
+      },
+      {
+        "label": "广州市园林局 · 公园名录",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "主线能远眺沙湾的公开路段",
+        "stand": "按现场导览往能看田园的开放路段走，在标示可停的位置朝山外看。",
+        "subject": "透过林地构成的框景看沙湾田园。",
+        "frame": "2× 收地块和林缘，1× 把头顶叶片留在画面边。",
+        "light": "上午｜阴天"
+      }
+    ]
+  },
+  {
+    "name": "大学城中心湖",
+    "district": "番禺区",
+    "address": "大学城环湖路·中心湖",
+    "tag": "水岸与湿地",
+    "style": "校园水岸、环湖人像与夕照",
+    "light": "日落前",
+    "transit": "地铁到大学城岛内后按地图选中心湖附近的公交与步行。",
+    "walk": "从环湖路走到岸线，沿步道按回程车站选半圈，时间允许接生态碧道。",
+    "sources": [
+      {
+        "label": "广州市生态环境局 · 徒步导览",
+        "url": "https://sthjj.gz.gov.cn/hbyd/zjhjb/content/post_10428718.html"
+      },
+      {
+        "label": "广州市园林局 · 公园名录",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "环湖路公开亲水段",
+        "stand": "沿环湖路向开阔岸线走，找水面和对岸树线不重叠的角度。",
+        "subject": "一层水面和一层岸线输送画面纵深，天气好可见晚霞。",
+        "frame": "1× 横拍留天空与树线，2× 收斜穿的行人或湖岸。",
+        "light": "日落前",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Lake_View,_Guangzhou_Higher_Education_Mega_Center_Central_Lake_Park_20251025-A.jpg"
+      }
+    ]
+  },
+  {
+    "name": "南汉二陵博物馆",
+    "district": "番禺区",
+    "address": "大学城·华师一路8号",
+    "tag": "艺术与人文",
+    "style": "考古建筑、展馆与遗址环境",
+    "light": "室内｜阴天",
+    "transit": "以馆方开放的访客入口为目的地，从大学城地铁站换乘公交或步行。",
+    "walk": "先拍入口和建筑几何，再按馆方线路进展区。",
+    "sources": [
+      {
+        "label": "广州文旅 · 2026 年 20 条路线",
+        "url": "https://wglj.gz.gov.cn/gzdt/wlzc/content/post_11009341.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "博物馆入口外的开放铺装",
+        "stand": "先在公共外部取景，进入展馆后看摄影指引。",
+        "subject": "当代馆舍外部线条与考古主题的入口。",
+        "frame": "1× 留开阔铺装，2× 压取馆牌与细部。",
+        "light": "室内｜阴天",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%B1%89%E4%BA%8C%E9%99%B5%E5%8D%9A%E7%89%A9%E9%A6%8620191116.jpg"
+      }
+    ]
+  },
+  {
+    "name": "紫坭堂文化创意园",
+    "district": "番禺区",
+    "address": "沙湾街紫坭西安路7号",
+    "tag": "艺术与人文",
+    "style": "岭南工业遗存、旧厂房街拍",
+    "light": "下午｜阴天",
+    "transit": "从地铁市桥一带中转到紫坭，末段导航至西安路7号。",
+    "walk": "入口过后先顺开放主巷拍立面，再选一条支路折返；与宝墨园可同日串游。",
+    "sources": [
+      {
+        "label": "广州文旅 · 11 区乡愁路线",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/lyxl/content/post_8829858.html"
+      },
+      {
+        "label": "广州文旅 · A级景区与地址",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/jqml/content/post_11108636.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "开放主巷看厂房立面",
+        "stand": "进园沿园区导览走，站在公开路口找能同时容纳厂房和旧构筑物的位置。",
+        "subject": "旧厂房和新店面并置，适合旧工业建筑的街景。",
+        "frame": "1× 留连续建筑，短长焦收旧墙上的字与纹理。",
+        "light": "下午｜阴天"
+      }
+    ]
+  },
+  {
+    "name": "西坊大院",
+    "district": "番禺区",
+    "address": "市桥街环城西路264号",
+    "tag": "建筑与街拍",
+    "style": "城市更新、厂房立面与街景",
+    "light": "下午",
+    "transit": "从市桥地铁站一带选择公交或步行到环城西路，注意园区入口。",
+    "walk": "在园区开放道路走一圈，再由环城西路方向回市桥。",
+    "sources": [
+      {
+        "label": "广州文旅 · 11 区乡愁路线",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/lyxl/content/post_8829858.html"
+      },
+      {
+        "label": "广州文旅 · A级景区与地址",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/jqml/content/post_11108636.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "院内公开街区与旧厂房交接处",
+        "stand": "进入大院后从主路远端看新旧建筑连接处。",
+        "subject": "低层旧工业立面与现代文创街区，适合环境人像。",
+        "frame": "1× 斜向构图拍可见檐线，落日侧光避免高反差。",
+        "light": "下午"
+      }
+    ]
+  },
+  {
+    "name": "蕉门公园",
+    "district": "南沙区",
+    "address": "蕉门河沿岸·蕉门公园",
+    "tag": "水岸与湿地",
+    "style": "碧道夜景、树影与现代楼群",
+    "light": "日落前｜蓝调",
+    "transit": "从地铁 4 号线蕉门站一带进入，确认具体开放步道入口。",
+    "walk": "从蕉门站方向入碧道，经公园后往黄阁南路过桥或原路回站。",
+    "sources": [
+      {
+        "label": "广州市生态环境局 · 徒步导览",
+        "url": "https://sthjj.gz.gov.cn/hbyd/zjhjb/content/post_10428718.html"
+      },
+      {
+        "label": "广州市园林局 · 公园名录",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "蕉门公园健康主题段",
+        "stand": "由碧道入公园段，沿河界线找视野开阔处。",
+        "subject": "一岸树木一岸都市，近水可收倒影。",
+        "frame": "1× 横幅同时留濒水步道和建筑；蓝调时让人做小比例参照。",
+        "light": "日落前｜蓝调"
+      }
+    ]
+  },
+  {
+    "name": "聚星桥",
+    "district": "南沙区",
+    "address": "蕉门河碧道·聚星桥",
+    "tag": "建筑与街拍",
+    "style": "桥梁、城市水岸夜色",
+    "light": "日落前｜蓝调",
+    "transit": "从蕉门河碧道或南沙图书馆方向步行，导航至聚星桥公开入口。",
+    "walk": "沿碧道先拍桥头，过桥后再在对岸看不同角度，连走南沙图书馆。",
+    "sources": [
+      {
+        "label": "广州市生态环境局 · 徒步导览",
+        "url": "https://sthjj.gz.gov.cn/hbyd/zjhjb/content/post_10428718.html"
+      },
+      {
+        "label": "南沙区 · 文旅消费打卡点",
+        "url": "https://www.gzns.gov.cn/zwgk/rdzt/zzyyzq/zwdt/content/post_10827494.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "桥头步道的后退位置",
+        "stand": "沿碧道到桥头，在岸侧退开留全桥。",
+        "subject": "桥面横跨水面，附近现代楼群和倒影同框。",
+        "frame": "1× 取整幅水面，2× 贴近剪影和栏杆细节。",
+        "light": "日落前｜蓝调"
+      }
+    ]
+  },
+  {
+    "name": "南沙图书馆",
+    "district": "南沙区",
+    "address": "蕉门河一带·南沙图书馆",
+    "tag": "艺术与人文",
+    "style": "现代公共建筑、城市水岸",
+    "light": "上午｜下午",
+    "transit": "可从地铁蕉门站一带步行或公交到图书馆开放入口。",
+    "walk": "先从馆外看建筑，再按开放时间入馆，出馆沿河走蕉门公园。",
+    "sources": [
+      {
+        "label": "广州市生态环境局 · 徒步导览",
+        "url": "https://sthjj.gz.gov.cn/hbyd/zjhjb/content/post_10428718.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "入口与河岸步道之间",
+        "stand": "从图书馆外部公共道路退到边缘，兼顾公共建筑和沿河绿化。",
+        "subject": "馆舍、公共广场、南沙现代街景。",
+        "frame": "1× 竖直墙线，等阴影变柔时再拍立面细节。",
+        "light": "上午｜下午"
+      }
+    ]
+  },
+  {
+    "name": "十九涌渔人码头",
+    "district": "南沙区",
+    "address": "万顷沙镇·十九涌",
+    "tag": "水岸与湿地",
+    "style": "渔港、市集纪实、河口暮色",
+    "light": "上午｜日落前",
+    "transit": "可到万顷沙站一带接驳，提前安排返程，目的地选择游客可到的码头区域。",
+    "walk": "先走公开市集和滨水步道，再往湿地方向接驳，通常需要预留车辆。",
+    "sources": [
+      {
+        "label": "广州文旅 · 11 区乡愁路线",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/lyxl/content/post_8829858.html"
+      },
+      {
+        "label": "广州文旅 · 2026 年 20 条路线",
+        "url": "https://wglj.gz.gov.cn/gzdt/wlzc/content/post_11009341.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "市集外侧的公开滨水处",
+        "stand": "走到靠水的公共空间停下，取可看到停泊设施和岸线的角度。",
+        "subject": "渔港、船只和海鲜市集周边生活。",
+        "frame": "1× 先交代水岸环境，2× 留船头色彩，拍经营者近景先征询。",
+        "light": "上午｜日落前"
+      }
+    ]
+  },
+  {
+    "name": "南沙水鸟世界生态园",
+    "district": "南沙区",
+    "address": "万顷沙镇·南沙水鸟世界",
+    "tag": "水岸与湿地",
+    "style": "水鸟、竹构与亲水园地",
+    "light": "清晨｜阴天",
+    "transit": "导航到独立景区入口，可从万顷沙地铁站换乘公交或自驾。",
+    "walk": "入园后先走竹构与开阔水域，再按园区规定走各鸟类观赏点。",
+    "sources": [
+      {
+        "label": "广州文旅 · 11 区乡愁路线",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/lyxl/content/post_8829858.html"
+      },
+      {
+        "label": "广州文旅 · 2026 年 20 条路线",
+        "url": "https://wglj.gz.gov.cn/gzdt/wlzc/content/post_11009341.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "竹构展区前的开放园路",
+        "stand": "从园内导览选择竹建构筑处与观鸟区，隔着允许的边界取景。",
+        "subject": "可拍竹构弧线、场地中的水鸟和自然背景。",
+        "frame": "1× 留竹构全景，长焦拍水鸟，不用突然的声光驱赶鸟。",
+        "light": "清晨｜阴天"
+      }
+    ]
+  },
+  {
+    "name": "黄山鲁森林公园",
+    "district": "南沙区",
+    "address": "南沙街登山路·黄山鲁森林公园",
+    "tag": "公园与山野",
+    "style": "森林和珠江口高处远眺",
+    "light": "清晨｜下午",
+    "transit": "地图核对目前开放的登山入口，附近公交与网约车按入口选。",
+    "walk": "沿主路上山后按体力折返，若接滨海线看清交通距离。",
+    "sources": [
+      {
+        "label": "广州市园林局 · 公园名录",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      },
+      {
+        "label": "南沙区 · 文旅消费打卡点",
+        "url": "https://www.gzns.gov.cn/zwgk/rdzt/zzyyzq/zwdt/content/post_10827494.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "公开登山道上的视野开阔处",
+        "stand": "从登山路入口按导览上主线，在有护栏的开阔面停留。",
+        "subject": "森林近景与南沙河口远景，通透时有更长视距。",
+        "frame": "保留树林作前景，2× 收远处水面与地平线。",
+        "light": "清晨｜下午"
+      }
+    ]
+  }
+]

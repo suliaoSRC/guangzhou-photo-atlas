@@ -1,0 +1,139 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { Workbook, SpreadsheetFile } from '@oai/artifact-tool';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const docs = path.join(root, 'docs');
+const data = JSON.parse(await fs.readFile(path.join(docs, 'data.json'), 'utf8'));
+const site = 'https://suliaosrc.github.io/guangzhou-photo-atlas/';
+const wb = Workbook.create();
+const usedPhotos = new Map();
+
+const infoText = sources => (sources || []).map(s => s.label + '\n' + s.url).join('\n');
+const link = (target, label) => ({target, label});
+const nav = target => link(target, '打开高德地图');
+const photoLink = (photo, referenceUrl, referenceLabel) => photo
+  ? link(photo.page, '原图与许可')
+  : referenceUrl ? link(referenceUrl, referenceLabel || '打开原始参考') : '';
+const credit = photo => photo ? [photo.author, photo.license, photo.changes].filter(Boolean).join(' · ') : '';
+const urlFor = (kind, id) => site + '?' + kind + '=' + encodeURIComponent(id);
+const linkedCells = [];
+
+async function loadPhoto(file) {
+  if (!usedPhotos.has(file)) {
+    usedPhotos.set(file, fs.readFile(path.join(docs, file)).then(bytes => 'data:image/jpeg;base64,' + bytes.toString('base64')));
+  }
+  return usedPhotos.get(file);
+}
+
+async function addSheet({name, tableName, title, intro, headers, rows, widths, photoRows}) {
+  const sheet = wb.worksheets.add(name);
+  sheet.showGridLines = false;
+  sheet.tabColor = '#138172';
+  const count = headers.length;
+  const titleBand = sheet.getRangeByIndexes(0, 0, 1, Math.min(6,count));
+  titleBand.merge();
+  titleBand.values = [[title]];
+  titleBand.format.fill = '#0F2D36';
+  titleBand.format.font.color = '#ffffff';
+  titleBand.format.font.bold = true;
+  titleBand.format.font.size = 20;
+  titleBand.format.rowHeight = 34;
+  titleBand.format.verticalAlignment = 'center';
+  const introBand = sheet.getRangeByIndexes(1, 0, 1, Math.min(6,count));
+  introBand.merge();
+  introBand.values = [[intro]];
+  introBand.format.fill = '#DDEDE9';
+  introBand.format.font.color = '#173E42';
+  introBand.format.rowHeight = 23;
+  introBand.format.verticalAlignment = 'center';
+  const values = [headers, ...rows].map((row, index) => row.map((cell, col) => {
+    if (cell && typeof cell === 'object' && cell.target) {
+      linkedCells.push({sheet: name, row: index + 3, col: col + 1, target: cell.target});
+      return cell.label;
+    }
+    return cell ?? '';
+  }));
+  const tableArea = sheet.getRangeByIndexes(2, 0, values.length, count);
+  tableArea.values = values;
+  tableArea.format.font.name = 'Microsoft YaHei';
+  tableArea.format.font.size = 10;
+  tableArea.format.horizontalAlignment = 'left';
+  tableArea.format.verticalAlignment = 'center';
+  tableArea.format.wrapText = true;
+  tableArea.format.rowHeight = name === '串游路线' ? 92 : 64;
+  sheet.getRangeByIndexes(2, 0, 1, count).format.rowHeight = 28;
+  for (const [index, width] of widths.entries()) {
+    sheet.getRangeByIndexes(2, index, values.length, 1).format.columnWidthPx = width;
+  }
+  const table = sheet.tables.add(tableArea.address.split('!').at(-1), true, tableName);
+  table.style = 'TableStyleMedium2';
+  table.showBandedRows = true;
+  sheet.freezePanes.freezeRows(3);
+  for (const [index, row] of rows.entries()) {
+    for (const [col, cell] of row.entries()) {
+      if (!cell?.target) continue;
+      const target = sheet.getCell(index + 3, col);
+      target.format.font.color = '#006E76';
+      target.format.font.bold = true;
+    }
+  }
+  for (const [index, photo] of (photoRows || []).entries()) {
+    if (!photo?.src) continue;
+    const photoWidth = photo.width || 400;
+    const photoHeight = photo.height || 266;
+    const scale = Math.min(112 / photoWidth, 74 / photoHeight);
+    const widthPx = Math.round(photoWidth * scale);
+    const heightPx = Math.round(photoHeight * scale);
+    sheet.images.add({
+      dataUrl: await loadPhoto(photo.src),
+      anchor: {from: {row: index + 3, col: 0, offsetXPx: 3, offsetYPx: 3}, extent: {widthPx, heightPx}},
+    });
+  }
+  return sheet;
+}
+
+const c = data.counts;
+const overview = await addSheet({
+  name: '地点总表', tableName: 'GuangzhouPlaces', title: '穗影  /  广州摄影地点总表',
+  intro: `${c.places} 处地点 · ${c.detailed} 处有详细机位 · ${c.photos} 处有站内实拍。用表头筛选行政区、风格、时段与资料进度。`,
+  headers: ['实拍缩略图','地点','行政区','题材','建议光线','详细位置','适合风格','交通与抵达','游览顺序','已整理机位','资料进度','地图','网页攻略','原图','摄影者与许可','检索来源'],
+  widths: [120,177,85,115,125,240,235,315,345,95,100,120,110,120,230,360],
+  rows: data.places.map(p => [
+    p.photo ? '' : '暂无站内样片', p.name, p.district, p.tag, p.light, p.address, p.style, p.transit, p.walk,
+    p.shots.length, p.quality, nav(p.nav), link(urlFor('place',p.id),'查看地点页'), photoLink(p.photo, p.referenceUrl),
+    credit(p.photo), infoText(p.sources),
+  ]),
+  photoRows: data.places.map(p => p.photo),
+});
+const shots = data.places.flatMap(place => place.shots.map(shot => ({place, shot})));
+await addSheet({
+  name: '机位明细', tableName: 'CameraPositions', title: '穗影  /  广州摄影机位明细',
+  intro: `${shots.length} 个机位 · ${c.shotPhotos} 个带站内实拍 · ${c.originals} 个需打开原始参考 · ${c.missing} 个暂缺可核对实拍。`,
+  headers: ['实拍缩略图','地点','行政区','机位','站位及找法','预期画面','构图建议','光线','地图','网页攻略','原图或原帖','摄影者与许可'],
+  widths: [120,170,85,215,355,310,290,125,120,110,245,235],
+  rows: shots.map(({place:p,shot:s}) => [
+    s.photo ? '' : s.referenceUrl ? '图片见原帖' : '暂无可核对实拍',p.name,p.district,s.name,s.stand,s.subject,s.frame,s.light,
+    nav(s.nav),link(urlFor('place',p.id),'查看地点页'),photoLink(s.photo,s.referenceUrl || s.photoPage,s.referenceLabel),credit(s.photo),
+  ]),
+  photoRows: shots.map(({shot}) => shot.photo),
+});
+await addSheet({
+  name: '串游路线', tableName: 'PhotoWalks', title: '穗影  /  广州摄影串游路线',
+  intro: `${data.routes.length} 条路线。从起点到终点逐站看路线、拍摄要点和换乘时间。`,
+  headers: ['路线','建议用时','起点','终点','拍摄主题','站点顺序与移动','路线详情','参考来源'],
+  widths: [205,106,195,255,315,535,115,345],
+  rows: data.routes.map(r => [
+    r.title,r.duration,r.entry,r.exit,r.summary,r.stops.map((s,i) => (i+1)+' '+s.name+'　'+s.leg+'。'+s.tip).join('\n'),
+    link(urlFor('route',r.id),'打开路线页'),infoText(r.sources),
+  ]),
+});
+if (process.argv.includes('--preview')) {
+  await fs.mkdir(path.join(root,'.cache'),{recursive:true});
+  const image = await wb.render({sheetName:overview.name,range:'A1:F8',format:'png',scale:1});
+  await fs.writeFile(path.join(root,'.cache','workbook-preview.png'),new Uint8Array(await image.arrayBuffer()));
+}
+await (await SpreadsheetFile.exportXlsx(wb)).save(path.join(docs, 'guangzhou-photo-atlas.xlsx'));
+await fs.rm(path.join(docs, 'guangzhou-photo-atlas.xlsx.inspect.ndjson'), {force:true});
+await fs.writeFile(path.join(root, '.cache', 'workbook-links.json'), JSON.stringify(linkedCells));

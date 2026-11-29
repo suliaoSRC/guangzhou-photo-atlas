@@ -1,0 +1,233 @@
+[
+  {
+    "id": "river-blue",
+    "title": "珠江中轴与蓝调",
+    "duration": "3–4 小时",
+    "summary": "下午用台阶、坡道和草坡做人物构图，接近蓝调时把江两岸的高楼与广州塔依次收入镜头。行走时间为拍摄行程估算。",
+    "entry": "APM 大剧院站 E 口",
+    "exit": "APM 海心沙站或广州塔站",
+    "stops": [
+      {
+        "name": "花城广场",
+        "leg": "起点，楼梯和扶梯共留 35 分钟",
+        "tip": "先拍通风井、扶梯线条和塔身合影。"
+      },
+      {
+        "name": "海心沙",
+        "leg": "向南步行约 15–25 分钟",
+        "tip": "岛上先向北拍珠江新城，再转南拍广州塔。"
+      },
+      {
+        "name": "广州塔",
+        "leg": "沿公开通道经海心桥到南岸，约 25–40 分钟",
+        "tip": "只拍地面可走到站口离开。登塔另留安检和排队时间。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "海珠发布 · 中轴联游路线",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/mpost_9227268.html"
+      },
+      {
+        "label": "B站 · 五机位路线",
+        "url": "https://www.bilibili.com/video/BV12CEyziER1/"
+      }
+    ]
+  },
+  {
+    "id": "xiguan",
+    "title": "西关骑楼到水上月亮",
+    "duration": "3–4 小时",
+    "summary": "下午给沙面树影和西关街巷留时间，亮灯后从水边拍月亮桥。阴天仍适合灰砖、门廊和建筑细节。",
+    "entry": "地铁黄沙站",
+    "exit": "长寿路站或黄沙站",
+    "stops": [
+      {
+        "name": "沙面",
+        "leg": "起点，岛内拍摄约 60–90 分钟",
+        "tip": "沿沙面大街取景，教堂选正面与树影两种构图。"
+      },
+      {
+        "name": "永庆坊",
+        "leg": "从沙面西桥一带出岛，沿人行道向恩宁路约 20–35 分钟",
+        "tip": "先看恩宁路骑楼，天黑前找粤剧艺术博物馆北门外的水边。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "荔湾区公共休闲场地",
+        "url": "https://www.lw.gov.cn/ywdt/tzgg/content/post_10144947.html"
+      },
+      {
+        "label": "广州新花城 · 月亮桥",
+        "url": "https://huacheng.gz-cmc.com/pages/2024/01/17/SF11400309658ae17eaf2b453298c9c6.html"
+      }
+    ]
+  },
+  {
+    "id": "panyu-heritage",
+    "title": "沙湾祠堂与宝墨园",
+    "duration": "4–5 小时",
+    "summary": "上午拍大屋门楼和麻石巷，下午用环池桥廊和水面倒影换一种景深。两站需要公交或网约车接驳。",
+    "entry": "沙湾古镇南门",
+    "exit": "宝墨园游客入口公交站一带",
+    "stops": [
+      {
+        "name": "沙湾古镇",
+        "leg": "起点，逛拍约 90–120 分钟",
+        "tip": "先走留耕堂正面和广东音乐馆方向石巷。"
+      },
+      {
+        "name": "宝墨园",
+        "leg": "去紫坭村，网约车预留约 20–35 分钟",
+        "tip": "在景区闭园前到园中拍桥。时间不足可停在沙湾拍街巷。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "绿美广州 · 沙湾游览路线",
+        "url": "https://sthjj.gz.gov.cn/mlzg/dmgz/mlxc/content/mpost_10592184.html"
+      },
+      {
+        "label": "广州网信办 · 宝墨园",
+        "url": "https://www.gzwxb.gov.cn/context/contextId/200738"
+      }
+    ]
+  },
+  {
+    "id": "panyu-daling",
+    "title": "大岭石桥与莲花山崖壁",
+    "duration": "4–5 小时",
+    "summary": "传统村落和旧采石景观适合晴间多云或阴天。两站间建议用网约车补齐接驳。",
+    "entry": "石楼镇大岭村",
+    "exit": "莲花山景区入口",
+    "stops": [
+      {
+        "name": "大岭村",
+        "leg": "起点，走拍 60–90 分钟",
+        "tip": "先拍龙津桥，再去安和街显宗祠。"
+      },
+      {
+        "name": "莲花山",
+        "leg": "车程预留约 15–30 分钟",
+        "tip": "进入景区后先走燕子岩，再视时间登高。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "番禺文旅路线",
+        "url": "https://static.nfnews.com/content/202511/29/c11952277.html?enterColumnId=12168"
+      },
+      {
+        "label": "广州民政 · 大岭村",
+        "url": "https://mzj.gz.gov.cn/zt/2025/gzxcdmzdd/content/post_10269645.html"
+      }
+    ]
+  },
+  {
+    "id": "changzhou",
+    "title": "长洲岛的旧巷、广场与军校",
+    "duration": "4–5 小时",
+    "summary": "先走深井古村，再拍纪念馆方正的广场和军校门楼。可按预约时段对换两座展馆顺序。",
+    "entry": "地铁 7 号线深井站",
+    "exit": "黄埔军校旧址纪念馆或长洲站",
+    "stops": [
+      {
+        "name": "深井村",
+        "leg": "起点，拍摄 45–70 分钟",
+        "tip": "从金洲大道旁的公共入口入村找老巷。"
+      },
+      {
+        "name": "辛亥革命纪念馆",
+        "leg": "沿岛上公共路线约 25–45 分钟，或短程接驳",
+        "tip": "到广场远端找建筑整体，入馆另留 1 小时。"
+      },
+      {
+        "name": "黄埔军校旧址纪念馆",
+        "leg": "按当天运营选两馆巴士或网约车，预留约 20–35 分钟",
+        "tip": "先拍门楼轴线，再按馆内开放路线走。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "黄埔区 · 长洲岛路线",
+        "url": "https://www.hp.gov.cn/2021gb/zz/zwyw/content/post_9705789.html"
+      },
+      {
+        "label": "黄埔区 · 两馆巴士",
+        "url": "https://www.hp.gov.cn/gzhpczj/gkmlpt/content/10/10497/post_10497098.html"
+      }
+    ]
+  },
+  {
+    "id": "nansha-coast",
+    "title": "南沙湾滨海步行",
+    "duration": "3–4 小时",
+    "summary": "晴天拍妈祖石像和宫殿层次，沿海风步道慢慢走到蒲洲花园。半日余量可继续到渔港或客运邮轮港段。",
+    "entry": "地铁 4 号线南沙客运港站",
+    "exit": "蒲洲花园附近或原路回南沙客运港站",
+    "stops": [
+      {
+        "name": "南沙天后宫",
+        "leg": "起点，宫前及广场约 60–90 分钟",
+        "tip": "先拍光线条件更好的石像或山门。"
+      },
+      {
+        "name": "蒲洲花园",
+        "leg": "从开放岸线走约 20–40 分钟",
+        "tip": "到观海平台等偏暖侧光，也可依潮况拍浅滩。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "南沙区 · 贯通段及节点",
+        "url": "https://www.gzns.gov.cn/gzjg/fdjg/mzwkfjsglj/gzdt/content/post_10467242.html"
+      },
+      {
+        "label": "南沙区 · 景区名录",
+        "url": "https://www.gzns.gov.cn/zwgk/zdlyxxgk/lyscjgzfxx/cyzl/content/post_10886089.html"
+      }
+    ]
+  },
+  {
+    "id": "huadu-old-villages",
+    "title": "花都古村与乡村建筑",
+    "duration": "4–6 小时",
+    "summary": "先走塱头的青砖巷和春阳台，再坐车到洛场，从街道看侨乡碉楼。适合阴天或光线柔和的下午。",
+    "entry": "塱头古村游客入口",
+    "exit": "洛场村公共街口",
+    "stops": [
+      {"name":"塱头古村","leg":"古村步行走拍约 90–120 分钟","tip":"进村先找鱼骨巷的纵深。春阳台按当日开放时段安排。"},
+      {"name":"洛场村","leg":"村际接驳建议预留 35–65 分钟，另留约 60 分钟拍摄","tip":"优先停留在碉楼外的公共街巷，按楼体受光方向挑一侧站位。"}
+    ],
+    "sources":[{"label":"广州市文旅局 · 塱头古村","url":"https://wglj.gz.gov.cn/gzdt/wlzc/content/post_11009341.html"}, {"label":"广州市名城保护规划 · 传统村落","url":"https://ghzyj.gz.gov.cn/sjb/zw/zcfg/content/post_10604962.html"}]
+  },
+  {
+    "id":"panyu-campus",
+    "title":"大学城的建筑与环湖走拍",
+    "duration":"4–5 小时",
+    "summary":"拍广东科学中心的建筑外形，转到中心湖等侧光，最后到岭南印象园看低层岭南街景。园区开放时间优先，有室内参观安排时可把中心湖放到最后。",
+    "entry":"广东科学中心",
+    "exit":"岭南印象园或大学城南站",
+    "stops":[
+      {"name":"广东科学中心","leg":"从公交下车后先给室外拍摄留 30–45 分钟","tip":"从广场后侧拍全景。入馆需另计参观时间。"},
+      {"name":"大学城中心湖","leg":"岛内乘车或步行，建议预留 25–45 分钟移动","tip":"到湖边拍一组水岸与天色。"},
+      {"name":"岭南印象园","leg":"依地图走到外环西路，留 25–45 分钟移动","tip":"街景先拍全貌，时间有限就只走主街。"}
+    ],
+    "sources":[{"label":"广州市科学技术局 · 广东科学中心","url":"https://kjj.gz.gov.cn/kpzl/kpjd/content/post_2666697.html"},{"label":"广州生态环境局 · 大学城绿道","url":"https://sthjj.gz.gov.cn/hbyd/zjhjb/content/post_10428718.html"},{"label":"广州文旅 · 岭南印象园","url":"https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/4a/content/post_8928826.html"}]
+  },
+  {
+    "id":"nansha-jiaomen",
+    "title":"蕉门河两岸城市水景",
+    "duration":"2–3 小时",
+    "summary":"在图书馆一带拍城市界面，沿蕉门公园的公开步道看水岸，再经聚星桥把河线收进画面。可从两岸任选一段拍摄。",
+    "entry":"南沙图书馆",
+    "exit":"聚星桥后回南沙图书馆一带",
+    "stops":[
+      {"name":"南沙图书馆","leg":"起点，外部拍摄约 25 分钟","tip":"先在外侧留出一张建筑与开放空间合照。"},
+      {"name":"蕉门公园","leg":"沿一侧碧道走约 20–35 分钟","tip":"公园段优先把水岸树线与建筑分层。"},
+      {"name":"聚星桥","leg":"按现场通行线过河并回走，约 25–40 分钟","tip":"到两边各取一张桥和水面，风静时留倒影。"}
+    ],
+    "sources":[{"label":"广州市生态环境局 · 蕉门河碧道循环线","url":"https://sthjj.gz.gov.cn/hbyd/zjhjb/content/post_10428718.html"}]
+  }
+]
