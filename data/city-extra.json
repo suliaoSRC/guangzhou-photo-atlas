@@ -1,0 +1,490 @@
+[
+  {
+    "name": "T.I.T创意园",
+    "district": "海珠区",
+    "address": "新港中路397号",
+    "tag": "艺术与人文",
+    "style": "老纺机厂、红砖街景、广州塔同框",
+    "light": "下午",
+    "transit": "地铁3/8号线客村站，按路牌步行到新港中路397号。",
+    "walk": "从对公众开放的门进园，顺老厂房外的园路拍红砖，再循户外走道找塔尖。",
+    "sources": [
+      {
+        "label": "海珠发布·历史建筑",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/lyjd/yxdk/content/mpost_9180403.html"
+      },
+      {
+        "label": "海珠发布·T.I.T机位图",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/mpost_9227268.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "旧厂房户外通道",
+        "stand": "在园路与保留建筑间的开敞处找广州塔方向，保持在行人区域。",
+        "subject": "老厂房旧结构在前，广州塔轮廓可作后景。",
+        "frame": "手机1×交代厂区，2×收住塔尖和厂房边缘。",
+        "light": "下午",
+        "referenceUrl": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/mpost_9227268.html",
+        "referenceLabel": "T.I.T创意园摄影师实拍"
+      }
+    ]
+  },
+  {
+    "name": "B.I.G海珠湾创意产业园",
+    "district": "海珠区",
+    "address": "仑头路76号",
+    "tag": "水岸与湿地",
+    "style": "江景运动场、工业改造、潮流街拍",
+    "light": "日落前",
+    "transit": "公交北山总站或仑头村站附近，步行到仑头路76号。",
+    "walk": "从园内公共道路经彩绘墙去江边，在临江慢跑带一侧留时间等日落。",
+    "sources": [
+      {
+        "label": "海珠发布·园区样片及交通",
+        "url": "https://www.haizhu.gov.cn/zjhz/lyck/content/post_9901933.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "临江慢跑带与江景球场边缘",
+        "stand": "在公众可停留处取景，球场有人使用时从外侧走道拍。",
+        "subject": "滨江慢跑线、球场和日落水面可拍成一组。",
+        "frame": "横幅拍江面，手机2×收球场线条。",
+        "light": "日落前",
+        "referenceUrl": "https://www.haizhu.gov.cn/zjhz/lyck/content/post_9901933.html",
+        "referenceLabel": "海珠发布 · 江边与园区配图"
+      }
+    ]
+  },
+  {
+    "name": "O2PARK创客公园",
+    "district": "海珠区",
+    "address": "沥滘路2号",
+    "tag": "艺术与人文",
+    "style": "旧化学试剂厂、彩绘和树荫街拍",
+    "light": "下午｜阴天",
+    "transit": "按实时公交导航到沥滘路西公交站，步行到门口。",
+    "walk": "先走林荫路看旧厂区结构，再找到涂鸦墙之后由公共园路回主街。",
+    "sources": [
+      {
+        "label": "海珠发布·涂鸦墙与交通",
+        "url": "https://www.haizhu.gov.cn/zjhz/lyck/content/post_9901933.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "园区涂鸦墙外侧",
+        "stand": "从园内主路找到彩色涂鸦，站在不挡路的公共外侧，拍人像前看场地规则。",
+        "subject": "彩色涂鸦、厂房边线与行道树；阴天色彩均匀。",
+        "frame": "1×保留人物和墙上连续图案，低机位避开杂乱招牌。",
+        "light": "下午｜阴天",
+        "referenceUrl": "https://www.haizhu.gov.cn/zjhz/lyck/content/post_9901933.html",
+        "referenceLabel": "海珠发布 · O2PARK配图"
+      }
+    ]
+  },
+  {
+    "name": "1850创意园",
+    "district": "荔湾区",
+    "address": "芳村大道东200号",
+    "tag": "艺术与人文",
+    "style": "旧厂房、文创街巷、胶片街拍",
+    "light": "上午｜下午",
+    "transit": "可从地铁芳村或沙涌一带接驳，导航芳村大道东200号的入口。",
+    "walk": "从入口循厂区主路进入，在对公众开放的厂房巷道看排号与树林，再绕回大门。",
+    "sources": [
+      {
+        "label": "荔湾区·创意产业园地址与名录",
+        "url": "https://www.lw.gov.cn/attachment/7/7249/7249609/8860658.pdf"
+      },
+      {
+        "label": "携程到访者·厂房图集",
+        "url": "https://you.ctrip.com/sight/guangzhou152/1483146.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "旧厂房巷道的路口",
+        "stand": "找相邻厂房形成侧向遮挡的公共巷道。从对侧并保持通行拍摄。",
+        "subject": "老厂房与当代文创立面错落，行道树能增加光影。",
+        "frame": "1×横幅给厂房高度留余量，阴天适合拍旧墙质地。",
+        "light": "上午｜下午",
+        "referenceUrl": "https://you.ctrip.com/sight/guangzhou152/1483146.html",
+        "referenceLabel": "到访者图集 · 旧厂房取景"
+      }
+    ]
+  },
+  {
+    "name": "信义会馆",
+    "district": "荔湾区",
+    "address": "芳村冲口街下市直街1号",
+    "tag": "艺术与人文",
+    "style": "旧水利水电厂、工业建筑立面",
+    "light": "上午｜阴天",
+    "transit": "由芳村或沙涌地铁一带按地图换乘，导航冲口下市直街1号。开放以园区告示为准。",
+    "walk": "先沿外侧下市直街到园区入口，查明公开通道后再步行到有保护标识的厂房。",
+    "sources": [
+      {
+        "label": "荔湾区·传统建筑名录",
+        "url": "https://www.lw.gov.cn/gkmlpt/content/9/9580/post_9580704.html"
+      },
+      {
+        "label": "荔湾区·下市直街地址",
+        "url": "https://www.lw.gov.cn/attachment/7/7249/7249609/8860658.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "原广东水利水电厂旧址外墙",
+        "stand": "从开放园路找内编4号一带的旧址标牌，在公共道路取景。",
+        "subject": "旧厂房砖墙与屋顶结构，工业建筑在画面中具有明确轮廓。",
+        "frame": "使用35mm左右等效做正照，沿街退后保建筑比例。",
+        "light": "上午｜阴天"
+      }
+    ]
+  },
+  {
+    "name": "广州聚龙湾展示中心",
+    "district": "荔湾区",
+    "address": "芳村大道东杏花大街1号·原冲口仓",
+    "tag": "艺术与人文",
+    "style": "粮仓遗产、桁架、当代建筑更新",
+    "light": "上午｜阴天",
+    "transit": "地图搜索原冲口仓或广州聚龙湾展示中心。出发前确认展厅和沿江公开空间。",
+    "walk": "先从原冲口仓外部公共动线看山墙，再按运营方当日参观规则进馆。",
+    "sources": [
+      {
+        "label": "荔湾区·原冲口仓及修缮",
+        "url": "https://www.lw.gov.cn/yshj/sdpt/betswq/lswh/content/post_9060531.html"
+      },
+      {
+        "label": "荔湾片区文创节点",
+        "url": "https://fgw.gz.gov.cn/attachment/7/7333/7333679/5567149.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "仓库外侧的人字山墙",
+        "stand": "从杏花大街入口寻找保留了人字轮廓的仓房，在开放铺装边退足距离。",
+        "subject": "连续山墙、旧仓轮廓和修复后的现代材料。",
+        "frame": "1×顺连续山墙拍，阴天可保幕墙细节。",
+        "light": "上午｜阴天",
+        "referenceUrl": "https://www.lw.gov.cn/yshj/sdpt/betswq/lswh/content/post_9060531.html",
+        "referenceLabel": "荔湾区 · 旧仓修缮介绍与配图"
+      }
+    ]
+  },
+  {
+    "name": "广钢工业遗产公园",
+    "district": "荔湾区",
+    "address": "广钢新城中部",
+    "tag": "艺术与人文",
+    "style": "钢厂工业构筑物与再生绿地",
+    "light": "下午｜阴天",
+    "transit": "以开放地块的公开入口为导航终点，可从鹤洞一带步行或短程接驳。",
+    "walk": "查看园区开闭安排，只走公众开放步道，从绿地远看保留的构筑物。",
+    "sources": [
+      {
+        "label": "广州园林局·广钢工业遗产",
+        "url": "https://lyylj.gz.gov.cn/ztzl/lvst/stsfd/content/post_9910092.html"
+      },
+      {
+        "label": "岭南文化中心规划·广钢公园",
+        "url": "https://fgw.gz.gov.cn/attachment/7/7333/7333679/5567149.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "开放绿地上看保留工业设施",
+        "stand": "在开放前场找隔离边界外的停留空间，不进入围挡或保留设备内。",
+        "subject": "老钢厂设施和周边居住区，适合工业遗产与新城的对照。",
+        "frame": "手机1×留场地，2×找铁构细部。",
+        "light": "下午｜阴天",
+        "referenceUrl": "https://lyylj.gz.gov.cn/ztzl/lvst/stsfd/content/post_9910092.html",
+        "referenceLabel": "广州市园林局 · 广钢工业遗产示范点"
+      }
+    ]
+  },
+  {
+    "name": "药洲遗址",
+    "district": "越秀区",
+    "address": "教育路80号",
+    "tag": "岭南与古建",
+    "style": "历史园林、湖石、城市小景",
+    "light": "阴天｜上午",
+    "transit": "地铁1/2号线公园前站向教育路步行，开闭馆看遗址当日公告。",
+    "walk": "入内先辨识湖与奇石，从开放路面绕小湖一侧，再返回教育路。",
+    "sources": [
+      {
+        "label": "广州园林局·药洲园林和历史",
+        "url": "https://lyylj.gz.gov.cn/kpyd/zhzy/content/post_10127985.html"
+      },
+      {
+        "label": "越秀区·教育路80号文物名录",
+        "url": "https://www.yuexiu.gov.cn/yxdt/rdzt/zdlyxxgk/shgysyjs/content/post_3523038.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "池西北角望湖石",
+        "stand": "按遗址现场开放范围找池西北侧，可沿栏杆转向湖中奇石。",
+        "subject": "太湖石、湖面与小园围合，能拍出旧城深处的安静。",
+        "frame": "手机1×容纳池岸和湖石，2×收单块石头及倒影。",
+        "light": "阴天｜上午",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%E7%AB%99%E5%9C%A8%E6%B1%A0%E8%A5%BF%E5%8C%97%E8%A7%92%E6%8B%8D%E6%91%84_20240411_155609_edit_22030021070448.jpg"
+      }
+    ]
+  },
+  {
+    "name": "越秀区少年儿童图书馆（永安堂）",
+    "district": "越秀区",
+    "address": "沿江西路149号",
+    "tag": "艺术与人文",
+    "style": "侨商建筑、江边阅读空间",
+    "light": "下午｜蓝调",
+    "transit": "地铁2/6号线海珠广场站后沿江西路步行。上楼与拍摄按馆方规则。",
+    "walk": "先从街侧拍外立面，进入馆后按开放楼层游览，时间合适可至高层公共阅读区域观江。",
+    "sources": [
+      {
+        "label": "越秀区·图书馆运营资料",
+        "url": "https://www.yuexiu.gov.cn/gzyxwglt/gkmlpt/content/8/8500/post_8500886.html"
+      },
+      {
+        "label": "广州日报·永安堂与珠江景",
+        "url": "https://huacheng.gz-cmc.com/pages/2024/10/15/SF12765576d6353340c92249aba49b7c.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "沿江西路街侧拍永安堂",
+        "stand": "站在对侧临江公共步道上，或沿大楼同侧人行道找稍斜向的外观。",
+        "subject": "装饰艺术立面、沿江旧建筑和街边灯光。",
+        "frame": "手机1×横拍避免过仰；如在高层阅读区开放，沿窗看江景。",
+        "light": "下午｜蓝调",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2024/10/15/SF12765576d6353340c92249aba49b7c.html",
+        "referenceLabel": "广州日报 · 永安堂实拍"
+      }
+    ]
+  },
+  {
+    "name": "二沙岛体育公园",
+    "district": "越秀区",
+    "address": "二沙岛晴波路",
+    "tag": "公园与山野",
+    "style": "公共运动场、草地、城市日常",
+    "light": "上午｜下午",
+    "transit": "坐公交到二沙东（传祺公园）站后向晴波路步行。",
+    "walk": "从晴波路进开放公园，沿缓跑径走，在各球场的外缘人行区短暂停留。",
+    "sources": [
+      {
+        "label": "越秀发布·缓跑径与场地图",
+        "url": "https://www.yuexiu.gov.cn/zjyx/yxjd/csgy/content/post_8664979.html"
+      },
+      {
+        "label": "海珠发布·滨江串游",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/mpost_9227268.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "缓跑径转过球场的一段",
+        "stand": "从晴波路进入公园，沿慢跑线从外侧看篮球场和彩色铺装。",
+        "subject": "球场、跑道斜线和树荫，适合运动场地环境照。",
+        "frame": "优先1×或2×，使用球场线组织构图，避免拍可识别的未成年人。",
+        "light": "上午｜下午",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/csgy/content/post_8664979.html",
+        "referenceLabel": "越秀发布 · 公园实拍"
+      }
+    ]
+  },
+  {
+    "name": "广州七星岗古海岸遗址科学公园",
+    "district": "海珠区",
+    "address": "南洲路七星岗古海岸遗址",
+    "tag": "公园与山野",
+    "style": "古海蚀地貌、自然科普",
+    "light": "上午｜阴天",
+    "transit": "海珠区南洲路方向，按地图前往科学公园当前开放入口。",
+    "walk": "从园名牌入内，沿科普环山步道看海蚀剖面和科普廊，再沿公园导览返回。",
+    "sources": [
+      {
+        "label": "海珠区·七星岗遗址",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/lyjd/hsgy/content/post_9055189.html"
+      },
+      {
+        "label": "广州日报·科学公园修缮和开放",
+        "url": "https://huacheng.gz-cmc.com/pages/2020/06/02/b227605c1f044d33ab90806b8f950911.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "科普环山游径看海蚀地貌",
+        "stand": "沿园区科普指引走到可近看剖面的位置，保持在围栏外的公开步道。",
+        "subject": "岩体海蚀纹理和讲解设施，适合记录地貌尺度。",
+        "frame": "1×收全剖面，2×拍层理，阴天刻画纹理。",
+        "light": "上午｜阴天",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2020/06/02/b227605c1f044d33ab90806b8f950911.html",
+        "referenceLabel": "广州日报 · 地貌与公园照片"
+      }
+    ]
+  },
+  {
+    "name": "庄头公园",
+    "district": "海珠区",
+    "address": "工业大道中220号",
+    "tag": "公园与山野",
+    "style": "街区日常、园林廊道",
+    "light": "上午｜下午",
+    "transit": "导航工业大道中220号，地铁燕岗站一带按地图走到南门或其他开放入口。",
+    "walk": "从南门进入沿文化长廊走，接公开健康步道，绕开有活动的运动设施。",
+    "sources": [
+      {
+        "label": "海珠住建局·庄头公园",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/lyjd/smgy/content/post_9093584.html"
+      },
+      {
+        "label": "广州市园林局·公园地址",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "南门文化长廊入口",
+        "stand": "从牌名处入园，沿南门文化长廊站在公开分流区域找透视。",
+        "subject": "廊道连续、园林绿荫和城市健身活动。",
+        "frame": "手机1×竖拍利用廊柱重复，背景尽量留绿荫。",
+        "light": "上午｜下午",
+        "referenceUrl": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/lyjd/smgy/content/post_9093584.html",
+        "referenceLabel": "海珠区 · 园区照片组"
+      }
+    ]
+  },
+  {
+    "name": "广州地铁博物馆",
+    "district": "海珠区",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Entrance,_Guangzhou_Metro_Museum_20241116-A.jpg",
+    "caption": "广州地铁博物馆入口与馆名装置",
+    "address": "新港东路1238号万胜广场C塔裙楼",
+    "tag": "艺术与人文",
+    "style": "地铁模型、车窗几何、工程纪实",
+    "light": "室内",
+    "transit": "地铁4/8号线万胜围站A口南侧，按广州地铁博物馆预约渠道安排。",
+    "walk": "从展馆入口按楼层走地铁建设、发展史与运营安全体验区。",
+    "sources": [
+      {
+        "label": "海珠区·博物馆入口与预约",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/lyjd/yxdk/content/mpost_9177382.html"
+      },
+      {
+        "label": "广州市国资委·模拟驾驶展项",
+        "url": "https://gzw.gz.gov.cn/qy/qydt/content/post_8903279.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "运营安全体验区的仿真车厢",
+        "stand": "从楼层导览找运营安全体验区，在允许拍照的仿真车厢外取景。",
+        "subject": "车头、车窗及设备组合，能拍出铁路题材的秩序感。",
+        "frame": "手机1×对齐车门，2×留按钮和模型细节，按馆内摄影规则。",
+        "light": "室内",
+        "referenceUrl": "https://zhongce.sina.com.cn/article/view/3590/",
+        "referenceLabel": "参观者原帖 · 1比1仿真车厢"
+      }
+    ]
+  },
+  {
+    "name": "柯木塱村",
+    "district": "天河区",
+    "address": "凤凰街道柯木塱村",
+    "tag": "岭南与古建",
+    "style": "客家宗祠、池塘与古村街拍",
+    "light": "上午｜阴天",
+    "transit": "地铁6号线柯木塱站，在村口按地图导航鸿英杨公祠或维刚涂公祠。",
+    "walk": "进村沿公开道路依次看鸿英杨公祠、利发杨公祠与维刚涂公祠，再考虑去银排岭公园。",
+    "sources": [
+      {
+        "label": "广州市规资局·祠堂实拍及游览",
+        "url": "https://ghzyj.gz.gov.cn/xwzx/gzdt/content/post_10117423.html"
+      },
+      {
+        "label": "广州历史文化名城规划",
+        "url": "https://ghzyj.gz.gov.cn/sjb/zw/zcfg/content/post_10604962.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "维刚涂公祠的风水塘边",
+        "stand": "从公开巷道走到祠堂前，在风水塘或禾坪外沿可停的公路边正拍。",
+        "subject": "祠门、风水塘、灰塑和瓦脊，适合小尺度客家建筑纪实。",
+        "frame": "1× 留水与门匾，2×单独拍墙身灰塑。",
+        "light": "上午｜阴天",
+        "referenceUrl": "https://ghzyj.gz.gov.cn/xwzx/gzdt/content/post_10117423.html",
+        "referenceLabel": "广州市规资局 · 维刚涂公祠实景"
+      }
+    ]
+  },
+  {
+    "name": "十九路军淞沪抗日阵亡将士陵园",
+    "district": "天河区",
+    "address": "水荫路113号",
+    "tag": "岭南与古建",
+    "style": "纪念性建筑、历史纪实与轴线",
+    "light": "上午｜阴天",
+    "transit": "地铁动物园站一带步行至水荫路113号，现场按开放入口和公告。",
+    "walk": "先从大门沿中轴线看凯旋门及碑刻，再按纪念设施导览顺序继续。",
+    "sources": [
+      {
+        "label": "天河区·凯旋门与纪念建筑",
+        "url": "https://www.thnet.gov.cn/jjjc/xxgk/gzdt/content/post_10812859.html"
+      },
+      {
+        "label": "天河年鉴·地址与陵园布局",
+        "url": "https://www.thnet.gov.cn/thxxw/thnjj/201805/8cceab99d80d40c59a61ff27dc82154b/files/6632b0ba41a7460aa69b2d000906414d.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "凯旋门前的中轴通道",
+        "stand": "从水荫路沿线的公开人行道退到能看完整凯旋门的位置，过街用行人过街设施。",
+        "subject": "凯旋门构成对称框架，树冠与石刻层次分明。",
+        "frame": "手机1×摆正门轴，避开正在祭扫的访客。",
+        "light": "上午｜阴天",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Tianhe_Shijiu_Lujun_Lingyuan_2024-02-02_14.01.37.jpg",
+        "referenceUrl": "https://www.thnet.gov.cn/jjjc/xxgk/gzdt/content/post_10812859.html",
+        "referenceLabel": "天河区 · 凯旋门与场馆沿途"
+      }
+    ]
+  },
+  {
+    "name": "陈李济中药文化园",
+    "district": "海珠区",
+    "address": "广州大道南1688号一带",
+    "tag": "艺术与人文",
+    "style": "老字号展陈、中药器具与工业遗产",
+    "light": "室内｜白天",
+    "transit": "地铁大塘或南洲一带按实时地图接驳至文化园，博物馆到访以园方预约为准。",
+    "walk": "从文化园公开入口走参观线，优先看历史展陈与工艺主题，避开生产作业区域。",
+    "sources": [
+      {
+        "label": "海珠区·文化园和工业旅游",
+        "url": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/lyjd/jdfy/content/post_9194030.html"
+      },
+      {
+        "label": "南洲街·中药博物馆现场",
+        "url": "https://www.haizhu.gov.cn/hzdt/jdyw/nzj/content/post_8359020.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "中药文化展陈入口及公开展柜",
+        "stand": "按馆方指引进入允许拍照区，从玻璃斜侧处理反射，勿阻挡走道。",
+        "subject": "老字号的标牌、制药传统和博物馆器具。",
+        "frame": "1× 交代展陈结构，2× 取可辨识的用具与木纹。",
+        "light": "室内｜白天",
+        "referenceUrl": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/lyjd/jdfy/content/post_9194030.html",
+        "referenceLabel": "海珠区 · 文化园图文"
+      }
+    ]
+  }
+]

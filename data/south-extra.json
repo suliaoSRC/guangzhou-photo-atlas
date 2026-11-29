@@ -1,0 +1,771 @@
+[
+  {
+    "name": "黄埔公园",
+    "district": "黄埔区",
+    "address": "黄埔东路68号，园内伴月湖",
+    "tag": "城市公园",
+    "style": "湖畔风光、岭南园林与散步人像",
+    "light": "早上风小时拍水面，阴天适合保留岸树细节。",
+    "transit": "公交或打车以黄埔东路68号公园入口为下车点，沿园路步行到伴月湖。",
+    "walk": "进园先到风的广场看水景，再沿路到伴月湖。贴岸绕行一小段，换到对岸看石板路的走向，再沿原园路回正门。",
+    "sources": [
+      {
+        "label": "慢跑、赏湖景、看蓝天碧水……升级改造后的黄埔公园更耀眼｜身边好去处推荐",
+        "url": "https://huacheng.gz-cmc.com/pages/2021/08/16/7380ed8804a84346871fd38d85275d82.html"
+      },
+      {
+        "label": "黄埔 | “颜值”提升！黄埔这座公园升级改造后低调开放，好多人都还没见过！",
+        "url": "https://huacheng.gz-cmc.com/pages/2020/10/28/e321e85fca904b45ad4ec262b016fc1d.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "伴月湖岸边石板路起点",
+        "stand": "选石板路与湖岸连接的一端，在岸上对着水面取景。",
+        "subject": "穿过水面的石板、岸树和行人。",
+        "frame": "把第一块石板放在近角，沿石板的节奏排到对岸，水面留给倒影。",
+        "light": "早上风小时拍水面，阴天适合保留岸树细节。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2020/10/28/e321e85fca904b45ad4ec262b016fc1d.html#:~:text=%E4%BC%B4%E6%9C%88%E6%B9%96",
+        "referenceLabel": "来源原页 · 伴月湖"
+      }
+    ]
+  },
+  {
+    "name": "永和甘竹山公园",
+    "district": "黄埔区",
+    "address": "永和街新业路，甘竹山山脚广场",
+    "tag": "公园与山野",
+    "style": "园林建筑与山脊风景",
+    "light": "上午拍池畔船舫，较低的侧光能保留栏杆纹理。",
+    "transit": "公共交通查到甘竹山公园站；从永和片区来可查有轨电车新丰路站的公交接驳，再从山脚进入。",
+    "walk": "从山脚广场东入口进，先绕池找船舫，再沿登山步道到静心亭。体力允许可继续到望月亭看极目阁，原路返回。",
+    "sources": [
+      {
+        "label": "广州黄埔秋游好去处，来打卡超美小众公园",
+        "url": "https://huacheng.gz-cmc.com/pages/2021/11/01/86f1ae93f2c04340b68c624d117c36e5.html"
+      },
+      {
+        "label": "假期去哪玩？这些黄埔「宝藏公园」等你解锁",
+        "url": "https://huacheng.gz-cmc.com/pages/2023/01/28/7b4a188e64004698a3eeff6e57fa81bf.html"
+      },
+      {
+        "label": "上新！黄埔2条便民公交新线开始试运营 →",
+        "url": "https://static.nfnews.com/content/202404/28/c8828621.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "东入口水池的船舫亭",
+        "stand": "站在山脚广场东入口水池与船舫亭相对的岸边。",
+        "subject": "外形像船舫的亭台、水岸和倒影。",
+        "frame": "让亭身横过画面，下移取景线留出水面；遇到风起可改拍檐线与栏杆。",
+        "light": "上午拍池畔船舫，较低的侧光能保留栏杆纹理。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2021/11/01/86f1ae93f2c04340b68c624d117c36e5.html#:~:text=%E6%B0%B4%E6%B1%A0%E5%B9%BF%E5%9C%BA",
+        "referenceLabel": "来源原页 · 水池广场"
+      },
+      {
+        "name": "望月亭远眺极目阁",
+        "stand": "沿登山道抵达望月亭，在开放平台面向另一处高阁。",
+        "subject": "树林上方的极目阁与前后山体。",
+        "frame": "长焦收窄取景，留一点山林作基底。",
+        "light": "上午拍池畔船舫，较低的侧光能保留栏杆纹理。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2021/11/01/86f1ae93f2c04340b68c624d117c36e5.html#:~:text=%E6%9C%9B%E6%9C%88%E4%BA%AD",
+        "referenceLabel": "来源原页 · 望月亭"
+      }
+    ]
+  },
+  {
+    "name": "火村花厅坊",
+    "district": "黄埔区",
+    "address": "云埔街道火村社区花厅坊，澹乐钟公祠前",
+    "tag": "古村与祠堂",
+    "style": "红砖古巷、广府祠堂、新中式人像",
+    "light": "上午或阴天，屋檐阴影较容易控制。",
+    "transit": "地铁7号线姬堂站转往火村站的公交，沿社区路步行至花厅坊，班次以当天为准。",
+    "walk": "从主街进坊，先找澹乐钟公祠，再顺巷到秀南书室、联秀里门楼；返程取一条平行巷道看山墙。",
+    "sources": [
+      {
+        "label": "黄埔火村：古巷踏开尘世路，古树见证旧时光",
+        "url": "https://huacheng.gz-cmc.com/pages/2023/07/26/ee8b4aeef4974e2e99af1131c68f2d07.html"
+      },
+      {
+        "label": "小编私藏的4个黄埔小众约会好去处！",
+        "url": "https://static.nfnews.com/content/202508/29/c11674819.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "澹乐钟公祠正门对面",
+        "stand": "站在花厅坊公共街巷里、正门相对的位置。",
+        "subject": "敞开的祠门、木匾与两侧砖墙。",
+        "frame": "让屋脊保持水平，等行人通过门前再按快门。",
+        "light": "上午或阴天，屋檐阴影较容易控制。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2023/07/26/ee8b4aeef4974e2e99af1131c68f2d07.html#:~:text=%E6%BE%B9%E4%B9%90%E9%92%9F%E5%85%AC%E7%A5%A0",
+        "referenceLabel": "来源原页 · 澹乐钟公祠"
+      },
+      {
+        "name": "秀南书室沿街一侧",
+        "stand": "沿街走到能看全书室门面的位置，站在巷内向门额略仰拍。",
+        "subject": "书室门额和与街巷连成一线的历史建筑。",
+        "frame": "竖构图时保留门前地面，以两侧的墙收束视线。",
+        "light": "上午或阴天，屋檐阴影较容易控制。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2023/07/26/ee8b4aeef4974e2e99af1131c68f2d07.html#:~:text=%E7%A7%80%E5%8D%97%E4%B9%A6%E5%AE%A4",
+        "referenceLabel": "来源原页 · 秀南书室"
+      }
+    ]
+  },
+  {
+    "name": "广东环亚美容化妆品博物馆",
+    "district": "黄埔区",
+    "address": "科学城南云一路18号",
+    "tag": "博物馆",
+    "style": "妆饰器物、工艺细节、展览纪实",
+    "light": "室内展灯；手机轻微压暗曝光可保留金属和玻璃上的高光。",
+    "transit": "通过场馆公众号预约，以南云一路18号博物馆参观入口为到达点；乘车时与司机确认博物馆所在园区。",
+    "walk": "按中国美容化妆历史概览进入，再到历代发饰及妆具展区。先辨认器物名称，再选不反光的一侧取景，遵守现场拍摄提示。",
+    "sources": [
+      {
+        "label": "又双叒叕下雨？不怕！黄埔这些场馆包好玩→",
+        "url": "https://static.nfnews.com/content/202604/17/c12347704.html?enterColumnId=14229"
+      },
+      {
+        "label": "广东环亚美容化妆品博物馆",
+        "url": "https://www.gzass.gd.cn/whzc/wenhuasheshi/bowuguan/274.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "历代发饰演变展区",
+        "stand": "站到发饰展陈对面，在允许拍摄处沿展柜小幅左右移动。",
+        "subject": "不同朝代的发饰轮廓、纹样和展签。",
+        "frame": "镜头贴近展柜方向但保持距离，把一件发饰与同一展签排成一组，避开自拍倒影。",
+        "light": "室内展灯；手机轻微压暗曝光可保留金属和玻璃上的高光。",
+        "referenceUrl": "https://static.nfnews.com/content/202604/17/c12347704.html?enterColumnId=14229#:~:text=%E5%8E%86%E4%BB%A3%E5%8F%91%E9%A5%B0%E6%BC%94%E5%8F%98",
+        "referenceLabel": "来源原页 · 历代发饰演变"
+      }
+    ]
+  },
+  {
+    "name": "广东省凉茶博物馆",
+    "district": "黄埔区",
+    "address": "科学城金峰园路2号香雪制药园区",
+    "tag": "博物馆",
+    "style": "岭南民俗、生活器物、旧式店铺场景",
+    "light": "室内展灯，提前压低高光，拍木器时保留暗部层次。",
+    "transit": "将金峰园路2号香雪制药园区设为目的地，先联系馆方确认开放及访客登记入口。",
+    "walk": "沿展线先认识凉茶的起源，再走到旧式广东凉茶铺，最后看中药标本与研磨工具；停在展线外拍摄。",
+    "sources": [
+      {
+        "label": "黄埔香雪制药厂里有座凉茶博物馆",
+        "url": "https://huacheng.gz-cmc.com/pages/2022/11/01/5ce8a247a9024c41a88782d3a7ea78e1.html"
+      },
+      {
+        "label": "又双叒叕下雨？不怕！黄埔这些场馆包好玩→",
+        "url": "https://static.nfnews.com/content/202604/17/c12347704.html?enterColumnId=14229"
+      }
+    ],
+    "shots": [
+      {
+        "name": "旧式凉茶铺复原场景前",
+        "stand": "在复原凉茶铺面前的参观线外，正对铺面略向一侧移动。",
+        "subject": "旧式广东凉茶铺与鸡公榄等岭南街头记忆。",
+        "frame": "让铺面门框形成画框，横拍完整布置，再用中焦分离一件器物。",
+        "light": "室内展灯，提前压低高光，拍木器时保留暗部层次。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2022/11/01/5ce8a247a9024c41a88782d3a7ea78e1.html#:~:text=%E5%B9%BF%E4%B8%9C%E5%87%89%E8%8C%B6%E9%93%BA%E4%B8%8E%E9%B8%A1%E5%85%AC%E6%A6%84",
+        "referenceLabel": "来源原页 · 广东凉茶铺与鸡公榄"
+      }
+    ]
+  },
+  {
+    "name": "广州市福山循环经济产业园",
+    "district": "黄埔区",
+    "address": "新龙镇福山村，福山循环经济产业园环保科教中心",
+    "tag": "工业与展馆",
+    "style": "工业科普、模型摄影",
+    "light": "展厅内随展灯拍摄，关闭闪光以减轻反光。",
+    "transit": "提前向园方确认公众参观场次和集合入口，再预约车辆到福山村园区；参观团以通知的登记点为准。",
+    "walk": "随讲解员从环保科教中心的模型看园区整体，再沿游客参观区域看处理流程；生产部分依当日开放安排。",
+    "sources": [
+      {
+        "label": "从“垃圾处理厂”到3A级景区，记者实地探访广州环保主题公园_央广网",
+        "url": "https://www.cnr.cn/gd/guangdonglueying/20210803/t20210803_525550990.shtml"
+      },
+      {
+        "label": "区局快报 - 广州市城市管理和综合执法局网站",
+        "url": "https://cg.gz.gov.cn/zhzx/qjkb/content/post_10972744.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "科教中心全景沙盘",
+        "stand": "在参观路线旁的全园微缩模型前，选可看见建筑群的一角。",
+        "subject": "缩小的厂房、绿化带与园区布局。",
+        "frame": "站在模型一角斜拍，近处建筑形成比例尺，曝光以明亮模型顶面为准。",
+        "light": "展厅内随展灯拍摄，关闭闪光以减轻反光。",
+        "referenceUrl": "https://www.cnr.cn/gd/guangdonglueying/20210803/t20210803_525550990.shtml#:~:text=%E5%9B%AD%E5%8C%BA%E5%85%A8%E6%99%AF%E5%BE%AE%E7%BC%A9%E5%9B%BE",
+        "referenceLabel": "来源原页 · 园区全景微缩图"
+      }
+    ]
+  },
+  {
+    "name": "三善村",
+    "district": "番禺区",
+    "address": "沙湾街道三善村福醇路1号，鳌山古建筑群",
+    "tag": "古村与祠堂",
+    "style": "庙群建筑、河涌水乡",
+    "light": "晴天早晚的斜光勾勒屋脊，阴天适合记录灰塑。",
+    "transit": "打车或自驾定位三善村福醇路1号，村口下车步行；想拍庙群可直接导航鳌山古建筑群。",
+    "walk": "先在福醇路看并排庙宇，沿平台长度慢走观察各处头门，再到村内河涌和亭子休息，原路回村口。",
+    "sources": [
+      {
+        "label": "三善村“三张面孔”：古韵、绿美、热气",
+        "url": "https://huacheng.gz-cmc.com/pages/2023/03/05/a3f6c91e8c094b858668fb39213bccc9.html"
+      },
+      {
+        "label": "先师古庙-中国鲁班网",
+        "url": "https://luban.tengzhou.gov.cn/luban-ruins/350.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "鳌山古建筑群前平台外",
+        "stand": "从福醇路1号庙群前方退到能看清连续屋面的公共位置。",
+        "subject": "潮音阁、报恩祠、鳌山古庙等相邻建筑的檐口。",
+        "frame": "斜对整排建筑取横幅，近端保留石台；要看屋脊装饰则挑一座单独取景。",
+        "light": "晴天早晚的斜光勾勒屋脊，阴天适合记录灰塑。",
+        "referenceUrl": "https://luban.tengzhou.gov.cn/luban-ruins/350.html#:~:text=%E9%B3%8C%E5%B1%B1%E5%8F%A4%E5%BB%BA%E7%AD%91%E7%BE%A4",
+        "referenceLabel": "来源原页 · 鳌山古建筑群"
+      },
+      {
+        "name": "河涌亭子的对岸",
+        "stand": "沿村中河涌走到能平视水上亭子的一侧。",
+        "subject": "水面、亭柱和岸边住屋。",
+        "frame": "先观察水纹，等平静时保留完整倒影；选人物作比例时避开近距离特写。",
+        "light": "晴天早晚的斜光勾勒屋脊，阴天适合记录灰塑。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2023/03/05/a3f6c91e8c094b858668fb39213bccc9.html#:~:text=%E5%B0%8F%E6%B2%B3%E6%B6%8C%E4%B8%8A%E7%9A%84%E4%BA%AD%E5%AD%90",
+        "referenceLabel": "来源原页 · 小河涌上的亭子"
+      }
+    ]
+  },
+  {
+    "name": "永华艺术馆",
+    "district": "番禺区",
+    "address": "石碁镇市莲路南浦村段3号",
+    "tag": "博物馆",
+    "style": "中式园林、红木家具与建筑空间",
+    "light": "靠中庭的自然光适合纹理；室内以展厅光为准。",
+    "transit": "在石碁镇方向乘车到市莲路南浦村段，最后导航到永华艺术馆访客入口，先向馆方确认参观安排。",
+    "walk": "从一层红木文化区绕入中庭，沿水边慢走到后庭，再上二楼艺术长廊看家具陈设。",
+    "sources": [
+      {
+        "label": "广州市番禺永华家具有限公司",
+        "url": "https://www.yonghuahm.cn/yonghuastory/index.aspx"
+      },
+      {
+        "label": "广州市番禺永华家具有限公司",
+        "url": "https://www.yonghuahm.cn/visitmessage/index.aspx"
+      }
+    ],
+    "shots": [
+      {
+        "name": "一层中庭水边",
+        "stand": "站在中庭临水步道，从桥头旁向亭榭取景。",
+        "subject": "水面、小桥、亭榭和环绕中庭的建筑。",
+        "frame": "用近处栏杆收住画面一角，桥和远处亭子错开，给水面留一段空白。",
+        "light": "靠中庭的自然光适合纹理；室内以展厅光为准。",
+        "referenceUrl": "https://www.yonghuahm.cn/yonghuastory/index.aspx#:~:text=%E4%B8%AD%E5%BA%AD%E8%8A%B1%E5%9B%AD",
+        "referenceLabel": "来源原页 · 中庭花园"
+      },
+      {
+        "name": "二楼艺术长廊展厅门口",
+        "stand": "站到艺术长廊开放展厅入口，面向一组完整家具。",
+        "subject": "红木家具、室内陈设和借来的庭院景色。",
+        "frame": "利用展厅门框组织景深，移动半步让家具轮廓互不遮挡。",
+        "light": "靠中庭的自然光适合纹理；室内以展厅光为准。",
+        "referenceUrl": "https://www.yonghuahm.cn/visitmessage/index.aspx#:~:text=%E4%BA%8C%E6%A5%BC%E7%9A%84%E8%89%BA%E6%9C%AF%E9%95%BF%E5%BB%8A",
+        "referenceLabel": "来源原页 · 二楼的艺术长廊"
+      }
+    ]
+  },
+  {
+    "name": "星海公园",
+    "district": "番禺区",
+    "address": "市桥街环城中路120号",
+    "tag": "城市公园",
+    "style": "生活电影感、湖亭、音乐人物雕像",
+    "light": "上午或阴天，在亭檐下拍人像可避开斑驳直射光。",
+    "transit": "从市桥片区乘公交或打车至环城中路120号，地图选择番禺市桥星海公园，区别于南沙榄核的同名公园。",
+    "walk": "先看园内冼星海雕像，再走到湖边的凉亭。沿湖绕行，从对岸拍亭的位置关系，最后到亭内看树影。",
+    "sources": [
+      {
+        "label": "拍电影来番禺｜一键打卡大片同款取景地",
+        "url": "https://static.nfnews.com/content/202509/27/c11769759.html?enterColumnId=83"
+      },
+      {
+        "label": "Category:Xinghai Garden - Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/Category%3AXinghai_Garden"
+      }
+    ],
+    "shots": [
+      {
+        "name": "湖边电影取景凉亭",
+        "stand": "从园内步道走向湖边有顶凉亭，先在亭外对着开口站定。",
+        "subject": "《日掛中天》取景凉亭、园内树丛与湖面。",
+        "frame": "以亭柱分割画面，让一张长椅或远处行人替画面提供尺度。",
+        "light": "上午或阴天，在亭檐下拍人像可避开斑驳直射光。",
+        "referenceUrl": "https://static.nfnews.com/content/202509/27/c11769759.html?enterColumnId=83#:~:text=%E7%94%B5%E5%BD%B1%E2%80%9C%E5%90%8C%E6%AC%BE%E2%80%9D%E5%87%89%E4%BA%AD%E4%BD%8D%E4%BA%8E%E6%98%9F%E6%B5%B7%E5%85%AC%E5%9B%AD%E6%B7%B1%E5%A4%84",
+        "referenceLabel": "来源原页 · 电影“同款”凉亭位于星海公园深处"
+      },
+      {
+        "name": "冼星海雕像前",
+        "stand": "站到雕像前方步道中央，再向一侧稍移避开背景枝条。",
+        "subject": "冼星海雕塑及园内树木背景。",
+        "frame": "用中焦留出雕像上方空间，避免让树干正好穿过人物头部。",
+        "light": "上午或阴天，在亭檐下拍人像可避开斑驳直射光。",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/Category%3AXinghai_Garden#:~:text=%E5%86%BC%E6%98%9F%E6%B5%B7%E9%9B%95%E5%83%8F",
+        "referenceLabel": "来源原页 · 冼星海雕像",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%E5%86%BC%E6%98%9F%E6%B5%B7%E9%9B%95%E5%83%8F.jpg"
+      }
+    ],
+    "photoPage": "https://commons.wikimedia.org/wiki/File:%E5%86%BC%E6%98%9F%E6%B5%B7%E9%9B%95%E5%83%8F.jpg"
+  },
+  {
+    "name": "城北公园",
+    "district": "番禺区",
+    "address": "东环街迎宾路龙美段西侧，城北公园南门",
+    "tag": "城市公园",
+    "style": "入口水景、街区公园纪实",
+    "light": "雨后水景与石刻明暗分明；拍树荫下人物可选上午。",
+    "transit": "乘车至东环街龙美片区，以城北公园南门下车；若地图给出儿童公园入口，改选城北公园南门。",
+    "walk": "从南门看园名石和鱼池，接主路上环山沥青步道，走到儿童公园岔道后按环山路回南门。",
+    "sources": [
+      {
+        "label": "读懂番禺 | 东环街城北公园：公园改造焕新颜，居民生活更幸福",
+        "url": "https://huacheng.gz-cmc.com/pages/2022/04/28/7fe61d6f60704980a4d9ce5ebe86da6c.html"
+      },
+      {
+        "label": "初春的城北公园生机盎然 市民家门口邂逅“诗和远方”",
+        "url": "https://huacheng.gz-cmc.com/pages/2023/02/22/94454bc9ba6c4389b8ae187ce2dad326.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "南门园名石旁的池岸",
+        "stand": "站在南门园名石前侧的步道上，面向石后水池。",
+        "subject": "园名石、人工瀑布和鲤鱼池。",
+        "frame": "让园名石占一侧，水景留在另一侧；用慢门前先找稳固支撑。",
+        "light": "雨后水景与石刻明暗分明；拍树荫下人物可选上午。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2022/04/28/7fe61d6f60704980a4d9ce5ebe86da6c.html#:~:text=%E4%BA%BA%E5%B7%A5%E7%80%91%E5%B8%83%E5%92%8C%E9%B2%A4%E9%B1%BC%E6%B1%A0",
+        "referenceLabel": "来源原页 · 人工瀑布和鲤鱼池"
+      }
+    ]
+  },
+  {
+    "name": "南村镇坑头村",
+    "district": "番禺区",
+    "address": "南村镇坑头村南约街二巷6号",
+    "tag": "古村与祠堂",
+    "style": "岭南建筑、屋脊纹饰",
+    "light": "上午或阴天较易照顾屋檐暗部，斜光更显青砖纹理。",
+    "transit": "乘车到坑头村生态公园，下车后步行定位南约街二巷6号；村巷窄，建议外围落客。",
+    "walk": "先从生态公园走到对面的花岗石空地，拍茂盛陈公祠，再贴着街巷侧面观察檐口和两侧古屋。",
+    "sources": [
+      {
+        "label": "生态公园里的老祠堂",
+        "url": "https://huacheng.gz-cmc.com/pages/2022/04/07/dfb9a595ea224453ba116256763a0772.html"
+      },
+      {
+        "label": "番禺区：南村镇坑头村 - 广州市住房和城乡建设局网站",
+        "url": "https://zfcj.gz.gov.cn/zjdt/ztzl/ygdzt/xfgzmlxcygd/9ch2014ngzsmlxcch/content/post_2573864.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "茂盛陈公祠门前石地",
+        "stand": "在南约街二巷祠门与生态公园之间的花岗石空地站定。",
+        "subject": "青砖头门、红砂岩墙基和灰塑龙舟脊。",
+        "frame": "先取正面竖幅看门与脊的高差，再在侧方用长焦取一段封檐木雕。",
+        "light": "上午或阴天较易照顾屋檐暗部，斜光更显青砖纹理。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2022/04/07/dfb9a595ea224453ba116256763a0772.html#:~:text=%E8%8C%82%E7%9B%9B%E9%99%88%E5%85%AC%E7%A5%A0",
+        "referenceLabel": "来源原页 · 茂盛陈公祠"
+      }
+    ]
+  },
+  {
+    "name": "诜敦村",
+    "district": "番禺区",
+    "address": "钟村街诜敦村，天南圣裔祠前",
+    "tag": "古村与祠堂",
+    "style": "宗祠建筑、孔氏文化与街巷",
+    "light": "下午斜光看砖木层次，门额有反光时稍移角度。",
+    "transit": "从钟村片区乘车，定位诜敦村天南圣裔祠。从村内公共街巷走到祠前，避免把车开进小巷。",
+    "walk": "先沿村路找儒家文化墙绘，再到村中心天南圣裔祠。先看头门，开放时再进院看族谱与展陈。",
+    "sources": [
+      {
+        "label": "古村逆袭记：番禺这个孔子后裔村靠什么成为“百千万工程”典型村",
+        "url": "https://static.nfnews.com/content/202504/09/c11169382.html"
+      },
+      {
+        "label": "宗祠古韵浓！广州番禺有座孔氏大宗祠",
+        "url": "https://huacheng.gz-cmc.com/pages/2022/07/04/581426bf46a641b09239f36214f36448.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "天南圣裔祠头门",
+        "stand": "站在祠门外侧铺地上正对门面，后退到能完整收入门额。",
+        "subject": "孔氏大宗祠门面、檐口和门前空间。",
+        "frame": "让台阶居中，两侧保留一点墙体说明建筑尺度。",
+        "light": "下午斜光看砖木层次，门额有反光时稍移角度。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2022/07/04/581426bf46a641b09239f36214f36448.html#:~:text=%E7%A5%A0%E5%A0%82",
+        "referenceLabel": "来源原页 · 祠堂",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Panyu_Tian_Nan_Sheng_Yi_Ci_20230310.160155.jpg"
+      }
+    ],
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Panyu_Tian_Nan_Sheng_Yi_Ci_20230310.160155.jpg"
+  },
+  {
+    "name": "谢村",
+    "district": "番禺区",
+    "address": "钟村街谢村村魁杰大街四巷左侧，朴吾马公祠",
+    "tag": "古村与祠堂",
+    "style": "祠堂门楼、巷弄与社区生活",
+    "light": "薄云天气适合在较窄巷内保留屋檐和天空的明暗层次。",
+    "transit": "地铁7号线谢村站出站，再步行或短程接驳至谢村魁杰大街；导航用朴吾马公祠定位到旧村巷口。",
+    "walk": "沿魁杰大街入四巷，先看朴吾马公祠门面，再从侧边看青云巷门楼，折返到大街后继续街巷漫步。",
+    "sources": [
+      {
+        "label": "番禺区祠堂文化研究会为朴吾马公祠赠匾 古祠文脉添新彩",
+        "url": "https://static.nfnews.com/content/202507/13/c11503392.html?enterColumnId=90"
+      },
+      {
+        "label": "番禺岁月遗珠 拾获谢村的传统与时尚-新快网-新快报官方网站",
+        "url": "https://epaper.xkb.com.cn/view/1235975"
+      }
+    ],
+    "shots": [
+      {
+        "name": "魁杰大街四巷祠门旁",
+        "stand": "沿四巷走到左侧朴吾马公祠，在人行路上取主建筑和相邻门楼。",
+        "subject": "祠堂中路线条和保存下来的青云巷门楼。",
+        "frame": "先平视拍完整门面，再向侧面移一步，让巷路成为引导线。",
+        "light": "薄云天气适合在较窄巷内保留屋檐和天空的明暗层次。",
+        "referenceUrl": "https://static.nfnews.com/content/202507/13/c11503392.html?enterColumnId=90#:~:text=%E9%9D%92%E4%BA%91%E5%B7%B7%E9%97%A8%E6%A5%BC",
+        "referenceLabel": "来源原页 · 青云巷门楼"
+      }
+    ]
+  },
+  {
+    "name": "塘头村",
+    "district": "番禺区",
+    "address": "化龙镇塘头村村心大街19号",
+    "tag": "古村与祠堂",
+    "style": "明代石雕牌楼、石板古街",
+    "light": "上午从牌楼前方拍可见石面纹理；阴天适合拍灰雕细节。",
+    "transit": "从化龙镇乘车到塘头村，步行至村心大街19号后山黄公祠；牌楼所在古街适合步行进入。",
+    "walk": "沿石板路走到后山黄公祠，从街对面看三级轮廓，再沿外侧看灰雕和砖砌翼墙，沿古街折返。",
+    "sources": [
+      {
+        "label": "一祠一街一村落 番禺区塘头古村的历史坚守与时代新生",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/01/29/2f10bae19bbc4ead991ce30cbf16db04.html"
+      },
+      {
+        "label": "番禺区化龙镇HL18J-01展贸城东侧地块考古调查工作报告.docx",
+        "url": "https://wglj.gz.gov.cn/attachment/7/7348/7348910/9018583.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "后山黄公祠现存牌楼正前",
+        "stand": "站在村心大街牌楼对面能看全左右翼墙的位置。",
+        "subject": "三级阶梯形前壁、白色灰雕和四柱三间的格局。",
+        "frame": "横幅校正垂直线，屋檐与天空之间留白。靠近时改用中焦裁出百兽灰雕。",
+        "light": "上午从牌楼前方拍可见石面纹理；阴天适合拍灰雕细节。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2026/01/29/2f10bae19bbc4ead991ce30cbf16db04.html#:~:text=%E5%90%8E%E5%B1%B1%E9%BB%84%E5%85%AC%E7%A5%A0",
+        "referenceLabel": "来源原页 · 后山黄公祠",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Panyu_Houshan_Huang_Gong_Ci_20200112.161520.jpg"
+      }
+    ],
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Panyu_Houshan_Huang_Gong_Ci_20200112.161520.jpg"
+  },
+  {
+    "name": "蔡一村",
+    "district": "番禺区",
+    "address": "东环街蔡边一村阳平大街8号",
+    "tag": "古村与祠堂",
+    "style": "乡村纪实、祠堂建筑构件",
+    "light": "白天侧光下，门前石狮有明暗层次。",
+    "transit": "从东环街蔡边一村外围乘车落客，步行到阳平大街8号。村内更新期间留意绕行指引。",
+    "walk": "先从阳平大街看蔡氏大宗祠屋脊，再走近头门两侧的石狮，回到街边查看山墙。",
+    "sources": [
+      {
+        "label": "蔡边村蔡氏大宗祠：见证流金岁月，承载蔡氏族人世代情",
+        "url": "https://huacheng.gz-cmc.com/pages/2022/04/07/3234a3fffdb94323aafe7ab58b3572b6.html"
+      },
+      {
+        "label": "广州市委网信办-中共广州市委网络安全和信息化委员会办公室-广州网信办-番禺800年古村更新改造规划通过",
+        "url": "https://www.gzwxb.gov.cn/context/contextId/200250"
+      }
+    ],
+    "shots": [
+      {
+        "name": "蔡氏大宗祠门前",
+        "stand": "在阳平大街8号头门前，退至木匾、石狮与门檐能同时入画。",
+        "subject": "头门石狮、门额及封火山墙。",
+        "frame": "先取完整门面，再偏向一侧把石狮置于前景，以中焦拍门额细部。",
+        "light": "白天侧光下，门前石狮有明暗层次。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2022/04/07/3234a3fffdb94323aafe7ab58b3572b6.html#:~:text=%E8%94%A1%E6%B0%8F%E5%A4%A7%E5%AE%97%E7%A5%A0%E5%A4%B4%E9%97%A8%E5%8F%B3%E4%BE%A7%E7%9F%B3%E7%8B%AE",
+        "referenceLabel": "来源原页 · 蔡氏大宗祠头门右侧石狮",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:%E8%94%A1%E8%BE%B9%E8%94%A1%E6%B0%8F%E5%A4%A7%E5%AE%97%E7%A5%A0-20251229-6831.jpg"
+      }
+    ],
+    "photoPage": "https://commons.wikimedia.org/wiki/File:%E8%94%A1%E8%BE%B9%E8%94%A1%E6%B0%8F%E5%A4%A7%E5%AE%97%E7%A5%A0-20251229-6831.jpg"
+  },
+  {
+    "name": "蝴蝶洲公园",
+    "district": "南沙区",
+    "address": "南沙街进港大道320号附近",
+    "tag": "城市公园",
+    "style": "绿荫步道、社区公园生活",
+    "light": "上午侧光容易在长廊边缘形成明暗层次。",
+    "transit": "乘车至进港大道蝴蝶洲公园入口，从临路一侧步行入园；步道在园内，避开进港大道车流。",
+    "walk": "从进港大道入园，沿绿地走向党建文化宣传长廊，穿过长廊后回到外侧绿地，从另一角度看长廊。",
+    "sources": [
+      {
+        "label": "最新最全！广州南沙“散步指南”等你来逛",
+        "url": "https://huacheng.gz-cmc.com/pages/2021/01/10/33ac42ab36cd45a7b4fa083cf040fd99.html"
+      },
+      {
+        "label": "汇“运”湾区·城央蝶变 | 码住这些地方，与吉祥物同框！",
+        "url": "https://www.gzns.gov.cn/gznsnsj/gkmlpt/content/10/10481/post_10481582.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "园内文化长廊端部",
+        "stand": "站在党建文化宣传长廊的一端，顺着廊柱朝另一端看。",
+        "subject": "重复的廊柱、绿地与在园中散步的人。",
+        "frame": "用一侧廊柱压近景，等远端有合适的人物剪影时拍下。",
+        "light": "上午侧光容易在长廊边缘形成明暗层次。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2021/01/10/33ac42ab36cd45a7b4fa083cf040fd99.html#:~:text=%E8%9D%B4%E8%9D%B6%E6%B4%B2%E5%85%AC%E5%9B%AD%EF%BC%88%E8%9D%B4%E8%9D%B6%E6%B4%B2%E5%85%AC%E5%9B%AD%EF%BC%89",
+        "referenceLabel": "来源原页 · 蝴蝶洲公园（蝴蝶洲公园）"
+      }
+    ]
+  },
+  {
+    "name": "大岗公园",
+    "district": "南沙区",
+    "address": "大岗镇二湾社区，罉塘潭所在的大岗公园",
+    "tag": "城市公园",
+    "style": "古采石场、岩壁倒影与山村人文",
+    "light": "风小的上午拍潭面，阴天可拍开凿岩壁的纹理。",
+    "transit": "由番禺广场或黄阁地铁站打车至大岗镇大岗公园正门；从镇中心可步行接近二湾社区。",
+    "walk": "从正门走到罉塘潭，在池岸看采石壁与树影；想登高再上重檐亭和眺景亭，返回后可顺访银坑街。",
+    "sources": [
+      {
+        "label": "南沙｜大岗公园：家门口的公园，藏着大岗最动人的岁月记忆​",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/07/09/0f8f473755df4c2aa5eba448ccad2d8d.html"
+      },
+      {
+        "label": "解锁广州南沙工业旅游慢时光，玩转宝藏小镇大岗",
+        "url": "https://static.nfnews.com/content/202607/21/c12647371.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "罉塘潭岸边",
+        "stand": "在正门一侧通往罉塘潭的园路上，沿可站立的池岸面向石壁。",
+        "subject": "旧采石场形成的岩壁、潭水和树影。",
+        "frame": "横幅让岩壁占上半部、水面接下半部；不要为了倒影站到湿石边。",
+        "light": "风小的上午拍潭面，阴天可拍开凿岩壁的纹理。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2026/07/09/0f8f473755df4c2aa5eba448ccad2d8d.html#:~:text=%E7%BD%89%E5%A1%98%E6%BD%AD%E3%80%82%E9%80%9A%E8%AE%AF%E5%91%98%E4%BE%9B%E5%9B%BE",
+        "referenceLabel": "来源原页 · 罉塘潭。通讯员供图"
+      }
+    ]
+  },
+  {
+    "name": "广东利泰智农生态农业观光园景区",
+    "district": "南沙区",
+    "address": "榄核镇甘岗村，广东利泰智农生态农业观光园",
+    "tag": "农业与田园",
+    "style": "现代温室、农作物细节与亲子活动纪实",
+    "light": "温室内上午漫射光适合拍叶脉和果实。",
+    "transit": "自驾或打车定位榄核镇甘岗村的利泰智农生态园，以园方当日访客入口落客；采摘前确认开放棚区。",
+    "walk": "先沿参观线辨认当季作物，再进入开放种植棚。走完一行回来拍细节，只有开放采摘时才把互动作为拍摄环节。",
+    "sources": [
+      {
+        "label": "南沙区新增2家国家3A级景区",
+        "url": "https://www.gzns.gov.cn/zwgk/rdzt/zzyyzq/zwdt/content/post_10044350.html"
+      },
+      {
+        "label": "暑假来南沙，登山赏花探非遗，遇见“森活奇缘”",
+        "url": "https://static.nfnews.com/content/202507/07/c11481771.html?enterColumnId=8067"
+      }
+    ],
+    "shots": [
+      {
+        "name": "当季开放种植棚的行间入口",
+        "stand": "在开放温室的游客通道，朝一排架上果蔬的方向站立。",
+        "subject": "温室骨架、成行的作物与当季果实，品种随轮作变化。",
+        "frame": "先用广角拍棚架透视，再拿一串果实作近景；不进种植垄。",
+        "light": "温室内上午漫射光适合拍叶脉和果实。",
+        "referenceUrl": "https://static.nfnews.com/content/202507/07/c11481771.html?enterColumnId=8067#:~:text=%E4%BD%93%E9%AA%8C%E9%87%87%E6%91%98%E4%B9%90%E8%B6%A3",
+        "referenceLabel": "来源原页 · 体验采摘乐趣"
+      }
+    ]
+  },
+  {
+    "name": "广州市大岗循环经济产业园景区",
+    "district": "南沙区",
+    "address": "大岗镇，大岗循环经济产业园第四资源热力电厂环保科教中心",
+    "tag": "工业与展馆",
+    "style": "工业设计、科普展陈、城市环境纪实",
+    "light": "展厅灯光稳定，留心模型灯带的高光。",
+    "transit": "先通过广州环保投资集团公众参观渠道预约，按园方通知的集合点到达；驾车时提前确认访客车辆登记要求。",
+    "walk": "按导览走过园区外观，到展示厅看建筑模型，再按讲解路线体验互动科普。参观按场馆拍摄条件执行。",
+    "sources": [
+      {
+        "label": "多图｜发电、观光、科普、活动……垃圾处理工厂变身多种功能于一体的景区",
+        "url": "https://huacheng.gz-cmc.com/pages/2024/11/02/SF1285874427b26e70808f457aa9fb2a.html"
+      },
+      {
+        "label": "大岗循环经济产业园",
+        "url": "https://huacheng.gz-cmc.com/pages/2023/08/16/8c9163623e2446e990d71f482645db21.html"
+      },
+      {
+        "label": "南沙区新增2家国家3A级景区",
+        "url": "https://www.gzns.gov.cn/gznswglt/gkmlpt/content/10/10044/mpost_10044348.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "展示厅园区模型前",
+        "stand": "随导览到园区建筑模型前，在游客通道一侧俯拍模型。",
+        "subject": "色彩鲜明的园区建筑缩影，以及展示功能分区的模型。",
+        "frame": "从一角斜向另一角拍，选择几栋屋顶颜色不同的建筑做视觉重点。",
+        "light": "展厅灯光稳定，留心模型灯带的高光。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2024/11/02/SF1285874427b26e70808f457aa9fb2a.html#:~:text=%E5%BB%BA%E7%AD%91%E6%A8%A1%E5%9E%8B%E7%BB%86%E8%87%B4%E5%B1%95%E7%A4%BA",
+        "referenceLabel": "来源原页 · 建筑模型细致展示"
+      }
+    ]
+  },
+  {
+    "name": "官坦农业公园",
+    "district": "南沙区",
+    "address": "东涌镇官坦农业公园，近江堤绿道及1号停车场",
+    "tag": "农业与田园",
+    "style": "花田人像、列车与田园、江畔风景",
+    "light": "向日葵花期优先上午；两年六月都有花期报道，出发前核实当季种植。",
+    "transit": "地铁4号线东涌站B口后步行或骑行至官坦农业公园；自驾可导航到官坦农业公园1号停车场。",
+    "walk": "从入口走上花田木栈道，先看花海与远处高架，再登园内观景台俯瞰，最后沿江堤绿道去看景观风车。",
+    "sources": [
+      {
+        "label": "视频+多图 | 广州南沙超百亩向日葵盛放！21万株“小太阳”铺成金色“花毯”，地铁直达",
+        "url": "https://huacheng.gz-cmc.com/pages/2025/06/12/SF139699330ad5349d5a9e43bcac0af8.html"
+      },
+      {
+        "label": "早安广州 | 视频+图集：闯进南沙的金色午后！21万株向日葵把这里变成了治愈系童话世界",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/06/24/dac9d5c18d1a49809a433bc02431a58f.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "花田木栈道面向高架的一段",
+        "stand": "走到能同时看见花田和远处列车高架的木栈道上，在栏内等车。",
+        "subject": "前景葵花与远处经过大桥的列车；花田随季节轮作。",
+        "frame": "中焦对准一片齐高花头，给车头留行进空间，在列车驶入花田正上方时拍摄。",
+        "light": "向日葵花期优先上午；两年六月都有花期报道，出发前核实当季种植。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/06/12/SF139699330ad5349d5a9e43bcac0af8.html#:~:text=%E5%88%97%E8%BD%A6%E3%80%81%E5%A4%A7%E6%A1%A5%E4%B8%8E%E8%8A%B1%E6%B5%B7",
+        "referenceLabel": "来源原页 · 列车、大桥与花海"
+      },
+      {
+        "name": "园内观景台",
+        "stand": "从木栈道接楼梯登上开放观景台，朝连片田面取景。",
+        "subject": "木栈道的走势、分块农田和游览人群。",
+        "frame": "压低天空比例，用田埂和步道把视线引向远处。",
+        "light": "向日葵花期优先上午；两年六月都有花期报道，出发前核实当季种植。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/06/12/SF139699330ad5349d5a9e43bcac0af8.html#:~:text=%E4%BF%AF%E7%9E%B0%E6%95%B4%E4%B8%AA%E5%85%AC%E5%9B%AD",
+        "referenceLabel": "来源原页 · 俯瞰整个公园"
+      }
+    ]
+  },
+  {
+    "name": "东涌里",
+    "district": "南沙区",
+    "address": "东涌镇，原东涌水乡风情街，濠涌沿岸",
+    "tag": "水乡街区",
+    "style": "水边生活、疍家装饰、岭南夜景",
+    "light": "傍晚水面和天色的亮度接近，适合拍岸边建筑的倒影。",
+    "transit": "乘车至东涌镇，导航选择东涌里或原东涌水乡风情街的陆路入口，下车后沿濠涌步行。",
+    "walk": "从水乡街沿濠涌走，先看彩色花窗与疍家帽装饰，再找临水公共步道回望河岸；节庆巡游须查当日场次。",
+    "sources": [
+      {
+        "label": "\"小美满\" 托举大幸福，南沙东涌焕发岭南水乡新魅力",
+        "url": "https://www.gzns.gov.cn/zwgk/zwdt/content/post_10984810.html"
+      },
+      {
+        "label": "2025年东涌镇第七届水乡集体婚礼，“水乡婚俗”文化品牌绽放新光彩",
+        "url": "https://www.gzns.gov.cn/gznsdcz/gkmlpt/content/10/10472/post_10472158.html"
+      },
+      {
+        "label": "南沙东涌：党建赋能文旅 绘就水乡新景",
+        "url": "https://www.gzns.gov.cn/gznsdcz/gkmlpt/content/10/10886/post_10886205.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "水乡风情街临濠涌步道",
+        "stand": "在沿街能看到河面的公共步道上，从外侧回望有彩窗、疍家装饰的街面。",
+        "subject": "临水街屋、彩色花窗、树影与河道；活动日可能有花艇。",
+        "frame": "横幅将岸线放成斜向，先拍平日街景，遇到花艇再等船头驶入空白水面。",
+        "light": "傍晚水面和天色的亮度接近，适合拍岸边建筑的倒影。",
+        "referenceUrl": "https://www.gzns.gov.cn/gznsdcz/gkmlpt/content/10/10472/post_10472158.html#:~:text=%E6%B0%B4%E4%B9%A1%E9%9B%86%E4%BD%93%E5%A9%9A%E7%A4%BC",
+        "referenceLabel": "来源原页 · 水乡集体婚礼"
+      }
+    ]
+  },
+  {
+    "name": "长隆旅游度假区",
+    "district": "番禺区",
+    "address": "汉溪长隆度假区内，长隆野生动物世界",
+    "tag": "主题乐园",
+    "style": "动物肖像、主题森林场景",
+    "light": "上午柔光适合动物肖像，林内模型可在阴天利用均匀光线。",
+    "transit": "乘地铁至汉溪长隆站，按度假区指引接驳至长隆野生动物世界入口；本路线需要购买该园门票。",
+    "walk": "在野生动物世界内按园图先找考拉园，再到对面的长颈鹿广场。想拍仿真恐龙，另沿园路到侏罗纪森林步道。",
+    "sources": [
+      {
+        "label": "展区|长隆野生动物世界官方网站|广州长隆度假区",
+        "url": "https://www.chimelong.com/gz/safaripark/exhibition/"
+      },
+      {
+        "label": "长隆野生动物世界 · 长颈鹿广场",
+        "url": "https://www.chimelong.com/gz/safaripark/exhibition/2413.html"
+      },
+      {
+        "label": "侏罗纪森林|长隆野生动物世界官方网站|广州长隆度假区",
+        "url": "https://www.chimelong.com/gz/safaripark/exhibition/2420.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "考拉园对面长颈鹿广场",
+        "stand": "留在长颈鹿广场游客观赏区，沿栏外慢走寻找前方无遮挡的位置。",
+        "subject": "掠过树梢的长颈鹿头部、花纹与园区树木。",
+        "frame": "用中长焦让头颈与较暗的树影错开，留出视线方向的空间。",
+        "light": "上午柔光适合动物肖像，林内模型可在阴天利用均匀光线。",
+        "referenceUrl": "https://www.chimelong.com/gz/safaripark/exhibition/2413.html#:~:text=%E9%95%BF%E9%A2%88%E9%B9%BF%E5%B9%BF%E5%9C%BA",
+        "referenceLabel": "来源原页 · 长颈鹿广场"
+      },
+      {
+        "name": "侏罗纪森林游客步道",
+        "stand": "沿侏罗纪森林开放步道走到能从林木间看到仿真恐龙的位置。",
+        "subject": "森林环境中的恐龙模型及参观者的比例。",
+        "frame": "用前景叶片遮住画框一角，低一点的视线突出模型高度。",
+        "light": "上午柔光适合动物肖像，林内模型可在阴天利用均匀光线。",
+        "referenceUrl": "https://www.chimelong.com/gz/safaripark/exhibition/2420.html#:~:text=%E4%BE%8F%E7%BD%97%E7%BA%AA%E6%A3%AE%E6%9E%97",
+        "referenceLabel": "来源原页 · 侏罗纪森林"
+      }
+    ]
+  }
+]

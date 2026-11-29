@@ -229,5 +229,31 @@
       {"name":"聚星桥","leg":"按现场通行线过河并回走，约 25–40 分钟","tip":"到两边各取一张桥和水面，风静时留倒影。"}
     ],
     "sources":[{"label":"广州市生态环境局 · 蕉门河碧道循环线","url":"https://sthjj.gz.gov.cn/hbyd/zjhjb/content/post_10428718.html"}]
+  },
+  {
+    "id":"conghua-riverside",
+    "title":"流溪河温泉与米埗稻田",
+    "duration":"3–5 小时",
+    "summary":"沿从化温泉和流溪河的公共绿道看水杉、河湾，再到米埗小镇拍村边稻田。种植和收割决定田野颜色，水上项目以当天实际运营为准。",
+    "entry":"从化温泉风景区一带",
+    "exit":"米埗稻田小镇",
+    "stops":[
+      {"name":"从化温泉风景区","leg":"从化客运站接公交或网约车，进入温泉公开步道后约 45–75 分钟走拍","tip":"沿河先拍水面与水杉，季节合适可留一组逆光红叶。"},
+      {"name":"米埗稻田小镇","leg":"沿开放线路骑行或坐车接驳，建议预留 30–60 分钟","tip":"在可通行的小路看稻田和白墙民宿同框，返程提前查公交。"}
+    ],
+    "sources":[{"label":"从化区 · 温泉与米埗实地路线","url":"https://www.conghua.gov.cn/zjch/chgk/chlywzchlty/content/mpost_10653400.html"},{"label":"从化区 · 流溪绿道及米埗接驳","url":"https://www.conghua.gov.cn/zjch/chgk/chlywzchyty/content/mpost_9716638.html"}]
+  },
+  {
+    "id":"zengcheng-river-lake",
+    "title":"增江远眺到荔湖晚霞",
+    "duration":"3–4 小时",
+    "summary":"先从荔韵公园山头看增江画廊，再到荔湖湖边等晚霞。两处都在增城城区，分开导航并预留一次市内接驳。",
+    "entry":"荔韵公园开放入口",
+    "exit":"荔湖公园",
+    "stops":[
+      {"name":"荔韵公园","leg":"从山脚入口到山头及拍摄，预留约 60–90 分钟","tip":"在公园公开展望位置找江道和圣皇洲岛的层次。"},
+      {"name":"荔湖公园","leg":"视出发位置按导航换乘或坐车，预留 25–45 分钟","tip":"优先到荔湖观景台或开阔水面，日落前先确认返程入口。"}
+    ],
+    "sources":[{"label":"增城区 · 荔韵公园山头视角","url":"https://www.zc.gov.cn/zx/ztjj/jjbqwgc/wmdhd/content/post_9364522.html"},{"label":"广州生态环境局 · 荔湖环线","url":"https://sthjj.gz.gov.cn/hbyd/zjhjb/content/post_10428718.html"}]
   }
 ]

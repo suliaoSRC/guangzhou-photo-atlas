@@ -639,6 +639,8 @@
   {
     "name": "蒲洲花园",
     "district": "南沙区",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Patterned_Ancient_Bridge_in_Pouzau_Garden.jpg",
+    "caption": "蒲洲花园内的园林桥，原图摄于 2018 年",
     "address": "南沙街 · 天后路、蒲洲渔港之间",
     "tag": "水岸与湿地",
     "style": "滨海人像、开阔海平线、园路树影",
@@ -664,6 +666,15 @@
         "light": "日落前",
         "referenceUrl": "https://www.gzns.gov.cn/gzjg/fdjg/mzwkfjsglj/gzdt/content/post_10467242.html",
         "referenceLabel": "南沙区 · 岸线工程及照片"
+      },
+      {
+        "name": "园内石桥上游侧",
+        "stand": "从园内公开园路寻找具有装饰栏杆的石桥，沿开放步行通道在桥侧停留。",
+        "subject": "石桥、园林水面和岸边植物，可做与滨海开阔景观不同的园林画面。",
+        "frame": "用手机 1× 带两岸，或靠侧面把桥身、栏杆和水面收成一组。",
+        "light": "上午｜阴天",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Patterned_Ancient_Bridge_in_Pouzau_Garden.jpg",
+        "caption": "园内石桥，实拍摄于 2018 年。原图未标摄影者的精确脚点。"
       }
     ],
     "feature": true
@@ -705,13 +716,17 @@
   {
     "name": "潘鹤雕塑艺术园",
     "district": "海珠区",
-    "address": "后滘西大街一带 · 潘鹤雕塑艺术园",
+    "address": "广州大道南后滘西大街 57 号",
     "tag": "艺术与人文",
     "style": "林下艺术、人文细节、雕塑环境像",
     "light": "阴天｜下午",
     "transit": "建议先导航到潘鹤雕塑艺术园入口，并在出发前查开放公告。大塘一带可按地图接驳。",
     "walk": "沿开放步道走，优先观察树荫、雕像之间的小桥和竹径。",
     "sources": [
+      {
+        "label": "海珠区 · 潘鹤雕塑艺术园门牌与开放信息",
+        "url": "https://www.haizhu.gov.cn/zwgk/wgk/fwgk/content/post_8799689.html"
+      },
       {
         "label": "X · Neverland 的园内雕塑原帖",
         "url": "https://x.com/goguangzhou/status/2028659124339105999"

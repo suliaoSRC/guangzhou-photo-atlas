@@ -66,6 +66,15 @@ NAME_CLEANUP = {
     '广东省博物馆新馆': '广东省博物馆', '广州市文化馆新馆': '广州市文化馆',
     '广州市文化馆': '广州市文化馆', '云溪生态公园': '云溪植物园',
     '钱岗村': '钱岗古村', '广州市广州起义纪念馆旅游区': '广州起义纪念馆',
+    '广州市西关永庆坊旅游区': '永庆坊', '广州市沙面·西堤旅游区': '沙面',
+    '潘鹤雕塑艺术公园': '潘鹤雕塑艺术园',
+    '广州市海珠湿地公园景区': '海珠湿地', '广州水博苑景区': '琶洲塔',
+    '广州市文化馆旅游区': '广州市文化馆', '猎德现代化都市旅游区': '猎德村',
+    '广州市中国共产党第三次全国代表大会会址纪念馆旅游区': '中共三大会址纪念馆',
+    '毛泽东同志主办农民运动讲习所旧址纪念馆': '广州农民运动讲习所旧址',
+    '广州市毛泽东同志主办农民运动讲习所旧址纪念馆旅游区': '广州农民运动讲习所旧址',
+    '黄花岗公园': '黄花岗七十二烈士墓园', '广州烈士陵园': '广州起义烈士陵园',
+    '广州近代史博物馆': '广东革命历史博物馆',
     '东山口新河浦': '东山口新河浦', '新河浦': '东山口新河浦',
     '黄埔古村': '黄埔古港', '黄埔古港古村': '黄埔古港',
     '南越王博物院王宫展区': '南越王博物院（王宫展区）',
@@ -220,7 +229,8 @@ def make_places():
             'quality': '资料索引', 'directoryType': kind, 'sources': [source], 'shots': [],
         }
     nested = []
-    for file in ('urban.json', 'north.json', 'south.json', 'southern-walks.json', 'supplement.json', 'featured.json'):
+    for file in ('urban.json', 'north.json', 'south.json', 'southern-walks.json', 'supplement.json',
+                 'north-extra.json', 'south-extra.json', 'city-extra.json', 'city-walks.json', 'featured.json'):
         path = ROOT / 'data' / file
         if not path.exists():
             continue
@@ -320,6 +330,8 @@ def verified_wiki(record, wiki, unique_name):
     description = wiki.get('extract', '')
     if '消歧義' in description or '可以指' in description[:70] or '可指' in description[:45]:
         return False
+    if re.search(r'(佛山市|東莞市|东莞市|深圳市|清遠市|清远市|中山市|珠海市|惠州市)', description[:120]) and not re.search(r'广州市|廣州市', description[:120]):
+        return False
     coords = (wiki.get('coordinates') or [{}])[0]
     regional = 22.55 < coords.get('lat', 0) < 23.98 and 112.75 < coords.get('lon', 0) < 114.2
     bare = record['district'].removesuffix('区')
@@ -359,7 +371,7 @@ def accepted_photo(page):
         return None
     return (thumb, info['url'], {'author': author or '原文件未署名', 'page': source,
             'license': license_, 'licenseUrl': data.get('LicenseUrl', ''),
-            'caption': '', 'description': html_text(data.get('ImageDescription'))[:1400],
+            'caption': '',
             'date': html_text(data.get('DateTimeOriginal'))[:100]})
 
 
@@ -437,6 +449,7 @@ def enrich(places):
                 item['sources'].append({'label': '地点条目 · ' + page['title'], 'url': url})
             if page.get('pageimage') and not item.get('photoPage') and item['name'] != '增城广场':
                 item['photoPage'] = COMMONS_FILE + quote('File:' + page['pageimage'].replace(' ', '_'), safe=':')
+                item['_wikiCover'] = True
         for holder in [item, *item['shots']]:
             if holder.get('photoPage') and file_key(holder['photoPage']) in UNSUITABLE_ANGLES:
                 holder.pop('photoPage')
@@ -462,10 +475,18 @@ def enrich(places):
         for holder in [item, *item['shots']]:
             if holder.get('photoPage') and (photo := photos.get(file_key(holder['photoPage']))):
                 holder['photo'] = {**photo, 'caption': holder.get('caption') or holder['name']}
-        if not item.get('photo'):
-            item['photo'] = next((shot['photo'] for shot in item['shots'] if shot.get('photo')), None)
+        shot_photo = next((shot['photo'] for shot in item['shots'] if shot.get('photo')), None)
+        wiki_cover = item.pop('_wikiCover', False)
+        if shot_photo and (wiki_cover or not item.get('photo')):
+            item['photo'] = shot_photo
+            item['photoPage'] = shot_photo['page']
         if item.get('photo') and not item.get('photoPage'):
             item['photoPage'] = item['photo']['page']
+        if not item.get('photo') and not item.get('referenceUrl'):
+            available = next((shot for shot in item['shots'] if shot.get('referenceUrl') or shot.get('photoPage')), None)
+            if available:
+                item['referenceUrl'] = available.get('referenceUrl') or available['photoPage']
+                item['referenceLabel'] = available.get('referenceLabel') or '查看机位参考照片原页'
 
 
 def build(skip_images):

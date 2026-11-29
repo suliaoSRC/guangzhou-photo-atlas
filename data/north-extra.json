@@ -1,0 +1,1041 @@
+[
+  {
+    "name": "广州雕塑公园",
+    "district": "白云区",
+    "address": "下塘西路545号",
+    "tag": "艺术与人文",
+    "style": "公共雕塑、光影人像",
+    "light": "上午侧光显浮雕起伏；阴天便于拍深色材质。",
+    "transit": "乘公交至下塘西路的雕塑公园站，沿人行道进园。",
+    "walk": "由入口看华夏柱，再循园路找《古城辉煌》等雕塑；先留广场空间给全景，再靠近拍材质。",
+    "sources": [
+      {
+        "label": "市属景点介绍、雕塑清单与公交",
+        "url": "https://www.yuexiu.gov.cn/zjyx/yxjd/csgy/content/post_8664847.html"
+      },
+      {
+        "label": "B站 · 广州云道步行经过雕塑公园",
+        "url": "https://www.bilibili.com/video/BV12v411v7nq/"
+      },
+      {
+        "label": "南方+ · 公园实拍",
+        "url": "https://static.nfnews.com/content/202001/23/c3017080.html"
+      },
+      {
+        "label": "〖唐大禧雕塑园摄影图片〗广州雕塑公园纪实摄影",
+        "url": "https://dp.pconline.com.cn/dphoto/list_1825217.html"
+      },
+      {
+        "label": "广州市林业和园林局 · 公园名录（截至2020年底）",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "华夏柱下的透视",
+        "stand": "退至柱群前广场边缘，让相机与最近一根柱错开。",
+        "subject": "华夏柱、柱间的天空和远处树冠",
+        "frame": "使用竖幅把前柱拍大，第二排露出一半；仰角越小，柱身越端正。",
+        "light": "上午侧光显浮雕起伏；阴天便于拍深色材质。",
+        "referenceUrl": "https://static.nfnews.com/content/202001/23/c3017080.html",
+        "referenceLabel": "地点实拍与游览场景"
+      },
+      {
+        "name": "《古城辉煌》侧光",
+        "stand": "沿雕塑前的步道移动到能看清表面凹凸的一侧。",
+        "subject": "雕塑轮廓、纹理和树林背景",
+        "frame": "用中焦把雕塑从枝叶中分离，侧面补拍一张材质特写。",
+        "light": "上午侧光显浮雕起伏；阴天便于拍深色材质。",
+        "referenceUrl": "https://static.nfnews.com/content/202001/23/c3017080.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ],
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Yuexiu_Guangzhou_Diaosu_Gongyuan_20180909.171500.jpg"
+  },
+  {
+    "name": "人和园-世界农旅之窗景区",
+    "district": "白云区",
+    "address": "广州市白云区人和镇蚌湖清河大街168号",
+    "tag": "公园与山野",
+    "style": "温室种植、亲子纪实",
+    "light": "上午棚内有散射光，可减少叶片高光。",
+    "transit": "地铁3号线人和站换车，到蚌湖清河大街的人和园游客入口。",
+    "walk": "入口先看当天开放的采摘棚，沿棚间通道逐排逛；棚外再到鱼塘附近的公共游览区散步。",
+    "sources": [
+      {
+        "label": "白云区文旅 · 人和园",
+        "url": "https://www.by.gov.cn/zjby/lytj/klng/content/post_10131288.html"
+      },
+      {
+        "label": "央广网 · 园内摄影实习",
+        "url": "https://www.cnr.cn/gd/guangdongyaowen/20250624/t20250624_527226433.shtml"
+      },
+      {
+        "label": "广州日报新花城 · 大棚采摘现场",
+        "url": "https://huacheng.gz-cmc.com/pages/2022/12/05/68c24eb04463458e8c48576b6c0d526c.html"
+      },
+      {
+        "label": "广州市文化广电旅游局 · 2026年11月A级景区名录",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/jqml/content/post_11108636.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "采摘棚行列",
+        "stand": "站在开放大棚中央采摘通道，镜头与果实差不多高。",
+        "subject": "两排蔬果、半透明棚顶及采摘动作",
+        "frame": "手机1×顺种植行拍纵深，再用2×拍手与果实；拍之前询问同行者。",
+        "light": "上午棚内有散射光，可减少叶片高光。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2022/12/05/68c24eb04463458e8c48576b6c0d526c.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "黎家塘村",
+    "district": "白云区",
+    "address": "白云区钟落潭镇黎家塘村",
+    "tag": "岭南与古建",
+    "style": "乡村纪实、老建筑细节",
+    "light": "阴天读得清青砖纹理，上午巷内人少。",
+    "transit": "地铁14号线钟落潭站换车至黎家塘村委会，村内步行。",
+    "walk": "从村口的老建筑区找门楼，沿石板巷到古井；巷子是居民日常通道，停在公共巷口拍。",
+    "sources": [
+      {
+        "label": "白云区委宣传部 · 钟落潭古村图记",
+        "url": "https://www.by.gov.cn/gzjg/qwxcb/whcl/content/post_5794056.html"
+      },
+      {
+        "label": "黎家塘村摄影征集与原地实拍",
+        "url": "https://www.thepaper.cn/newsDetail_forward_8508828"
+      },
+      {
+        "label": "广州市人民政府 · 历史文化名城保护规划",
+        "url": "https://ghzyj.gz.gov.cn/sjb/zw/zcfg/content/post_10604962.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "古井与青砖",
+        "stand": "在历史建筑区寻已设围护的古井，从巷道一侧俯拍井沿。",
+        "subject": "古井井圈与邻近地面肌理",
+        "frame": "让井圆落在画面下方，保留少量旧铺地交代位置；不倚靠井沿。",
+        "light": "阴天读得清青砖纹理，上午巷内人少。",
+        "referenceUrl": "https://www.by.gov.cn/gzjg/qwxcb/whcl/content/post_5794056.html",
+        "referenceLabel": "白云区实拍 · 图注“黎家塘村古井”"
+      },
+      {
+        "name": "旧门楼巷口",
+        "stand": "退到古村公共巷口，朝门洞方向拍。",
+        "subject": "门洞、青砖与巷内的日常通行",
+        "frame": "以门框取景，等行人离开暗部门口再按快门。",
+        "light": "阴天读得清青砖纹理，上午巷内人少。",
+        "referenceUrl": "https://www.thepaper.cn/newsDetail_forward_8508828",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "秀全公园",
+    "district": "花都区",
+    "address": "新华街新华路56号",
+    "tag": "水岸与湿地",
+    "style": "湖岸风景、曲艺生活",
+    "light": "清晨湖水较平，下午廊下适合人像。",
+    "transit": "前往花都新华路56号的秀全公园入口；广州北站到新华路可步行或短途乘车。",
+    "walk": "从新华路一侧进入，先找开阔湖岸，再顺湖边走到书画廊、曲艺廊；回程从不同岸段看树影。",
+    "sources": [
+      {
+        "label": "花都区城管局 · 秀全公园与四幅实景",
+        "url": "https://www.huadu.gov.cn/zwfw/ggsy/yllh/content/post_10717804.html"
+      },
+      {
+        "label": "太平洋摄影部落 · 游客实拍",
+        "url": "https://dp.pconline.com.cn/dphoto/446708_10.html"
+      },
+      {
+        "label": "绿美花都二：依山就势，公园满城",
+        "url": "https://huacheng.gz-cmc.com/pages/2023/04/04/5767612e3a694481b7cb4e4bf16fe7fc.html"
+      },
+      {
+        "label": "广州市林业和园林局 · 公园名录（截至2020年底）",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "湖岸树框",
+        "stand": "沿步道找一段枝条垂入画面、对岸开阔的公共湖岸。",
+        "subject": "水面、倒影和对岸园林",
+        "frame": "横幅压低相机，用上方枝叶收住天空；无风时让倒影占一半。",
+        "light": "清晨湖水较平，下午廊下适合人像。",
+        "referenceUrl": "https://www.huadu.gov.cn/zwfw/ggsy/yllh/content/post_10717804.html",
+        "referenceLabel": "地点实拍与游览场景"
+      },
+      {
+        "name": "曲艺廊内外",
+        "stand": "在曲艺廊的开放端口，沿檐下方向取景。",
+        "subject": "廊身、游人及外侧绿意",
+        "frame": "用柱列安排前后关系，曝光以廊内为准，保留一小块外景。",
+        "light": "清晨湖水较平，下午廊下适合人像。",
+        "referenceUrl": "https://www.huadu.gov.cn/zwfw/ggsy/yllh/content/post_10717804.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "马鞍山公园",
+    "district": "花都区",
+    "address": "新华街迎宾大道",
+    "tag": "公园与山野",
+    "style": "登高、城市园林",
+    "light": "傍晚拍阁和树冠，阴天适合山谷小路。",
+    "transit": "地铁9号线马鞍山公园站下车，沿迎宾大道一侧步行至开放入口。",
+    "walk": "从广场按马鞍阁指引上山，返程走山谷景观区和凉亭一带；没有上阁也可以在山顶公共步道拍檐口。",
+    "sources": [
+      {
+        "label": "花都区园林绿化 · 马鞍山公园简介与五幅实景",
+        "url": "https://www.huadu.gov.cn/zwfw/ggsy/yllh/content/post_7133073.html"
+      },
+      {
+        "label": "B站 · 走在广州 · 花都马鞍山公园散步",
+        "url": "https://www.bilibili.com/video/BV1M4411N7GN/"
+      },
+      {
+        "label": "花都区融媒体 · 姚日文摄马鞍山公园",
+        "url": "https://huacheng.gz-cmc.com/pages/2023/04/04/5767612e3a694481b7cb4e4bf16fe7fc.html"
+      },
+      {
+        "label": "携程 · 花都马鞍山公园图片与位置",
+        "url": "https://you.ctrip.com/sight/guangzhou152/122163.html"
+      },
+      {
+        "label": "广州市林业和园林局 · 公园名录（截至2020年底）",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "马鞍阁山顶步道",
+        "stand": "到马鞍阁外的公共山顶步道，选与檐角错开的树隙。",
+        "subject": "马鞍阁屋檐、山顶树冠",
+        "frame": "手机2×对树隙取阁檐，另用1×从路边把登山动线收入前景。",
+        "light": "傍晚拍阁和树冠，阴天适合山谷小路。",
+        "referenceUrl": "https://www.huadu.gov.cn/zwfw/ggsy/yllh/content/post_7133073.html",
+        "referenceLabel": "地点实拍与游览场景"
+      },
+      {
+        "name": "山谷景观廊",
+        "stand": "在山谷一侧景观廊的端头向廊内看。",
+        "subject": "廊柱、山谷植被与漫步者",
+        "frame": "沿廊边取斜线，留一侧给树木，避免正中行人挡住廊尽头。",
+        "light": "傍晚拍阁和树冠，阴天适合山谷小路。",
+        "referenceUrl": "https://www.huadu.gov.cn/zwfw/ggsy/yllh/content/post_7133073.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "人民公园",
+    "district": "花都区",
+    "address": "花都区三东大道、公益路与天贵路之间",
+    "tag": "公园与山野",
+    "style": "城市绿轴、花都日常",
+    "light": "晨间拍步道树影，傍晚拍开阔草坪。",
+    "transit": "地铁9号线花都广场站换车至公益路或天贵路一侧，定位加上“花都区”。",
+    "walk": "由公益路步道进入中央草坪，沿绿化中轴走一段，随后转到湖岸。中轴与南面广场有分期改造，按当日围挡通行。",
+    "sources": [
+      {
+        "label": "花都区园林绿化 · 人民公园总览与实景",
+        "url": "https://www.huadu.gov.cn/zwfw/ggsy/yllh/content/post_10150888.html"
+      },
+      {
+        "label": "花都区交通运输局 · 中轴步道实景",
+        "url": "https://www.huadu.gov.cn/gzhdjt/gkmlpt/content/10/10694/post_10694869.html"
+      },
+      {
+        "label": "太平洋摄影部落 · 花都人民公园实拍",
+        "url": "https://dp.pconline.com.cn/dphoto/list_443011.html"
+      },
+      {
+        "label": "广州市林业和园林局 · 公园名录（截至2020年底）",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "中央草坪边缘",
+        "stand": "从公益路一侧步道走到草坪边，面对开阔的中央地带。",
+        "subject": "草坪、园路与花都城区生活",
+        "frame": "横幅让园路斜穿下缘，等一组人物进入亮部建立尺度。",
+        "light": "晨间拍步道树影，傍晚拍开阔草坪。",
+        "referenceUrl": "https://www.huadu.gov.cn/zwfw/ggsy/yllh/content/post_10150888.html",
+        "referenceLabel": "地点实拍与游览场景"
+      },
+      {
+        "name": "田美河一侧",
+        "stand": "由园内步行至东侧开放河滨区，从步道转弯处望向水面。",
+        "subject": "田美河、河岸绿植与树影",
+        "frame": "将近处枝叶留在边角，用中焦压缩远近两岸。",
+        "light": "晨间拍步道树影，傍晚拍开阔草坪。",
+        "referenceUrl": "https://www.huadu.gov.cn/zwfw/ggsy/yllh/content/post_10150888.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "蝴蝶谷生态旅游区",
+    "district": "花都区",
+    "address": "广州市花都区梯面镇西坑村深窿口1号",
+    "tag": "公园与山野",
+    "style": "蝴蝶微距、林间溪谷",
+    "light": "多云上午拍溪边叶片，室内展柜需要稳住手机。",
+    "transit": "从花都城区换车前往梯面镇西坑村深窿口，导航指定“蝴蝶谷生态旅游区”。",
+    "walk": "先逛蝴蝶文化展览看蝶翅，再沿开放溪边游径走到竹林；飞蝶受季节和天气影响。",
+    "sources": [
+      {
+        "label": "广州日报新花城 · 蝴蝶谷景区介绍",
+        "url": "https://huacheng.gz-cmc.com/pages/2025/01/06/869658c8a9324d44bf3cd0239b68016a.html"
+      },
+      {
+        "label": "携程游记 · 花都蝴蝶谷实地游记",
+        "url": "https://you.ctrip.com/travels/2032478/4087627.html"
+      },
+      {
+        "label": "广州市文化广电旅游局 · 2026年11月A级景区名录",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/jqml/content/post_11108636.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "蝶翅展柜",
+        "stand": "在允许拍摄的蝴蝶文化展柜前侧身站，避开头顶灯的反射。",
+        "subject": "蝶翅纹样、标本与标签",
+        "frame": "让手机镜头与玻璃尽量平行，关闭闪光，先拍对称全翅再裁出纹样。",
+        "light": "多云上午拍溪边叶片，室内展柜需要稳住手机。",
+        "referenceUrl": "https://you.ctrip.com/travels/2032478/4087627.html",
+        "referenceLabel": "地点实拍与游览场景"
+      },
+      {
+        "name": "溪边竹林",
+        "stand": "沿开放步道找能同时看到浅溪与竹子的岸段。",
+        "subject": "竹竿、林下溪水和碎石",
+        "frame": "以竖幅让竹子向上生长，用溪流划开下半部画面。",
+        "light": "多云上午拍溪边叶片，室内展柜需要稳住手机。",
+        "referenceUrl": "https://you.ctrip.com/travels/2032478/4087627.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "藏书院村",
+    "district": "花都区",
+    "address": "花都区炭步镇藏书院村",
+    "tag": "岭南与古建",
+    "style": "广府祠堂、民居街巷",
+    "light": "薄云上午适合拍门面与青砖。",
+    "transit": "前往炭步镇藏书院村，车到村口后步行找谭氏宗祠。",
+    "walk": "沿村前公共路看民居连续的屋顶，转到谭氏宗祠；从门前退入侧巷，再回望檐口和古巷的关系。",
+    "sources": [
+      {
+        "label": "广州日报新花城 · 藏书院村实拍",
+        "url": "https://huacheng.gz-cmc.com/pages/2023/08/15/5990f60d62cd44d48122db96ac44679d.html"
+      },
+      {
+        "label": "花都融媒体 · 藏书院古村步行游览",
+        "url": "https://huacheng.gz-cmc.com/pages/2025/04/24/305a39611af046ffb2c09172c29de2af.html"
+      },
+      {
+        "label": "广州市人民政府 · 历史文化名城保护规划",
+        "url": "https://ghzyj.gz.gov.cn/sjb/zw/zcfg/content/post_10604962.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "谭氏宗祠门前",
+        "stand": "站在谭氏宗祠外公共空地，退至可看全山墙的位置。",
+        "subject": "祠堂入口与岭南屋脊",
+        "frame": "先平视取完整门面，再移到斜侧让门楼与旁侧建筑前后分开。",
+        "light": "薄云上午适合拍门面与青砖。",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Huadu_Cangshuyuan_Cun_Tan_Shi_Zongci_20200503.154320.jpg",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_Huadu_Cangshuyuan_Cun_Tan_Shi_Zongci_20200503.154320.jpg",
+        "referenceLabel": "同一建筑的现场照片"
+      },
+      {
+        "name": "古巷层次",
+        "stand": "从宗祠附近的巷口向住宅之间拍。",
+        "subject": "砖墙、门洞与连续的屋檐",
+        "frame": "竖幅把巷口一侧作为前景，保留可辨认的巷深。",
+        "light": "薄云上午适合拍门面与青砖。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/04/24/305a39611af046ffb2c09172c29de2af.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ],
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Huadu_Cangshuyuan_Cun_Tan_Shi_Zongci_20200503.154320.jpg"
+  },
+  {
+    "name": "小东圃村",
+    "district": "花都区",
+    "address": "花都区花城街三东村百寿路小东圃自然村",
+    "tag": "岭南与古建",
+    "style": "池塘古村、侨乡建筑",
+    "light": "早上拍塘面倒影，阴天拍堤楼外墙。",
+    "transit": "由花都三东大道转入百寿路，在村前大榕树附近下车，从塘边进村。",
+    "walk": "沿半月塘横走一段，面对村中轴看棋盘状布局；转入公共巷寻邓氏家族祠堂、怡园堤楼外立面。",
+    "sources": [
+      {
+        "label": "广州日报新花城 · 记者走访小东圃村",
+        "url": "https://huacheng.gz-cmc.com/pages/2020/08/27/7d268b973145454b8c829e948e4ae207.html"
+      },
+      {
+        "label": "花都区规划分局 · 村落保护规划",
+        "url": "https://www.huadu.gov.cn/hdzx/tzgg/content/mpost_6907994.html"
+      },
+      {
+        "label": "花都这个300年古村保护规划出炉，新建建筑限高30米",
+        "url": "https://huacheng.gz-cmc.com/pages/2020/07/31/e1c4b5b4fa844de08215f39ea5c327ab.html"
+      },
+      {
+        "label": "广州市人民政府 · 历史文化名城保护规划",
+        "url": "https://ghzyj.gz.gov.cn/sjb/zw/zcfg/content/post_10604962.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "村前半月塘",
+        "stand": "在百寿路入村后，沿塘外缘走到面对村落主立面的位置。",
+        "subject": "半月塘、村前建筑和禾坪",
+        "frame": "用1×横幅顺塘缘拍，水面无风时压低镜头增加倒影。",
+        "light": "早上拍塘面倒影，阴天拍堤楼外墙。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2020/08/27/7d268b973145454b8c829e948e4ae207.html",
+        "referenceLabel": "地点实拍与游览场景"
+      },
+      {
+        "name": "怡园堤楼",
+        "stand": "停在堤楼外的公共街巷，沿西式青砖外墙斜拍。",
+        "subject": "侨乡青砖楼房的立面层次",
+        "frame": "竖幅使墙角靠画面一侧；分别拍窗洞、砖砌线脚。",
+        "light": "早上拍塘面倒影，阴天拍堤楼外墙。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2020/08/27/7d268b973145454b8c829e948e4ae207.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "蓝田新村",
+    "district": "花都区",
+    "address": "花都区赤坭镇蓝田村蓝田新村古建筑群",
+    "tag": "岭南与古建",
+    "style": "塘前门楼、岭南村居",
+    "light": "晴天清晨拍向东的村面，阴天拍古巷。",
+    "transit": "从赤坭镇换车到蓝田村，继续导航蓝田新村古建筑群，停在村外公共道路。",
+    "walk": "先沿风水塘找门楼与禾坪，再循服务村民的巷道看家塾、廷芳李公祠一带；问清当日可进入的范围。",
+    "sources": [
+      {
+        "label": "花都区规划分局 · 蓝田新村保护规划",
+        "url": "https://www.huadu.gov.cn/gzhdgh/attachment/7/7840/7840594/10341910.pdf"
+      },
+      {
+        "label": "广州日报新花城 · 蓝田村田园与古村",
+        "url": "https://huacheng.gz-cmc.com/pages/2020/09/12/17bd68fdcdae442fbbb45d088f400e4a.html"
+      },
+      {
+        "label": "广州市规划和自然资源局 · 蓝田新村古建筑群实景",
+        "url": "https://ghzyj.gz.gov.cn/JGG/gzczjj/src/pdf/%E8%8A%B1%E9%83%BD%E5%8C%BA/%E8%8A%B1%E9%83%BD%E5%8C%BA%E8%B5%A4%E5%9D%AD%E9%95%87/%E8%8A%B1%E9%83%BD%E5%8C%BA%E8%B5%A4%E5%9D%AD%E9%95%87%E8%93%9D%E7%94%B0%E6%9D%91.pdf"
+      },
+      {
+        "label": "广州市人民政府 · 历史文化名城保护规划",
+        "url": "https://ghzyj.gz.gov.cn/sjb/zw/zcfg/content/post_10604962.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "新村风水塘",
+        "stand": "沿村东侧塘外公共路，回望门楼与祠堂方向。",
+        "subject": "风水塘、禾坪和成片民居的屋顶",
+        "frame": "清晨平视横拍，以塘际为水平线。",
+        "light": "晴天清晨拍向东的村面，阴天拍古巷。",
+        "referenceUrl": "https://ghzyj.gz.gov.cn/JGG/gzczjj/src/pdf/%E8%8A%B1%E9%83%BD%E5%8C%BA/%E8%8A%B1%E9%83%BD%E5%8C%BA%E8%B5%A4%E5%9D%AD%E9%95%87/%E8%8A%B1%E9%83%BD%E5%8C%BA%E8%B5%A4%E5%9D%AD%E9%95%87%E8%93%9D%E7%94%B0%E6%9D%91.pdf",
+        "referenceLabel": "村庄档案 · 古建筑群实景"
+      },
+      {
+        "name": "廷芳李公祠外",
+        "stand": "由村北侧古巷寻找廷芳李公祠，在巷内公共空间取景。",
+        "subject": "青砖祠墙、门框和梳式里巷",
+        "frame": "用2×拍门前材料相接处，另以竖幅表现巷道深度。",
+        "light": "晴天清晨拍向东的村面，阴天拍古巷。",
+        "referenceUrl": "https://ghzyj.gz.gov.cn/JGG/gzczjj/src/pdf/%E8%8A%B1%E9%83%BD%E5%8C%BA/%E8%8A%B1%E9%83%BD%E5%8C%BA%E8%B5%A4%E5%9D%AD%E9%95%87/%E8%8A%B1%E9%83%BD%E5%8C%BA%E8%B5%A4%E5%9D%AD%E9%95%87%E8%93%9D%E7%94%B0%E6%9D%91.pdf",
+        "referenceLabel": "村庄档案 · 古建筑群实景"
+      }
+    ]
+  },
+  {
+    "name": "钟楼村",
+    "district": "从化区",
+    "address": "从化区太平镇钟楼村",
+    "tag": "岭南与古建",
+    "style": "梳式村落、祠堂与炮楼",
+    "light": "早晨光线可照到坐西朝东的村口门楼。",
+    "transit": "地铁14号线太平站换车至钟楼古村入口；导航注明“从化太平镇”。",
+    "walk": "由写有“钟楼”的拱门入村，到欧阳仁山公祠看中轴；两边平行古巷散步，出巷后再找炮楼外观。",
+    "sources": [
+      {
+        "label": "羊城晚报 · 钟楼村建筑格局与照片",
+        "url": "https://ysln.ycwb.com/content/2021-05/20/content_40021711.htm"
+      },
+      {
+        "label": "B站 · 旅行家青云走访从化钟楼古村",
+        "url": "https://www.bilibili.com/video/BV1nBhVeVExj/"
+      },
+      {
+        "label": "太平洋摄影部落 · 钟楼古村实拍集",
+        "url": "https://dp.pconline.com.cn/dphoto/list_3329214.html"
+      },
+      {
+        "label": "这里有从化规模最大的祠堂！钟楼村保护发展规划出炉",
+        "url": "https://huacheng.gz-cmc.com/pages/2025/02/04/SF13316017a87447b72c864294b36609.html"
+      },
+      {
+        "label": "广州市人民政府 · 历史文化名城保护规划",
+        "url": "https://ghzyj.gz.gov.cn/sjb/zw/zcfg/content/post_10604962.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "钟楼村炮楼",
+        "stand": "在炮楼外的公共巷道后退，从可见完整顶层的空隙仰看。",
+        "subject": "古村炮楼及四周较低的民居",
+        "frame": "先用竖幅拍楼体，再从斜角让旁侧屋脊在下方交代高度。",
+        "light": "早晨光线可照到坐西朝东的村口门楼。",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Conghua_Zhonglou_20191003.121308.jpg",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_Conghua_Zhonglou_20191003.121308.jpg",
+        "referenceLabel": "同一建筑的现场照片"
+      },
+      {
+        "name": "钟楼题额门",
+        "stand": "到村口单层门楼东侧，面向题有“钟楼”的小拱门。",
+        "subject": "拱洞、门额与镬耳山墙",
+        "frame": "相机保持水平，拱门两边各留一点空；用中焦另拍题额。",
+        "light": "早晨光线可照到坐西朝东的村口门楼。",
+        "referenceUrl": "https://ysln.ycwb.com/content/2021-05/20/content_40021711.htm",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ],
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Conghua_Zhonglou_20191003.121308.jpg"
+  },
+  {
+    "name": "客天下·广州生态旅游区",
+    "district": "从化区",
+    "address": "广州市从化区江埔街锦三村大金峰径666号",
+    "tag": "公园与山野",
+    "style": "山谷度假风、镜面人像",
+    "light": "上午能避开强烈的镜面反光，傍晚用山脊做剪影。",
+    "transit": "地铁14号线赤草站换车至锦三村大金峰径666号；购票页也可能显示“广州山谷国际旅游度假区”。",
+    "walk": "抵达游客接待处先看当日开放项目和接驳路线，乘园内交通到山谷景观区，按指引步行至天空之镜拍摄区后原路返回。",
+    "sources": [
+      {
+        "label": "广州日报新花城 · 江埔街度假区图记",
+        "url": "https://huacheng.gz-cmc.com/pages/2021/02/13/b25770691d79464d8a0370f7aea935db.html"
+      },
+      {
+        "label": "携程 · 大金峰径景区游客实拍",
+        "url": "https://you.ctrip.com/sight/guangzhou152/5711765.html"
+      },
+      {
+        "label": "YouTube · 从化客天下实拍行程",
+        "url": "https://www.youtube.com/watch?v=ZLKBlXWBRjw"
+      },
+      {
+        "label": "广州市文化广电旅游局 · 2026年11月A级景区名录",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/jqml/content/post_11108636.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "天空之镜山景",
+        "stand": "到园内标示的天空之镜拍照区，从工作人员允许的边缘朝山体取景。",
+        "subject": "人物、镜面与大金峰山谷的背景",
+        "frame": "镜头降到镜面附近，横向拍人和倒影；转动角度避开自己。",
+        "light": "上午能避开强烈的镜面反光，傍晚用山脊做剪影。",
+        "referenceUrl": "https://you.ctrip.com/sight/guangzhou152/5711765.html",
+        "referenceLabel": "地点实拍与游览场景"
+      },
+      {
+        "name": "山谷林线",
+        "stand": "从游客步道的开阔段回望两侧被林木包住的坡面。",
+        "subject": "前后山坡、林缘、度假区步道",
+        "frame": "以2×截取两层山脊，让最近的树只占一个边角。",
+        "light": "上午能避开强烈的镜面反光，傍晚用山脊做剪影。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2021/02/13/b25770691d79464d8a0370f7aea935db.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "北纬23°8'森林营地旅游区",
+    "district": "从化区",
+    "address": "广州市从化区城郊街西和村草塘101号",
+    "tag": "公园与山野",
+    "style": "草场亲子、营地生活",
+    "light": "傍晚草地光线柔和，清晨可拍带露水的种植行。",
+    "transit": "从化城区换车到城郊街西和村草塘101号，终点定位北纬23度8森林营地。",
+    "walk": "入营地先看长颈鹿草场，再到开放的农耕采摘区；营位与住宿区按现场访客规则进入。",
+    "sources": [
+      {
+        "label": "从化文广旅体 · 草场与营地实景",
+        "url": "https://www.conghua.gov.cn/zjch/chgk/chlywzchjd/content/post_8321586.html"
+      },
+      {
+        "label": "抖音 · 北纬23度8森林营地与玻璃屋",
+        "url": "https://www.douyin.com/video/7708632460628177896"
+      },
+      {
+        "label": "广州日报新花城 · 西和森林营地",
+        "url": "https://huacheng.gz-cmc.com/pages/2023/12/15/SF1122711578773d09efad436eab24bd.html"
+      },
+      {
+        "label": "广州市文化广电旅游局 · 2026年11月A级景区名录",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/jqml/content/post_11108636.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "长颈鹿草场",
+        "stand": "在草场外缘的开放游路停下，以草场里的长颈鹿造型方向取景。",
+        "subject": "长颈鹿草场、草皮及远处的林线",
+        "frame": "蹲至儿童视线高度，用横幅将草场留给人物走动。",
+        "light": "傍晚草地光线柔和，清晨可拍带露水的种植行。",
+        "referenceUrl": "https://www.conghua.gov.cn/zjch/chgk/chlywzchjd/content/post_8321586.html",
+        "referenceLabel": "地点实拍与游览场景"
+      },
+      {
+        "name": "农耕采摘区",
+        "stand": "站在对游客开放的种植通道外端，沿种植行拍。",
+        "subject": "作物、整齐的田垄与劳动体验",
+        "frame": "用2×拍手中作物，再退到通道外拍行列，避免踩入田垄。",
+        "light": "傍晚草地光线柔和，清晨可拍带露水的种植行。",
+        "referenceUrl": "https://www.conghua.gov.cn/zjch/chgk/chlywzchjd/content/post_8321586.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "广州越秀风行生态田园旅游区",
+    "district": "从化区",
+    "address": "从化区鳌头镇龙潭片区、横江片区（分别导航田园客厅和牧场）",
+    "tag": "公园与山野",
+    "style": "奶业牧场、农田环境人像",
+    "light": "下午侧光能分开草场层次，棚内选择较亮的一侧。",
+    "transit": "从化城区乘车到鳌头镇，导航龙潭田园客厅或已预约的牧场入口；综合体跨多个片区。",
+    "walk": "先看龙潭田园客厅了解片区，再乘车前往横江华美牧场；按开放的参观线观察奶牛与田间景观。",
+    "sources": [
+      {
+        "label": "从化区文旅 · 鳌头镇田园牧歌游线",
+        "url": "https://www.conghua.gov.cn/zjch/chgk/chlywzchwhdkd/content/post_10138536.html"
+      },
+      {
+        "label": "广州城建技工学校 · 师生现场拍摄记录",
+        "url": "https://www.gzccvs.com/info/1131/11131.htm"
+      },
+      {
+        "label": "旅游路线",
+        "url": "https://www.conghua.gov.cn/zjch/chgk/chlywzchlylx/content/post_10064114.html"
+      },
+      {
+        "label": "广州市文化广电旅游局 · 2026年11月A级景区名录",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/jqml/content/post_11108636.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "横江华美牧场参观线",
+        "stand": "沿游客可到达的参观通道站在栏杆外，向牧场内部斜拍。",
+        "subject": "奶牛、围栏、草料与参观者",
+        "frame": "用中焦把最近的栏杆虚化，以整只奶牛或人与牛的尺度关系为主体。",
+        "light": "下午侧光能分开草场层次，棚内选择较亮的一侧。",
+        "referenceUrl": "https://www.conghua.gov.cn/zjch/chgk/chlywzchwhdkd/content/post_10138536.html",
+        "referenceLabel": "地点实拍与游览场景"
+      },
+      {
+        "name": "龙潭田园客厅",
+        "stand": "在田园客厅前公共到达区，先向建筑入口拍再回望周边田园。",
+        "subject": "农旅接待空间与乡村环境",
+        "frame": "竖幅把入口标识和来客同框；拍远景时换横幅让建筑只占一侧。",
+        "light": "下午侧光能分开草场层次，棚内选择较亮的一侧。",
+        "referenceUrl": "https://www.gzccvs.com/info/1131/11131.htm",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "广州市从化国医园景区",
+    "district": "从化区",
+    "address": "广州市从化区太平镇格塘村8号",
+    "tag": "艺术与人文",
+    "style": "本草园林、浮雕细节",
+    "light": "阴天拍植物叶脉，斜光适合浮雕轮廓。",
+    "transit": "地铁14号线神岗站换短途车到格塘村8号，定位国医小镇游客入口。",
+    "walk": "入园后按图先找中医药历史文化浮雕长廊，再到百草园看带名牌的植物；展厅与药园各自看开放安排。",
+    "sources": [
+      {
+        "label": "广州市科技局 · 中医药文化博览园",
+        "url": "https://kjj.gz.gov.cn/kpzl/kpjd/content/post_10206332.html"
+      },
+      {
+        "label": "抖音 · 从化国医小镇节庆游览",
+        "url": "https://www.douyin.com/video/7690769654788164905"
+      },
+      {
+        "label": "国医小镇药园与游览场景图记",
+        "url": "https://m.zgyljk.com/nd.jsp?id=2846"
+      },
+      {
+        "label": "物理学系组织文化参观学习活动",
+        "url": "https://phys.jnu.edu.cn/2022/0427/c4311a694153/pagem.htm"
+      },
+      {
+        "label": "广州市文化广电旅游局 · 2026年11月A级景区名录",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/jqml/content/post_11108636.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "浮雕长廊",
+        "stand": "站在中医药历史文化浮雕长廊的一端，沿墙面斜看。",
+        "subject": "连续的浮雕与人物故事",
+        "frame": "用中焦取有斜光的局部，再用广角表现长廊延伸。",
+        "light": "阴天拍植物叶脉，斜光适合浮雕轮廓。",
+        "referenceUrl": "https://m.zgyljk.com/nd.jsp?id=2846",
+        "referenceLabel": "地点实拍与游览场景"
+      },
+      {
+        "name": "百草园药圃",
+        "stand": "在百草园步道上找贴近路边、挂着植物名牌的一株。",
+        "subject": "本草叶形、花和药园标识",
+        "frame": "先留标签拍环境，再把镜头靠近叶片看脉络；不挪动植物。",
+        "light": "阴天拍植物叶脉，斜光适合浮雕轮廓。",
+        "referenceUrl": "https://kjj.gz.gov.cn/kpzl/kpjd/content/post_10206332.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "河岛公园",
+    "district": "从化区",
+    "address": "街口街河滨北路",
+    "tag": "水岸与湿地",
+    "style": "滨河亭廊、江岸散步",
+    "light": "清晨拍江面层次，午后在亭下取景。",
+    "transit": "从地铁14号线从化客运站换车到街口河滨北路，步行至河岛公园开放入口。",
+    "walk": "先沿主径看园内法治文化展示，再串起唱晚亭、映江亭；走到面向河道的亭侧回拍绿荫。",
+    "sources": [
+      {
+        "label": "信息时报 · 河岛公园亭林实拍",
+        "url": "https://huacheng.gz-cmc.com/pages/2025/01/07/6ecab192152c418fb369f0280b91613e.html"
+      },
+      {
+        "label": "从化区林业和园林局 · 公园位置图",
+        "url": "https://www.conghua.gov.cn/ztzlzzyyzqgggs/content/post_9645533.html"
+      },
+      {
+        "label": "广州市林业和园林局 · 公园名录（截至2020年底）",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "映江亭取河景",
+        "stand": "在映江亭开放的亭柱内侧，向可见江面的开口看。",
+        "subject": "亭柱、流溪河与对岸",
+        "frame": "横幅借单侧柱子收边，若江面过曝可向亮部点测光。",
+        "light": "清晨拍江面层次，午后在亭下取景。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/01/07/6ecab192152c418fb369f0280b91613e.html",
+        "referenceLabel": "记者实拍 · 唱晚亭与映江亭"
+      },
+      {
+        "name": "唱晚亭林径",
+        "stand": "到通往唱晚亭的小径，回身以林荫框住亭角。",
+        "subject": "树冠下的亭顶与公园绿荫",
+        "frame": "略后退，用2×避开杂乱的近侧枝叶。",
+        "light": "清晨拍江面层次，午后在亭下取景。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/01/07/6ecab192152c418fb369f0280b91613e.html",
+        "referenceLabel": "记者实拍 · 唱晚亭与映江亭"
+      }
+    ]
+  },
+  {
+    "name": "广州市七彩澳游世界旅游区",
+    "district": "增城区",
+    "address": "广州市增城区朱村街联兴村金兴路北旁",
+    "tag": "公园与山野",
+    "style": "澳洲主题、彩色亲子人像",
+    "light": "早上无顶露天区域阴影较短；傍晚柔光适合人像。",
+    "transit": "地铁21号线朱村站换车到联兴村金兴路景区入口。",
+    "walk": "从入口先拍袋鼠仿生绿雕，再走七彩大道到婚礼广场；马术与游乐项目按单独入口和现场开放情况安排。",
+    "sources": [
+      {
+        "label": "增城区文旅局 · 七彩澳游世界场景",
+        "url": "https://www.zc.gov.cn/gl/cylx/yzzc/content/post_9191914.html"
+      },
+      {
+        "label": "抖音 · 七彩澳游世界游览记录",
+        "url": "https://www.douyin.com/video/7693468517588372770"
+      },
+      {
+        "label": "增城区融媒体 · 影视取景地实拍",
+        "url": "https://static.nfnews.com/content/202310/07/c8172105.html?enterColumnId=74"
+      },
+      {
+        "label": "广州七彩澳游世界怎么走？附交通指引- 广州本地宝",
+        "url": "https://gz.bendibao.com/tour/2020520/ly266118.shtml"
+      },
+      {
+        "label": "广州市文化广电旅游局 · 2026年11月A级景区名录",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/jqml/content/post_11108636.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "袋鼠仿生绿雕",
+        "stand": "在绿雕外侧广场斜前方，选能分开头部轮廓的背景。",
+        "subject": "袋鼠造型、人物与澳洲主题景观",
+        "frame": "手机1×在低处平拍，留孩子站在雕塑旁作比例。",
+        "light": "早上无顶露天区域阴影较短；傍晚柔光适合人像。",
+        "referenceUrl": "https://www.zc.gov.cn/gl/cylx/yzzc/content/post_9191914.html",
+        "referenceLabel": "地点实拍与游览场景"
+      },
+      {
+        "name": "七彩大道",
+        "stand": "在游览道边缘面向大道纵深取景，避开车马行进区域。",
+        "subject": "七彩大道的色带与两侧树列",
+        "frame": "让路径的边线向画面上方收拢，等人物站到较远的颜色分界处。",
+        "light": "早上无顶露天区域阴影较短；傍晚柔光适合人像。",
+        "referenceUrl": "https://static.nfnews.com/content/202310/07/c8172105.html?enterColumnId=74",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "濠迳亲子地质公园景区",
+    "district": "增城区",
+    "address": "广州市增城区中新镇濠迳村南向路1号",
+    "tag": "艺术与人文",
+    "style": "古祠、化石展陈",
+    "light": "阴天适合古祠门面，化石展柜用现场光。",
+    "transit": "地铁21号线中新站换车到濠迳村南向路1号，在地质公园入口下车。",
+    "walk": "先看金山地质博物馆的化石，再走到子彦汤公祠与古书院外；最后沿村内亲水碧道回程。",
+    "sources": [
+      {
+        "label": "增城区文旅局 · 濠迳亲子地质公园",
+        "url": "https://www.zc.gov.cn/gl/cylx/yzzc/content/post_10417946.html"
+      },
+      {
+        "label": "广州日报 · 濠迳村古祠与化石图记",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/04/28/d92450e01356439ba332eb5d80871080.html"
+      },
+      {
+        "label": "广州市文化广电旅游局 · 2026年11月A级景区名录",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/jqml/content/post_11108636.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "金山地质博物馆化石",
+        "stand": "在许可拍照的展柜外从斜侧寻找无反射位置。",
+        "subject": "骨骼化石、展厅背景与细小纹理",
+        "frame": "整体骨架用1×，局部齿列用2×；关闭闪光并避开照明灯倒影。",
+        "light": "阴天适合古祠门面，化石展柜用现场光。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2026/04/28/d92450e01356439ba332eb5d80871080.html",
+        "referenceLabel": "地点实拍与游览场景"
+      },
+      {
+        "name": "子彦汤公祠",
+        "stand": "在祠堂外公共空间退到能看全门楣的位置。",
+        "subject": "祠堂门脸、檐线与修缮后的古建",
+        "frame": "正面取一张对称构图，再从侧方让檐线贯穿画面。",
+        "light": "阴天适合古祠门面，化石展柜用现场光。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2026/04/28/d92450e01356439ba332eb5d80871080.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "四望岗公园",
+    "district": "增城区",
+    "address": "新塘镇107国道牛仔城路段",
+    "tag": "公园与山野",
+    "style": "山岗花径、城镇漫步",
+    "light": "春花盛开时选上午，非花期以山径和树影为主。",
+    "transit": "到新塘国际牛仔服装城东侧，沿人行道找四望岗公园入口。",
+    "walk": "由服装城一侧进入，顺山坡小径看花木，找到弯道拍上坡方向；再到开阔处回看被树冠围住的路。",
+    "sources": [
+      {
+        "label": "广州增城发布 · 四望岗春花实景",
+        "url": "https://www.zc.gov.cn/zx/zcyw/content/post_7121496.html"
+      },
+      {
+        "label": "增城区融媒体 · 新塘四望岗公园",
+        "url": "https://static.nfnews.com/content/202502/02/c10777708.html?enterColumnId=88"
+      },
+      {
+        "label": "广州日报数字报-六易其稿“雕”出“白仙飞瀑”",
+        "url": "https://gzdaily.dayoo.com/pc/html/2023-09/22/content_876_837401.htm"
+      },
+      {
+        "label": "广州市林业和园林局 · 公园名录（截至2020年底）",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "山坡花径",
+        "stand": "从服装城东侧进山，在两个高度不同的花坡之间找公共弯道。",
+        "subject": "红白花木、坡地与步道",
+        "frame": "蹲下以路边花做前景，等游人走过亮处表现坡度。",
+        "light": "春花盛开时选上午，非花期以山径和树影为主。",
+        "referenceUrl": "https://www.zc.gov.cn/zx/zcyw/content/post_7121496.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "新高埔村",
+    "district": "增城区",
+    "address": "增城区派潭镇新高埔村",
+    "tag": "岭南与古建",
+    "style": "护村水系、门楼脊饰",
+    "light": "晨间适合坐西向东的村面，阴天拍石雕细节。",
+    "transit": "增城广场或派潭镇区换车至派潭新高埔村，车停村前，步行进入老村。",
+    "walk": "从半月塘经禾坪看门楼，沿麻石街入巷至张氏祠堂；回程绕塘外路对照村前水系与屋脊。",
+    "sources": [
+      {
+        "label": "增城区城乡院摄 · 新高埔村格局图记",
+        "url": "https://kknews.cc/agriculture/zoma25q.html"
+      },
+      {
+        "label": "增城旅游景点解说词 · 新高埔村",
+        "url": "https://s.zhangyue.com/read?anchorId=&appId=c0bf7155&bid=11005934&cid=9&rentId=103652"
+      },
+      {
+        "label": "广州市规划和自然资源局 · 新高埔村保护发展规划",
+        "url": "https://ghzyj.gz.gov.cn/hdjl/gzcyqksm/content/post_7790162.html"
+      },
+      {
+        "label": "广州市人民政府 · 历史文化名城保护规划",
+        "url": "https://ghzyj.gz.gov.cn/sjb/zw/zcfg/content/post_10604962.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "半月塘与禾坪",
+        "stand": "在护村水系一侧的公共塘岸回望禾坪、门楼。",
+        "subject": "塘水、门楼及背后的瓦面",
+        "frame": "选门楼轮廓与树木错开的位置，让岸线斜向画心。",
+        "light": "晨间适合坐西向东的村面，阴天拍石雕细节。",
+        "referenceUrl": "https://kknews.cc/agriculture/zoma25q.html",
+        "referenceLabel": "地点实拍与游览场景"
+      },
+      {
+        "name": "门楼屋脊塑龙",
+        "stand": "到村前麻石街与门楼相接处，站在门外退几步向上看。",
+        "subject": "屋脊塑龙和门楼装饰",
+        "frame": "切换2×或3×排开水泥路面，以天空或深色树冠衬托脊饰。",
+        "light": "晨间适合坐西向东的村面，阴天拍石雕细节。",
+        "referenceUrl": "https://kknews.cc/agriculture/zoma25q.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "万田花园",
+    "district": "增城区",
+    "address": "新塘镇荔新公路沙埔路段",
+    "tag": "公园与山野",
+    "style": "春季花田、亲子低机位",
+    "light": "春季格桑花盛放时趁晨间弱风，花期随种植安排变化。",
+    "transit": "从新塘镇区换车到荔新公路沙埔路段，地图常用名为“新塘万田生态公园”。",
+    "walk": "从入口步行到当季花田，先沿外围看整片色带，再沿花田旁游路找错落花丛；离开栽植区走树荫路返程。",
+    "sources": [
+      {
+        "label": "增城区融媒体 · 新塘镇公园游览",
+        "url": "https://static.nfnews.com/content/202502/02/c10777708.html?enterColumnId=88"
+      },
+      {
+        "label": "广州日报新花城 · 2026年万田格桑花",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/03/24/9aef89ae1edf44c6a754e3158fb3af08.html"
+      },
+      {
+        "label": "广州新塘万田生态公园游玩攻略简介,广州新塘万田生态公园门票/地址/图片/开放时间/照片/",
+        "url": "https://you.ctrip.com/sight/guangzhou152/4628027.html"
+      },
+      {
+        "label": "广州市林业和园林局 · 公园名录（截至2020年底）",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "万田格桑花田",
+        "stand": "由新塘万田生态公园开放入口步行到当季花田，站在花丛外的游路旁。",
+        "subject": "格桑花色带、亲子人物和起伏的花枝",
+        "frame": "将镜头放低到花朵高度，让一两朵花虚在前景；人物留在路上。",
+        "light": "春季格桑花盛放时趁晨间弱风，花期随种植安排变化。",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2026/03/24/9aef89ae1edf44c6a754e3158fb3af08.html",
+        "referenceLabel": "地点实拍与游览场景"
+      }
+    ]
+  },
+  {
+    "name": "广州钧明欢乐世界景区",
+    "district": "增城区",
+    "address": "增城区永宁街创盈路钧明欢乐世界（区文旅局标1号，市名录标3号）",
+    "tag": "建筑与街拍",
+    "style": "主题商业街、建筑灯光夜景",
+    "light": "日落后蓝调时刻拍灯带，地点的亮灯时间随运营调整。",
+    "transit": "从新塘站换公交或网约车到永宁街创盈路“钧明欢乐世界”游客入口。",
+    "walk": "沿公共商业外街看建筑转角和灯带，入广场后向外回拍立面；室内主题乐园另行确认入场方式。",
+    "sources": [
+      {
+        "label": "增城区文旅局 · 钧明欢乐世界",
+        "url": "https://www.zc.gov.cn/gl/cylx/yzzc/content/post_9191994.html"
+      },
+      {
+        "label": "B站 · 钧明欢乐世界室内游线",
+        "url": "https://www.bilibili.com/video/BV1sP411x7Mh/"
+      },
+      {
+        "label": "夜空彩虹 · 建筑灯光设计与实拍",
+        "url": "https://www.d-arts.cn/article/article_info/key/MTIwMDUxMzQwMDWDuYFksHa8cw.html"
+      },
+      {
+        "label": "广州增城：永宁这个美食娱乐新天地，必打卡！",
+        "url": "https://static.nfnews.com/content/202403/23/c8716650.html"
+      },
+      {
+        "label": "广州市文化广电旅游局 · 2026年11月A级景区名录",
+        "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/ajjq/jqml/content/post_11108636.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "商业外街灯带",
+        "stand": "在创盈路一侧公共商业步道，移到能同时看见建筑两个立面的转角外侧。",
+        "subject": "灯带、发光外墙与夜间行人",
+        "frame": "蓝调时段用1×拍静态建筑轮廓，降低曝光保留亮色。",
+        "light": "日落后蓝调时刻拍灯带，地点的亮灯时间随运营调整。",
+        "referenceUrl": "https://www.d-arts.cn/article/article_info/key/MTIwMDUxMzQwMDWDuYFksHa8cw.html",
+        "referenceLabel": "灯光设计方现场图集"
+      },
+      {
+        "name": "主题街区入口",
+        "stand": "沿公共主题街走到有连续招牌和灯光的一段，回望入口方向。",
+        "subject": "主题商业街的透视与夜游人群",
+        "frame": "用2×截取一列灯牌，等行人走到灯下再拍。",
+        "light": "日落后蓝调时刻拍灯带，地点的亮灯时间随运营调整。",
+        "referenceUrl": "https://www.d-arts.cn/article/article_info/key/MTIwMDUxMzQwMDWDuYFksHa8cw.html",
+        "referenceLabel": "灯光设计方现场图集"
+      }
+    ],
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Aerial_View%2C_Guangzhou_Junming_Paradise_20230125-C.jpg"
+  }
+]

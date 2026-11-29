@@ -1,0 +1,126 @@
+[
+  {
+    "name": "T28新麓里",
+    "district": "海珠区",
+    "address": "仑头路·T28新麓里南区",
+    "tag": "建筑与街拍",
+    "style": "欧式拱廊、室内人像、雨天建筑",
+    "light": "室内｜下午",
+    "transit": "从北山村站或仑头村站一带步行；按地图选南区访客入口。",
+    "walk": "从公开入口进南区，依现场标识乘电梯到公开可达的二层中庭，观察访客与商用空间边界。",
+    "sources": [
+      {
+        "label": "海珠发布·中庭建筑实拍",
+        "url": "https://www.haizhu.gov.cn/zjhz/lyck/content/post_9901933.html"
+      },
+      {
+        "label": "摄影者实地游记·南区二楼",
+        "url": "https://hk.trip.com/moments/detail/guangzhou-152-120122891/"
+      }
+    ],
+    "shots": [
+      {
+        "name": "南区二层喷泉中庭",
+        "stand": "乘电梯到二层后沿可通行连廊找喷泉与连续拱洞的角度。",
+        "subject": "喷泉、拱廊和透光天幕同框，适合拍室内环境人像。",
+        "frame": "1× 横向留拱线，人物站在不占用通路的位置。",
+        "light": "室内｜下午",
+        "referenceUrl": "https://hk.trip.com/moments/detail/guangzhou-152-120122891/",
+        "referenceLabel": "摄影者原帖 · 南区喷泉层"
+      }
+    ]
+  },
+  {
+    "name": "增埗公园",
+    "district": "荔湾区",
+    "address": "福州路8号",
+    "tag": "岭南与古建",
+    "style": "民国园林与工业肌理",
+    "light": "上午｜阴天",
+    "transit": "地铁5号线西村站一带，按地图从福州路步行到入口。",
+    "walk": "从福州路入园看对山园旧宅，再沿公开园路看池塘、石桥与河岸。",
+    "sources": [
+      {
+        "label": "城市园林局·地址与现状",
+        "url": "https://lyylj.gz.gov.cn/attachment/6/6806/6806818/7295518.pdf"
+      },
+      {
+        "label": "对山园和河畔到达资料",
+        "url": "https://www.020kh.com/guangzhou/travel/zengbugongyuan"
+      }
+    ],
+    "shots": [
+      {
+        "name": "对山园旧屋与园内池岸",
+        "stand": "进园后按照对山园旧址与园路标识走，选能同时看见石桥或旧宅的开放岸段。",
+        "subject": "旧园山石、旧墙与水面。阴天更容易保住门窗与砖瓦细节。",
+        "frame": "1×先拍环境，2×取花窗与纹理。",
+        "light": "上午｜阴天",
+        "referenceUrl": "https://www.020kh.com/guangzhou/travel/zengbugongyuan",
+        "referenceLabel": "增埗公园实地导览"
+      }
+    ]
+  },
+  {
+    "name": "大沙河湿地公园",
+    "district": "荔湾区",
+    "address": "海龙街·广州花卉博览园附近的大沙河沿线",
+    "tag": "水岸与湿地",
+    "style": "花卉湿地、河道线条与绿道",
+    "light": "上午｜傍晚",
+    "transit": "按地图选择花卉博览园附近可进入的河岸步道，返程以实际公交停靠点为准。",
+    "walk": "择花博园附近一段公开步道，沿水岸寻找湿地小岛，原路折回。",
+    "sources": [
+      {
+        "label": "广州日报·生态介绍与实拍",
+        "url": "https://huacheng.gz-cmc.com/pages/2020/10/09/8b24fa1604bf49708767da1173779762.html"
+      },
+      {
+        "label": "荔湾区绿地系统规划",
+        "url": "https://www.gz.gov.cn/gzzcwjk/attachment/7/7530/7530403/9405809.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "花卉博览园侧沿河步道",
+        "stand": "在河岸公开路面找一处能看对岸湿地小岛的弯道，离护栏和水沿留安全距离。",
+        "subject": "河道转弯、水中小岛和两岸绿树，花开时可加低矮前景。",
+        "frame": "手机1×横构图让弯道进入画面，午后找偏侧光。",
+        "light": "上午｜傍晚",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2020/10/09/8b24fa1604bf49708767da1173779762.html",
+        "referenceLabel": "广州日报 · 大沙河湿地配图"
+      }
+    ]
+  },
+  {
+    "name": "五眼桥村",
+    "district": "荔湾区",
+    "address": "石围塘街五眼桥村·通福桥一带",
+    "tag": "岭南与古建",
+    "style": "桥涌、街巷与广府日常",
+    "light": "上午｜阴天",
+    "transit": "可从地铁石围塘站一带按地图转公交或走向五眼桥村、通福桥。",
+    "walk": "从石围塘沿河的公开路进入，择一处拱桥看水岸，再沿村边公开道路返回。",
+    "sources": [
+      {
+        "label": "广州日报·五眼桥与通福桥拍摄",
+        "url": "https://huacheng.gz-cmc.com/pages/2020/10/09/8b24fa1604bf49708767da1173779762.html"
+      },
+      {
+        "label": "广州市交通局·石围塘接驳",
+        "url": "https://jtj.gz.gov.cn/attachment/7/7997/7997791/10755456.pdf"
+      }
+    ],
+    "shots": [
+      {
+        "name": "通福桥方向的公共涌边路段",
+        "stand": "从公路侧沿河走，到了拱桥附近在公共步道或桥头取景，避开铁路、车辆和私宅。",
+        "subject": "树荫沿涌排列，桥拱、屋墙和河水可一起入画。",
+        "frame": "1×保留河道引导线，2×强调连续桥洞。",
+        "light": "上午｜阴天",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2020/10/09/8b24fa1604bf49708767da1173779762.html",
+        "referenceLabel": "广州日报 · 五眼桥取景段"
+      }
+    ]
+  }
+]

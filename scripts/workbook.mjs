@@ -101,8 +101,8 @@ const overview = await addSheet({
   headers: ['实拍缩略图','地点','行政区','题材','建议光线','详细位置','适合风格','交通与抵达','游览顺序','已整理机位','资料进度','地图','网页攻略','原图','摄影者与许可','检索来源'],
   widths: [120,177,85,115,125,240,235,315,345,95,100,120,110,120,230,360],
   rows: data.places.map(p => [
-    p.photo ? '' : '暂无站内样片', p.name, p.district, p.tag, p.light, p.address, p.style, p.transit, p.walk,
-    p.shots.length, p.quality, nav(p.nav), link(urlFor('place',p.id),'查看地点页'), photoLink(p.photo, p.referenceUrl),
+    p.photo ? '' : p.referenceUrl ? '参考图见原始出处' : '暂无站内样片', p.name, p.district, p.tag, p.light, p.address, p.style, p.transit, p.walk,
+    p.shots.length, p.quality, nav(p.nav), link(urlFor('place',p.id),'查看地点页'), photoLink(p.photo, p.referenceUrl, p.referenceLabel),
     credit(p.photo), infoText(p.sources),
   ]),
   photoRows: data.places.map(p => p.photo),
