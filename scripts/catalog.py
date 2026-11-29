@@ -434,12 +434,14 @@ def enrich(places):
         if item['name'] in ('广州艺术博物院新馆', '广州艺术博物院（广州美术馆）'):
             item['photoPage'] = COMMONS_FILE + 'File:Exterior,_Guangzhou_Museum_of_Art_20231215-02.jpg'
             for shot in item['shots']:
-                if '室内' in shot['name']:
+                if '室内' in shot['name'] and not (shot.get('angleAdded') or shot.get('angleReviewed')):
                     shot.pop('photoPage', None)
         if item['name'] == '猎德村':
             reference = 'https://huacheng.gz-cmc.com/pages/2024/01/26/SF114483465b8b5e0d9d434b808c7d7c.html'
             item['sources'].insert(0, {'label': '广州日报 · 猎德宗祠群实拍', 'url': reference})
             for shot in item['shots']:
+                if shot.get('angleAdded') or shot.get('angleReviewed'):
+                    continue
                 shot['referenceUrl'] = reference
                 shot['referenceLabel'] = '广州日报 · 猎德宗祠群照片组'
         page = wiki.get(item['name'])
@@ -566,6 +568,45 @@ def add_attachment_shots(places):
     return count
 
 
+def apply_angle_reviews(places):
+    by_id = {item['id']: item for item in places}
+    review_fields = {'referenceUrl', 'referenceLabel', 'referenceType', 'evidenceLevel', 'evidence',
+                     'basisUrl', 'basisLabel', 'photoPage', 'caption'}
+    for path in sorted((ROOT / 'data').glob('angle-review-*.json')):
+        for entry in json.loads(path.read_text(encoding='utf-8-sig')):
+            place = by_id[entry['placeId']]
+            current = {shot['name']: shot for shot in place['shots']}
+            for review in entry.get('reviews', []):
+                name = review['shotName']
+                shot = current[name]
+                updates = {key: value for key, value in review.items() if key in review_fields and value}
+                if not updates.get('evidence') or not (updates.get('referenceUrl') or updates.get('photoPage') or updates.get('basisUrl')):
+                    raise ValueError(f'{path.name}: {place["name"]} 的 {name} 缺少复核说明或来源')
+                if shot.get('angleReviewed') or shot.get('referenceUrl') or shot.get('photoPage'):
+                    raise ValueError(f'{path.name}: {place["name"]} 的 {name} 已有参考或已复核')
+                shot.pop('referenceKind', None)
+                shot.update(updates, angleReviewed=True)
+            added = entry.get('shots', [])
+            if added:
+                validate_shots(path, place['name'], [*place['shots'], *added])
+                for shot in added:
+                    shot['angleAdded'] = True
+                place['shots'].extend(added)
+                place['quality'] = '详查'
+
+
+def link_angle_aliases(places):
+    path = ROOT / 'data' / 'angle-aliases.json'
+    if not path.is_file():
+        return
+    by_id = {item['id']: item for item in places}
+    for alias_id, guide_id in json.loads(path.read_text(encoding='utf-8-sig')).items():
+        alias, guide = by_id[alias_id], by_id[guide_id]
+        if alias['shots'] or not guide['shots'] or alias['district'] != guide['district']:
+            raise ValueError(f'{path.name}: {alias_id} 与 {guide_id} 的机位关联有误')
+        alias['angleAliasId'] = guide_id
+
+
 def build(skip_images):
     CACHE.mkdir(exist_ok=True)
     baseline = published_baseline(make_places())
@@ -583,13 +624,15 @@ def build(skip_images):
         ids.add(unique)
         item['id'] = unique
     supplements = add_attachment_shots(places)
+    apply_angle_reviews(places)
+    link_angle_aliases(places)
     if not skip_images:
         enrich(places)
     for item in places:
         item['nav'] = map_link(item['name'], item['district'])
         for shot in item['shots']:
             shot['nav'] = map_link(item['name'], item['district'], shot)
-            if item.get('edition') or shot.get('importBatch'):
+            if item.get('edition') or shot.get('importBatch') or shot.get('angleAdded'):
                 shot['navPrecision'] = ('coordinate' if '/marker?' in shot['nav'] else
                                         'landmark' if shot.get('mapName') else 'place')
     aliases = {p['name']: p['id'] for p in places}
@@ -602,7 +645,7 @@ def build(skip_images):
     shots = [shot for item in places for shot in item['shots']]
     shot_photos = sum(bool(shot.get('photo')) for shot in shots)
     originals = sum(bool(shot.get('referenceUrl') or shot.get('photoPage')) and not shot.get('photo') for shot in shots)
-    expansion_shots = [shot for item in expansion for shot in item['shots']]
+    expansion_shots = [shot for item in expansion for shot in item['shots'] if not shot.get('angleAdded')]
     imports = [item for item in expansion if item.get('importBatch')]
     data = {'places': places, 'routes': routes, 'counts': {'places': len(places), 'shots': len(shots),
              'photos': photos_count, 'shotPhotos': shot_photos, 'originals': originals,
@@ -611,8 +654,15 @@ def build(skip_images):
              'expansionWithFive': sum(len(p['shots']) >= 5 for p in expansion),
              'expansionWithTwenty': sum(len(p['shots']) >= 20 for p in expansion),
              'importedPlaces': len(imports),
-             'importedShots': sum(len(p['shots']) for p in imports),
+             'importedShots': sum(not shot.get('angleAdded') for item in imports for shot in item['shots']),
              'attachmentShots': supplements,
+             'angleAdded': sum(bool(shot.get('angleAdded')) for shot in shots),
+             'angleReviewed': sum(bool(shot.get('angleReviewed')) for shot in shots),
+             'angleReviewedWithMedia': sum(bool(shot.get('angleReviewed') and
+                 (shot.get('photo') or shot.get('referenceUrl') or shot.get('photoPage'))) for shot in shots),
+             'anglePlaces': sum(any(s.get('angleAdded') or s.get('angleReviewed') for s in item['shots'])
+                                for item in places),
+             'angleAliases': sum('angleAliasId' in item for item in places),
              'detailed': sum(p['quality'] == '详查' for p in places)}, 'updated': '2026-11-30'}
     out = DOCS / 'data.json.new'
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')

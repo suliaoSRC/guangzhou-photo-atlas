@@ -1,0 +1,978 @@
+[
+  {
+    "placeId": "li-wan-ji-du-jiao-sha-mian-tang",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "许可参观时的礼拜堂后排",
+        "stand": "礼拜堂允许参观且没有聚会时，站在后排过道靠墙一侧朝前。",
+        "subject": "成列木椅、拱窗和尽头的讲台。",
+        "frame": "用长椅两侧充当引导线，亮窗靠上，保留一小截前景椅背。",
+        "light": "白天室内自然光，关闭闪光。",
+        "mapName": "基督教沙面堂 许可参观时的礼拜堂后排",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Christ_church_shamian.JPG",
+        "referenceLabel": "Wikimedia Commons · 从礼拜堂后方向讲台看",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Christ_church_shamian.JPG",
+        "caption": "Wikimedia Commons · 从礼拜堂后方向讲台看",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "照片里能看见两排木椅之间的视线、尽头窗洞和讲台；入内取决于教堂安排。"
+      }
+    ]
+  },
+  {
+    "placeId": "tian-he-dong-fang-bao-tai-gou-wu-guang-chang",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "B1层广州东站连接口",
+        "stand": "在商场与车站相连的B1层行人通道，从指示牌外侧沿廊道看向店面。",
+        "subject": "换乘标志、沿廊店铺和乘客。",
+        "frame": "把上方B1指示牌留完整，向通道中央消失点取景。",
+        "light": "室内顶灯均匀的营业时段，避开客流高峰。",
+        "mapName": "东方宝泰购物广场 B1层广州东站连接口",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_%E5%A4%A9%E6%B2%B3%E5%8D%80_Tianhe_%E6%9D%B1%E6%96%B9%E5%AF%B6%E6%B3%B0_PoPark_Mall_East_Metro_Station_B1_exit_and_entrance_October_2024_R12S.jpg",
+        "referenceLabel": "Wikimedia Commons · 东站B1过渡通道",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E5%BB%A3%E5%B7%9E_Guangzhou_%E5%A4%A9%E6%B2%B3%E5%8D%80_Tianhe_%E6%9D%B1%E6%96%B9%E5%AF%B6%E6%B3%B0_PoPark_Mall_East_Metro_Station_B1_exit_and_entrance_October_2024_R12S.jpg",
+        "caption": "Wikimedia Commons · 东站B1过渡通道",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "已看图，B1出口导视悬在通道上方，商场店面位于侧边；与地面开敞广场是两个位置。"
+      }
+    ]
+  },
+  {
+    "placeId": "tian-he-zhu-jiang-xin-cheng-lv-ke-zi-dong-shu-song-xi-tong",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "车厢中段门侧",
+        "stand": "进入APM列车后，从中段客门旁的允许站立区朝车内看。",
+        "subject": "纵向排列的扶手、侧座及贯通的客室。",
+        "frame": "选一排扶手作近景，地板过道留在画面中心，镜头避开乘客正脸。",
+        "light": "车厢照明，无需闪光。",
+        "mapName": "珠江新城旅客自动输送系统 车厢中段门侧",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_APM_Train_%28M1A010%29%2C_Guangzhou_Metro_20230701.jpg",
+        "referenceLabel": "Wikimedia Commons · APM列车M1A010客室",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Interior_of_APM_Train_%28M1A010%29%2C_Guangzhou_Metro_20230701.jpg",
+        "caption": "Wikimedia Commons · APM列车M1A010客室",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "已看图，记录自乘客区朝车厢内部的视角，主体为立柱、座椅与侧门。"
+      }
+    ]
+  },
+  {
+    "placeId": "li-wan-jin-lun-hui-guan",
+    "reviews": [
+      {
+        "shotName": "第一进开放通道",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2021/02/05/e6d7082df8c841d4aaf053fab816010f.html",
+        "referenceLabel": "会馆活化现场 · 门厅及内向廊道",
+        "evidenceLevel": "同场景参考",
+        "evidence": "看过会馆内向照片，屋檐、柱列和后方厅堂都可辨认；门厅展陈与位置可能随档期更改。"
+      },
+      {
+        "shotName": "天井边缘",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2021/02/05/e6d7082df8c841d4aaf053fab816010f.html",
+        "referenceLabel": "会馆活化现场 · 天井石铺地与两侧廊柱",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "照片从开放的一侧看中央露天空地，石铺地、柱列和后方厅堂同框。"
+      },
+      {
+        "shotName": "后向厅堂开放边界",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2021/02/05/e6d7082df8c841d4aaf053fab816010f.html",
+        "referenceLabel": "活化开放报道 · 庭院内的后向厅堂",
+        "evidenceLevel": "同场景参考",
+        "evidence": "照片隔着天井拍向厅堂，能对照建筑主体及通道尺度；从厅前反向拍的角度仍需现场选择。"
+      }
+    ],
+    "shots": [
+      {
+        "name": "临街文物牌旁",
+        "stand": "在锦纶会馆的临街开放空间找黑色文保碑，站在碑外侧。",
+        "subject": "标有锦纶会馆的文保牌与前方绿篱。",
+        "frame": "正拍完整碑题，低矮绿植留在下方，上缘不截去文物标识。",
+        "light": "阴天或正面无强反射的上午。",
+        "mapName": "锦纶会馆 临街文物牌旁",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Jinlun_Guild_Hall_20220204-01.jpg",
+        "referenceLabel": "Wikimedia Commons · 锦纶会馆保护碑",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Jinlun_Guild_Hall_20220204-01.jpg",
+        "caption": "Wikimedia Commons · 锦纶会馆保护碑",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "已看图，黑底金字的保护牌和前方绿篱能够确认主体，位置与站在会馆正门拍轴线不同。"
+      }
+    ]
+  },
+  {
+    "placeId": "li-wan-bao-yuan-lu",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "窄巷中看宝源路旧民居的装饰窗",
+        "stand": "从宝源路公共巷道中、旧民居窄立面的一侧向上看。",
+        "subject": "楼上突出墙面的装饰窗、狭窄的天井式视野。",
+        "frame": "稍倾相机向上，保留一侧相邻楼体；靠公共通道边避免挡住进出居民。",
+        "light": "柔光阴天，避免最上方天空过曝。",
+        "mapName": "宝源路 窄巷中看宝源路旧民居的装饰窗",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Baoyuan_Lu_20211019.153643.jpg",
+        "referenceLabel": "Wikimedia Commons · 宝源路旧宅窗饰",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Baoyuan_Lu_20211019.153643.jpg",
+        "caption": "Wikimedia Commons · 宝源路旧宅窗饰",
+        "evidenceLevel": "同场景参考",
+        "evidence": "图中清楚显示旧宅窗饰和两侧夹墙，原作者未给门牌，沿相同公共街道寻找可视位置。"
+      }
+    ]
+  },
+  {
+    "placeId": "li-wan-feng-yuan-jie-li-shi-jie-xiang",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "逢源大街临街旧宅外",
+        "stand": "站在逢源大街可公共通行的一侧，斜望带上层窗列的旧住宅。",
+        "subject": "临街门墙、楼上窗框与树冠阴影。",
+        "frame": "把楼下的围界与上方立面同框，保持窗框垂直，住户窗内不入镜。",
+        "light": "上午柔光，或高云覆盖的白天。",
+        "mapName": "逢源街历史街巷 逢源大街临街旧宅外",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Fengyuan_Da_Jie_20230417.124254.jpg",
+        "referenceLabel": "Wikimedia Commons · 逢源大街街面住宅",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Liwan_Fengyuan_Da_Jie_20230417.124254.jpg",
+        "caption": "Wikimedia Commons · 逢源大街街面住宅",
+        "evidenceLevel": "同场景参考",
+        "evidence": "已查看逢源大街实拍，房屋、院墙与树枝可辨；具体摄影位置仍以今天的公共巷道为准。"
+      }
+    ]
+  },
+  {
+    "placeId": "li-wan-shuang-qiao-gong-yuan",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "珠江西桥上桥处彩绘墙",
+        "stand": "从坦尾地铁站往双桥路走，在通往珠江西桥方向的开放人行道停步，围蔽时从外侧观看。",
+        "subject": "挡墙上的立体彩绘与双桥道路走向。",
+        "frame": "站在墙的斜前方，让图案与街道依次退向远端，避开非机动车行驶线。",
+        "light": "上午散射光或阴天。",
+        "mapName": "双桥公园 珠江西桥上桥处彩绘墙",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2022/01/12/642403b887614dc8a9e6e777c2f5c95e.html",
+        "referenceLabel": "广州日报花城+ · 双桥路上桥处彩绘墙",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "原报道标明拍在双桥路往珠江西桥的上桥处，并附整面墙及局部照片。围蔽改造可能改变开放范围。"
+      },
+      {
+        "name": "桥下砾石和公共坐凳外缘",
+        "stand": "沿开放步行路线到桥下的休憩区，站在砾石铺地外。",
+        "subject": "有节奏的桥柱、公共坐凳与桥下空间。",
+        "frame": "斜对桥柱留出连排支撑，将坐凳放在靠近画面底部的位置。",
+        "light": "白天桥下有反射光时。",
+        "mapName": "双桥公园 桥下砾石和公共坐凳外缘",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2022/01/12/642403b887614dc8a9e6e777c2f5c95e.html",
+        "referenceLabel": "广州日报花城+ · 桥下砾石与公共坐凳",
+        "evidenceLevel": "档案实拍",
+        "evidence": "2022年现场图明确拍到桥下改造后的砾石和坐凳，勿进入施工围挡。"
+      },
+      {
+        "name": "坦尾地铁广场雕塑外侧",
+        "stand": "从坦尾站到地铁广场，在“双桥烟雨·双兰汇心”雕塑外的公共路面回望。",
+        "subject": "两片金属叶状构架交错形成的地标。",
+        "frame": "横向移到两片叶子不会互相遮完的位置，等行人走过雕塑底座。",
+        "light": "下午侧光；灯光和喷雾随现场。",
+        "mapName": "双桥公园 坦尾地铁广场雕塑外侧",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2022/01/12/642403b887614dc8a9e6e777c2f5c95e.html",
+        "referenceLabel": "广州日报花城+ · 双桥烟雨雕塑",
+        "evidenceLevel": "同场景参考",
+        "evidence": "原图末段单独展示雕塑，位于公园邻接的地铁广场。"
+      }
+    ]
+  },
+  {
+    "placeId": "hai-zhu-zhu-jiang-pa-ti-pi-jiu-wen-hua-chuang-yi-yi-shu-qu-zhu-jiang-ying-bo-guo-ji-pi-jiu-bo-wu-guan",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "博物馆与旧厂房交接的公共外场",
+        "stand": "从磨碟沙大街118号到馆外，在允许站立的厂区道路侧面观察。",
+        "subject": "工业建筑、管道与今天的啤酒文化展示场所。",
+        "frame": "保留建筑顶部的工业构件和靠近地面的参观入口，构成上下两层。",
+        "light": "下午斜光，或阴天。",
+        "mapName": "珠江琶醍啤酒文化创意艺术区（珠江--英博国际啤酒博物馆） 博物馆与旧厂房交接的公共外场",
+        "referenceUrl": "https://www.gzzx.gov.cn/xxyd/gywhyc/202309/t20230921_163849.htm",
+        "referenceLabel": "广州市政协 · 珠江啤酒厂工业遗产图文",
+        "evidenceLevel": "同场景参考",
+        "evidence": "图文记录珠江啤酒厂与博物馆的工业环境。厂区结构相对应，公共外场站位为建议。"
+      },
+      {
+        "name": "世界啤酒文化展区入口",
+        "stand": "按预约入馆后，从解释世界啤酒文化的展厅入口侧边观察。",
+        "subject": "啤酒发展史及展厅里呈现的器物与文字。",
+        "frame": "用展题交代主题，再从玻璃一侧拍允许摄影的一件器物和展签。",
+        "light": "室内展灯，关闭闪光。",
+        "mapName": "珠江琶醍啤酒文化创意艺术区（珠江--英博国际啤酒博物馆） 世界啤酒文化展区入口",
+        "basisUrl": "https://www.gzass.gd.cn/whzc/wenhuasheshi/bowuguan/219.html",
+        "evidenceLevel": "文字建议",
+        "evidence": "馆介核对了展览内容；未定位到能对应此入口方向的原图。入馆按运营方当日预约安排。"
+      },
+      {
+        "name": "厂房参观走廊的开放段",
+        "stand": "仅在当日导览允许时从博物馆进入参观走廊，停在不挡队伍的位置。",
+        "subject": "走廊与生产展示区之间的观察视线。",
+        "frame": "沿走廊方向取一张远景，再用允许观察的设备作近景，不触摸设施。",
+        "light": "室内环境光。",
+        "mapName": "珠江琶醍啤酒文化创意艺术区（珠江--英博国际啤酒博物馆） 厂房参观走廊的开放段",
+        "basisUrl": "https://you.ctrip.com/sight/guangzhou152/1407187.html",
+        "evidenceLevel": "文字建议",
+        "evidence": "参观走廊由游览资料识别，具体玻璃视窗角度未取得对应样片。"
+      }
+    ]
+  },
+  {
+    "placeId": "hai-zhu-guang-zhou-shi-yong-sheng-dong-hua-ke-ji-guan-lv-you-qu",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "动画作品展示墙前",
+        "stand": "预约入馆后走到咏声作品展示墙，靠墙的一端站立。",
+        "subject": "众多动画角色、作品名称与连续的墙面。",
+        "frame": "用斜角收下整个作品序列，让角色逐一排开；有学生团时避免拍摄孩子正脸。",
+        "light": "室内展陈照明。",
+        "mapName": "广州市咏声动画科技馆旅游区 动画作品展示墙前",
+        "referenceUrl": "https://www.sohu.com/a/432271153_120091004",
+        "referenceLabel": "信息时报小记者 · 参观作品展示墙",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "原文照片图注指出作品展示墙，可对照墙面和参观方向。"
+      },
+      {
+        "name": "模拟配音体验操作区侧边",
+        "stand": "有预约或活动开放时，先获讲解员同意，在参与者身后的侧方观察。",
+        "subject": "配音话筒、屏幕和参与者录音的动作。",
+        "frame": "把话筒与屏幕放在相邻位置，画面中保留一双正在操作的手。",
+        "light": "室内常亮灯，避免闪光。",
+        "mapName": "广州市咏声动画科技馆旅游区 模拟配音体验操作区侧边",
+        "referenceUrl": "https://www.sohu.com/a/432271153_120091004",
+        "referenceLabel": "信息时报小记者 · 模拟为动画人物配音",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道图注明确为模拟配音环节，设备位置及准入随场次安排。"
+      },
+      {
+        "name": "互动体验区的观众侧",
+        "stand": "按工作人员指引停在AR、VR互动区的观众边界，避开使用者活动范围。",
+        "subject": "现实动作与动画显示画面的对应。",
+        "frame": "从侧后方同时保留屏幕和手势；使用者未同意时只拍设备。",
+        "light": "室内屏幕和环境混合光。",
+        "mapName": "广州市咏声动画科技馆旅游区 互动体验区的观众侧",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2020/12/23/47d8c54bacd64494aab9b1e054fc72e1.html",
+        "referenceLabel": "希望工程南粤会亲活动 · 数字动画互动组图",
+        "evidenceLevel": "同场景参考",
+        "evidence": "本馆活动报道连续展示数字动画体验、互动装置及IP展示，为同类展区参考。"
+      }
+    ]
+  },
+  {
+    "placeId": "tian-he-guang-dong-sheng-fang-zhi-guan-lv-you-qu",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "一楼省情大沙盘边",
+        "stand": "从一楼入馆后到省情大沙盘可停留一侧，沿展示边界站立。",
+        "subject": "广东地形沙盘与后方省情展览。",
+        "frame": "镜头稍高于展台，用沙盘外缘带向背后的说明。",
+        "light": "室内展灯，勿用闪光。",
+        "mapName": "广东省方志馆旅游区 一楼省情大沙盘边",
+        "referenceUrl": "https://fzb.ankang.gov.cn/Content-2663726.html",
+        "referenceLabel": "地方志部门展馆图集 · 一楼省情大沙盘",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "图集分别注明楼层与被摄地物，第一幅为大沙盘。"
+      },
+      {
+        "name": "二楼镬耳屋文化长廊入口",
+        "stand": "上到二楼，停在镬耳屋造型长廊的入口外侧。",
+        "subject": "岭南镬耳屋轮廓与延伸的展览通道。",
+        "frame": "让廊道开口叠在远处，近端的屋脊造型保留完整。",
+        "light": "室内展灯。",
+        "mapName": "广东省方志馆旅游区 二楼镬耳屋文化长廊入口",
+        "referenceUrl": "https://fzb.ankang.gov.cn/Content-2663726.html",
+        "referenceLabel": "地方志部门展馆图集 · 二楼镬耳屋造型文化长廊",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "第二幅照片与二楼长廊标题相邻，可据造型辨认。"
+      },
+      {
+        "name": "三楼改革开放大事记展墙前",
+        "stand": "到三楼改革开放大事记的展线外侧，沿展墙开始处拍向后方。",
+        "subject": "年表、展板与参观动线。",
+        "frame": "横幅留出较长的一段展陈，让年代顺序可以读出来。",
+        "light": "室内展灯。",
+        "mapName": "广东省方志馆旅游区 三楼改革开放大事记展墙前",
+        "referenceUrl": "https://fzb.ankang.gov.cn/Content-2663726.html",
+        "referenceLabel": "地方志部门展馆图集 · 三楼大事记展区",
+        "evidenceLevel": "同场景参考",
+        "evidence": "原页第三幅配图明确标识三楼展区。具体展板与陈列可能调整。"
+      },
+      {
+        "name": "四楼专题展厅入口",
+        "stand": "到四楼当日开放的专题展厅，在展题前或入口侧边停步。",
+        "subject": "专题展厅空间与展题入口。",
+        "frame": "选一条门框或展墙作为近景，不挡观众，拍摄受限制的作品留在画面外。",
+        "light": "展厅照明。",
+        "mapName": "广东省方志馆旅游区 四楼专题展厅入口",
+        "referenceUrl": "https://fzb.ankang.gov.cn/Content-2663726.html",
+        "referenceLabel": "地方志部门展馆图集 · 四楼专题展览厅",
+        "evidenceLevel": "档案实拍",
+        "evidence": "图集展示四楼展厅旧貌；主题展随档期变化，现场以标识为准。"
+      }
+    ]
+  },
+  {
+    "placeId": "tian-he-guang-zhou-shi-gou-shu-zhong-xin-jing-qu",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "天河路正门外",
+        "stand": "从体育西路站步行至天河路123号，站在购书中心门外的公共步行面。",
+        "subject": "书店大门、人群与临街门头。",
+        "frame": "稍退到能容纳整个门头的位置，避免占用出入口。",
+        "light": "白天柔光或门内亮灯时。",
+        "mapName": "广州市购书中心景区 天河路正门外",
+        "referenceUrl": "https://m.gzmama.com/thread-4828839-1-1.html",
+        "referenceLabel": "广州妈妈网作者游记 · 购书中心正门照片",
+        "evidenceLevel": "档案实拍",
+        "evidence": "作者明示在正门取景并附图。街面与招牌样式可能调整。"
+      },
+      {
+        "name": "首层中庭长轴",
+        "stand": "进入首层后，在中庭书架与通行区交界处抬头。",
+        "subject": "贯穿多层的空间、树形柱与上方天花。",
+        "frame": "先用竖幅沿柱子向上拍，再站远一点使书架和上层构件同时可见。",
+        "light": "白天中庭自然光混合室内照明。",
+        "mapName": "广州市购书中心景区 首层中庭长轴",
+        "referenceUrl": "https://m.thepaper.cn/newsDetail_forward_29827535",
+        "referenceLabel": "天河发布 · 购书中心首层中庭实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道逐层介绍中庭与树形装饰，正文在首层、上层描述旁有现场配图。"
+      },
+      {
+        "name": "六楼天河区图书馆分馆窗边",
+        "stand": "依分馆开放安排上六楼，在玻璃幕墙前阅览区的通道靠里一侧停下。",
+        "subject": "自然光中的阅览桌椅与城市场景。",
+        "frame": "从桌位旁侧拍自己的书页和外部建筑轮廓，读者面孔不入镜。",
+        "light": "白天侧窗光。",
+        "mapName": "广州市购书中心景区 六楼天河区图书馆分馆窗边",
+        "basisUrl": "https://gz.bendibao.com/news/2024422/content349777.shtml",
+        "evidenceLevel": "文字建议",
+        "evidence": "地址和靠玻璃幕墙布置阅览席位有资料可查，未获得可确认这一张构图的样片。"
+      }
+    ]
+  },
+  {
+    "placeId": "tian-he-yu-sha-tan-cun",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "渔北路207号民居南立面对街",
+        "stand": "到渔北路207号传统民居，在其南侧开放村道边找能看到完整墙面的站点。",
+        "subject": "客家民居正面、门套与相邻屋顶。",
+        "frame": "保留地面和屋脊，让窄街中的住宅尺度清楚可辨。",
+        "light": "上午柔光或薄云天气。",
+        "mapName": "渔沙坦村 渔北路207号民居南立面对街",
+        "referenceUrl": "https://www.thnet.gov.cn/attachment/7/7924/7924667/10520164.pdf#page=55",
+        "referenceLabel": "天河区传统风貌建筑图则 · 第55页207号南立面",
+        "evidenceLevel": "档案实拍",
+        "evidence": "图则明确区分207号与211号，对南立面及保护构件有标注。只在村道观看。"
+      },
+      {
+        "name": "渔北路211号民居外缘",
+        "stand": "从207号按街牌步行至211号，在公共村道看另一组民居外观。",
+        "subject": "双堂一横屋建筑的外墙轮廓和相邻角楼关系。",
+        "frame": "顺墙向巷深处拍，让近处门套和远处屋顶错开。",
+        "light": "上午柔光或薄云天气。",
+        "mapName": "渔沙坦村 渔北路211号民居外缘",
+        "referenceUrl": "https://www.thnet.gov.cn/attachment/7/7924/7924667/10520164.pdf#page=54",
+        "referenceLabel": "天河区保护图则 · 第54页两处民居和保护范围图",
+        "evidenceLevel": "档案实拍",
+        "evidence": "同页单列211号现状照片和周边定位图，可据建筑位置辨认。"
+      },
+      {
+        "name": "楼角西街李氏宗祠门前空地",
+        "stand": "从楼角西街9号到宗祠门前，留在公共空地朝第一进拍。",
+        "subject": "门面、屋脊和与街巷衔接的前地。",
+        "frame": "先站远拍下整面祠门，开门时也不拍正在举行的家族活动。",
+        "light": "早晨侧光或阴天。",
+        "mapName": "渔沙坦村 楼角西街李氏宗祠门前空地",
+        "basisUrl": "https://wglj.gz.gov.cn/attachment/7/7533/7533274/9421770.pdf",
+        "evidenceLevel": "文字建议",
+        "evidence": "考古调查给出楼角西街9号及祠堂格局，没有用航拍照片冒充从门前可见的效果。"
+      }
+    ]
+  },
+  {
+    "placeId": "li-wan-guang-zhou-tie-lu-bo-wu-guan",
+    "reviews": [
+      {
+        "shotName": "硬座车厢站台侧",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2023/05/18/5599eb062dc444a588b796a92c9b628b.html",
+        "referenceLabel": "现场组图 · 站台旁的绿皮客车",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道末段可看到停靠在站台边的绿皮客车和站台雨棚。照片从车尾斜侧取景，适合作为在站台侧拍车厢的参照。"
+      },
+      {
+        "shotName": "窄轨铁路长廊",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2023/05/18/5599eb062dc444a588b796a92c9b628b.html",
+        "referenceLabel": "铁路博物馆露天改造图集 · 窄轨长廊",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "报道说明把原有窄轨铁路改为露天景观，现场照片从入口沿轨道往里拍，能看到连续展陈结构。"
+      },
+      {
+        "shotName": "列车方向牌墙",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2023/05/18/5599eb062dc444a588b796a92c9b628b.html",
+        "referenceLabel": "露天景观照片 · 成排列车方向牌",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "已查看墙面实拍，方向牌按行铺在长墙上，作者站在墙一侧沿纵深拍摄。"
+      }
+    ],
+    "shots": [
+      {
+        "name": "机车动轮雕塑外沿",
+        "stand": "进入铁路博物馆露天展区后，在由多组红色动轮组成的雕塑一旁站立，沿轮组方向看。",
+        "subject": "金属轮、连杆与远处园区旧建筑。",
+        "frame": "把机位放到最前一组轮子的侧面，等远处路人走入留白显示物件尺度。",
+        "light": "上午或低角度侧光。",
+        "mapName": "广州铁路博物馆 机车动轮雕塑外沿",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2022/05/18/aaf9a0a2513148c09f0b2ea84335ae6e.html",
+        "referenceLabel": "开馆现场 · 露天红色机车动轮雕塑",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "实拍能看见轮组、连杆与后方园区，并非进入轨道摆拍。"
+      }
+    ]
+  },
+  {
+    "placeId": "hai-zhu-ling-nan-hua-pai-ji-nian-guan",
+    "reviews": [
+      {
+        "shotName": "馆门前",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2024/10/25/SF1281528229cff5ff33fd4eddb29d77.html",
+        "referenceLabel": "广州日报走访 · 临水门亭与馆名入口",
+        "evidenceLevel": "同场景参考",
+        "evidence": "记者从高处记录门亭与长轴入口，地面站位比图中低。可用白色门亭、水面和正面轴线辨认主体。"
+      },
+      {
+        "shotName": "展览序厅",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2024/10/25/SF1281528229cff5ff33fd4eddb29d77.html",
+        "referenceLabel": "广州日报探馆 · 一层展览空间",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道介绍焕新后的一层空间，照片能见斜展墙、入口与陈列界面；没有把其他楼层的照片标成序厅正面。"
+      },
+      {
+        "shotName": "展墙转角",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2024/10/25/SF1281528229cff5ff33fd4eddb29d77.html",
+        "referenceLabel": "广州日报探馆 · 斜展墙与展线",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "实拍中参观者位于展墙一端，作品与下一段展墙前后相接；可借鉴两面墙相交时留出的视线。"
+      }
+    ],
+    "shots": [
+      {
+        "name": "三层文献展台边",
+        "stand": "获准参观时到三层文献展区，在由原护栏改出的展台旁站定。",
+        "subject": "低处的文献展台、后方墙上作品与参观者。",
+        "frame": "将近处文献保留在画面一角，把焦点放在远处正在阅读的身影；是否可拍文献依馆规。",
+        "light": "室内均匀展灯。",
+        "mapName": "岭南画派纪念馆 三层文献展台边",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2024/10/25/SF1281528229cff5ff33fd4eddb29d77.html",
+        "referenceLabel": "广州日报探馆 · 三层文献展台",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "现场实拍中可见近处低展台和远处展墙，配文解释了原护栏改作展台的做法。"
+      }
+    ]
+  },
+  {
+    "placeId": "li-wan-shi-min-qiao",
+    "reviews": [
+      {
+        "shotName": "时敏广场临水边",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2023/12/29/1f3d90262c0b465683b7ecbbc38e906d.html",
+        "referenceLabel": "信息时报现场图 · 时敏广场",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "已看有“时敏广场”图注的照片，广场边的石刻、地面与后方绿化在同一视野。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "hai-zhu-mo-die-sha-gong-yuan",
+    "reviews": [
+      {
+        "shotName": "林下步道",
+        "referenceUrl": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/lyjd/smgy/content/post_9093943.html",
+        "referenceLabel": "海珠区公园图集 · 树下彩色园道",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "园方照片沿树荫向有彩色铺装的步道拍摄，园树与曲线的相对位置清晰。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "tian-he-zheng-jia-yu-lin-sheng-tai-zhi-wu-yuan",
+    "reviews": [
+      {
+        "shotName": "天空步道",
+        "referenceUrl": "https://sthjj.gz.gov.cn/gzdt/content/post_10260125.html",
+        "referenceLabel": "广州市生态环境局 · 植被间的高架步道",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "已看原页“正佳雨林生态植物园”实拍，可见人沿狭窄高架步道穿过密植雨林。观赏边界按园方管理。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "tian-he-zheng-jia-ji-di-hai-yang-shi-jie",
+    "reviews": [
+      {
+        "shotName": "海洋剧场观众席",
+        "referenceUrl": "https://www.douyin.com/video/7706742011702153615",
+        "referenceLabel": "抖音原作 · 从观众区看美人鱼与鳐鱼",
+        "evidenceLevel": "具体机位视频",
+        "evidence": "作品明确标注正佳极地海洋世界与水下表演主体，可参考观演区朝水体拍摄的关系；无法据此确定座位排数。"
+      },
+      {
+        "shotName": "水母长廊",
+        "referenceUrl": "https://you.ctrip.com/travels/guangzhou152/3961991.html",
+        "referenceLabel": "奋斗中的羊游记 · 幻彩水母长廊通道与水母",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "已看原作者在“幻彩水母长廊”标题下的正面走廊图、侧面水母近景；对应从通道一端拍长度的构图。"
+      },
+      {
+        "shotName": "白鲸展示窗",
+        "referenceUrl": "https://www.kkday.com/zh-cn/product/156167?cid=12722&ud1=Xiaoliuqiu&us2=Scooter",
+        "referenceLabel": "正佳极地海洋世界展区图册 · 白鲸与潜水员",
+        "evidenceLevel": "同场景参考",
+        "evidence": "该场馆产品页单列白鲸水下互动的展区图片，可用于观察玻璃前能拍到的动物姿态；水下主体及能见度随场次而变。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "tian-he-tian-he-nan-yi-lu-liu-yun-xiao-qu",
+    "reviews": [
+      {
+        "shotName": "天河南一路入巷口",
+        "referenceUrl": "https://www.douyin.com/video/7693870470051766643",
+        "referenceLabel": "抖音街拍 · 体育西路地铁口与天河南一路商业街",
+        "evidenceLevel": "具体机位视频",
+        "evidence": "作者在标题明确标记地铁口与天河南一路商业街，作为进入社区前的街面参照；不推断未标注的巷号。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "tian-he-zheng-jia-zi-ran-ke-xue-bo-wu-guan",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "恐龙蛋化石展示区的观众侧",
+        "stand": "在馆内允许近距离观看化石的展区，从客流后方等工作人员示意再靠近。",
+        "subject": "恐龙蛋化石的表面形态与参观者的尺度。",
+        "frame": "不触碰展品，除非馆方明确安排互动环节；把展签与化石各拍一张便于辨认。",
+        "light": "展厅灯光，不使用闪光。",
+        "mapName": "正佳自然科学博物馆 恐龙蛋化石展示区的观众侧",
+        "referenceUrl": "https://www.douyin.com/video/7711620147065655946",
+        "referenceLabel": "抖音参观原作 · 近距离观察恐龙蛋化石",
+        "evidenceLevel": "具体机位视频",
+        "evidence": "原作标注本馆和恐龙蛋化石，示范的是当次互动距离，不代表常态可以触碰展品。"
+      }
+    ]
+  },
+  {
+    "placeId": "hai-zhu-guang-zhou-shui-bo-yuan",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "园内科普场馆入口外",
+        "stand": "到园内参与活动的科普场馆入口前，在开放步道旁朝门廊看，先确认当天可通行范围。",
+        "subject": "立面的展馆入口与参观人员集合区域。",
+        "frame": "拍一张有入口和园路的环境照，再沿廊下寻找明暗过渡；避免近拍研学儿童。",
+        "light": "上午或阴天门廊受光较均匀。",
+        "mapName": "广州水博苑 园内科普场馆入口外",
+        "referenceUrl": "https://swj.gz.gov.cn/swyw/rdxw/content/post_11046826.html",
+        "referenceLabel": "广州市水务局研学记录 · 水博苑参访入口",
+        "evidenceLevel": "档案实拍",
+        "evidence": "报道中的研学团合影摄于有明确门廊的馆前区域，可与现场入口比对；活动当日陈设未必保留。"
+      }
+    ]
+  },
+  {
+    "placeId": "hai-zhu-pa-zhou-gang-ao-ke-yun-kou-an",
+    "reviews": [
+      {
+        "shotName": "会展东站街面",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2023/04/13/1eb2369e746d48ceb6fc74bca124c629.html",
+        "referenceLabel": "记者试航探访 · 带蓝色雨棚的口岸楼外景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "记者从街面拍下口岸楼、蓝色雨棚及外部梯道。站在会展东附近的人行道可据楼体认方向，但资料不能确定摄影者与车站的距离。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "tian-he-tian-he-shi-di-gong-yuan-yuan-da-guan-shi-di-gong-yuan",
+    "reviews": [
+      {
+        "shotName": "文化角入口",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/08/22/d285d8350813493c9e15f0017bb1c14b.html",
+        "referenceLabel": "天河湿地文化角 · 入口的白色墙面与文字",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "已看入口图，场地名称与窗洞都在白色外墙上；沿人行路从一侧能同时读到标识与入口。"
+      },
+      {
+        "shotName": "图书馆公共窗边",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/08/22/d285d8350813493c9e15f0017bb1c14b.html",
+        "referenceLabel": "文化角报道 · 玻璃阅览窗与对岸湖景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "文章专门说明落地窗前的阅读与观景位置，并展示建筑窗面、对岸湖畔。原图并非站在座位上向外拍。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "hai-zhu-huang-pu-yong-bu-xing-qiao",
+    "reviews": [
+      {
+        "shotName": "桥面中段靠江侧",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/09/29/SF1447492348675b2e255f4b528f0cfb.html",
+        "referenceLabel": "通车现场图集 · 桥侧展开的珠江和琶洲楼群",
+        "evidenceLevel": "同场景参考",
+        "evidence": "照片中可辨江面、对岸高楼与临江桥段，有的来自高处；在地面靠江侧可对照相同地物，视线较低。"
+      },
+      {
+        "shotName": "西岸引桥落地点",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/09/29/SF1447492348675b2e255f4b528f0cfb.html",
+        "referenceLabel": "建成实拍 · 黄埔涌两岸与连续的桥面",
+        "evidenceLevel": "同场景参考",
+        "evidence": "现场照片清晰显示弯曲坡道怎样与两岸连接。报道未标摄影者具体所在岸，供桥形与着地点辨认。"
+      },
+      {
+        "shotName": "涌岸公共步道",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/09/29/SF1447492348675b2e255f4b528f0cfb.html",
+        "referenceLabel": "黄埔涌步行桥建成全景 · 横跨涌口的桥身",
+        "evidenceLevel": "同场景参考",
+        "evidence": "组图侧向展示整跨及下方水体，与涌岸看桥是同一主体；摄影高度并不相同。"
+      },
+      {
+        "shotName": "阅江西路的滨江一侧",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/09/29/SF1447492348675b2e255f4b528f0cfb.html",
+        "referenceLabel": "通行现场 · 整体桥线与阅江西路方向",
+        "evidenceLevel": "同场景参考",
+        "evidence": "从全景能看到桥线、近江道路与对岸商务区，可用来核对桥与路的相对位置。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "hai-zhu-bei-dao-chuang-yi-yuan",
+    "reviews": [
+      {
+        "shotName": "园区入口内侧",
+        "referenceUrl": "https://pc.nfnews.com/6327/1789240.html",
+        "referenceLabel": "北岛园区走访 · 带North字样的园口",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "园区入口实拍保留旧工业构件和North字标，机位从通行道路看向入口。"
+      },
+      {
+        "shotName": "仓房门外",
+        "referenceUrl": "https://pc.nfnews.com/6327/1789240.html",
+        "referenceLabel": "北岛园区走访 · 一层门面及树下厂房",
+        "evidenceLevel": "同场景参考",
+        "evidence": "已看园内近照和连续店面外景，门窗与树影可以辨认。不同租户的门脸随时间改变。"
+      },
+      {
+        "shotName": "靠江的仓房端头",
+        "referenceUrl": "https://pc.nfnews.com/6327/1789240.html",
+        "referenceLabel": "北岛旧仓库与珠江的俯视图",
+        "evidenceLevel": "同场景参考",
+        "evidence": "现场图从较高处看旧仓库和江岸，交代厂房临水的一侧；地面的端头机位仅借图辨认方向。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "li-wan-sha-mian-lu-de-sheng-mu-tang",
+    "reviews": [
+      {
+        "shotName": "围界边的窗外",
+        "referenceUrl": "https://k.sina.cn/article_7036150881_p1a363246100100k44g.html",
+        "referenceLabel": "摄影者实拍 · 浅黄侧墙与红色窗扇",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "实拍组图包含沿院墙方向拍摄的侧立面，窗扇与两窗间的墙体清楚可见。"
+      },
+      {
+        "shotName": "门外靠侧面",
+        "referenceUrl": "https://k.sina.cn/article_7036150881_p1a363246100100k44g.html",
+        "referenceLabel": "摄影者实拍 · 正立面、尖拱入口及塔楼",
+        "evidenceLevel": "同场景参考",
+        "evidence": "组图末段从稍偏角度拍入口和塔楼，可辨门洞；门内空间受开放情况影响。"
+      },
+      {
+        "shotName": "大街树下",
+        "referenceUrl": "https://k.sina.cn/article_7036150881_p1a363246100100k44g.html",
+        "referenceLabel": "摄影者实拍 · 树冠中的尖塔",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "图中深色枝叶围住浅黄色塔尖，作者从树下抬头拍摄；树叶遮挡随季节变化。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "tian-he-qing-chuan-su-gong-ci",
+    "reviews": [
+      {
+        "shotName": "宗祠门前空地",
+        "referenceUrl": "https://www.thnet.gov.cn/jjjc/xxgk/gzdt/content/post_10835852.html",
+        "referenceLabel": "车陂街记录 · 晴川苏公祠正面实拍",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "图注明确为晴川苏公祠，红色门口与前部柱列正对镜头，可据此找门前站位。"
+      },
+      {
+        "shotName": "第一进开放门厅",
+        "referenceUrl": "https://www.thnet.gov.cn/jjjc/xxgk/gzdt/content/post_10835852.html",
+        "referenceLabel": "车陂街记录 · 从门前望向第一进",
+        "evidenceLevel": "同场景参考",
+        "evidence": "正面图可见前檐、柱列与向内的门道；所示角度来自门外，并非进入后的反向视图。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "tian-he-qing-he-li-gong-yuan",
+    "reviews": [
+      {
+        "shotName": "猎德大道一侧公园外",
+        "referenceUrl": "https://www.thnet.gov.cn/thdt/mtjj/content/post_10070467.html",
+        "referenceLabel": "天河社区公园评选图集 · 城市高楼前的清和里",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道首张清和里配图可见亭阁、河岸树木和背后住宅，适合对照城市与低矮公园的尺度差。"
+      },
+      {
+        "shotName": "猎德涌临水步道",
+        "referenceUrl": "https://www.thnet.gov.cn/thdt/mtjj/content/post_10070467.html",
+        "referenceLabel": "清和里公园沿水景观照片",
+        "evidenceLevel": "同场景参考",
+        "evidence": "照片包含临水亭阁与树木，从开放岸边也可看见这组建筑；不能据此声称原作者站在当前步道。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "li-wan-xi-yang-ji",
+    "reviews": [
+      {
+        "shotName": "家具陈列通道",
+        "referenceUrl": "https://news.sina.cn/2020-10-01/detail-iivhuipp7441331.d.html",
+        "referenceLabel": "旧物仓探访 · 二楼家具与旧物展示区",
+        "evidenceLevel": "档案实拍",
+        "evidence": "探访照片明确标作二楼，实拍家具间的步行通道和成排陈列；经营方可能已经换址或重新布展。"
+      },
+      {
+        "shotName": "小件展台旁",
+        "referenceUrl": "https://news.sina.cn/2020-10-01/detail-iivhuipp7441331.d.html",
+        "referenceLabel": "旧物仓探访 · 小型钟表及装饰品",
+        "evidenceLevel": "档案实拍",
+        "evidence": "报道照片可见钟表和烛台在台面上并排展示，适合参考金属旧物与室内灯光的关系。陈设不保证相同。"
+      }
+    ],
+    "shots": [
+      {
+        "name": "旧壁钟陈列墙前",
+        "stand": "经营空间允许探访、旧壁钟仍成组展示时，在陈列外侧通道面对墙面。",
+        "subject": "不同形制的老式壁钟排列在同一面墙上。",
+        "frame": "保留钟与钟之间的间距，侧移以避免玻璃表面出现自己的人影。",
+        "light": "室内斜射灯，关闭闪光。",
+        "mapName": "西洋记 旧壁钟陈列墙前",
+        "referenceUrl": "https://news.sina.cn/2020-10-01/detail-iivhuipp7441331.d.html",
+        "referenceLabel": "旧物仓探访 · 西洋记里古老的壁钟",
+        "evidenceLevel": "档案实拍",
+        "evidence": "资料图有明确壁钟图注和整墙实拍。此为历史摆设，先核对当天陈列再前往。"
+      }
+    ]
+  },
+  {
+    "placeId": "li-wan-xi-di-ma-tou",
+    "reviews": [
+      {
+        "shotName": "岸边长廊近码头处",
+        "referenceUrl": "https://m.thepaper.cn/baijiahao_31128118",
+        "referenceLabel": "西堤码头焕新 · 入夜后的江边建筑与船桥",
+        "evidenceLevel": "同场景参考",
+        "evidence": "原组图从较高处俯看灯亮后的码头、沿江楼体和岸线，可作为夜色及码头范围参考。地面长廊的高度较低。"
+      },
+      {
+        "shotName": "码头旁公共平台",
+        "referenceUrl": "https://m.thepaper.cn/baijiahao_31128118",
+        "referenceLabel": "西堤码头焕新 · 灯光中的泊位及浮动设施",
+        "evidenceLevel": "同场景参考",
+        "evidence": "图中码头泊位与江面清楚，摄影者从高处看，开放平台为站在岸上的替代观察位置。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "tian-he-che-bei-gu-cun",
+    "reviews": [
+      {
+        "shotName": "沿河村路",
+        "referenceUrl": "https://static.nfnews.com/content/202104/30/c5193528.html?enterColumnId=85",
+        "referenceLabel": "车陂街图文 · 河岸步行道与龙舟活动",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道实拍靠车陂涌的公共巡河步道与龙舟水域。岸边栏杆和水面可辨，原作未提供具体门牌。"
+      }
+    ],
+    "shots": [
+      {
+        "name": "一水同舟展览馆的龙舟展位外",
+        "stand": "留意车陂村“一水同舟”车陂龙舟文化展览馆当日开放安排，在龙舟展示边界外侧站立。",
+        "subject": "展厅内的龙舟、龙头及民俗资料。",
+        "frame": "从龙头一侧斜拍，让船身带向展厅深处，展签和实物留在两张同组照片中。",
+        "light": "室内展灯，无闪光。",
+        "mapName": "车陂古村 一水同舟展览馆的龙舟展位外",
+        "referenceUrl": "https://www.thnet.gov.cn/jjjc/xxgk/gzdt/content/post_10835852.html",
+        "referenceLabel": "车陂街道图集 · 一水同舟车陂龙舟文化展览馆",
+        "evidenceLevel": "同场景参考",
+        "evidence": "文章在单独的展览馆图注下展示室内龙舟与资料，准入以现场为准。"
+      }
+    ]
+  },
+  {
+    "placeId": "li-wan-li-wan-bo-wu-guan",
+    "reviews": [
+      {
+        "shotName": "逢源北街民俗馆门廊",
+        "referenceUrl": "https://www.lw.gov.cn/zjlw/lwdt/yzlw/content/mpost_9147059.html",
+        "referenceLabel": "荔湾区政府图集 · 西关大屋趟栊门",
+        "evidenceLevel": "同场景参考",
+        "evidence": "馆方把白色墙面、正门和趟栊门实拍单独标注为西关大屋。本图由门外朝内，对应外部入口与门廊主体。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "hai-zhu-sha-yuan-xi-hua-shi-chang",
+    "reviews": [
+      {
+        "shotName": "入口更新片区",
+        "referenceUrl": "https://static.nfnews.com/content/202607/23/c12653593.html?enterColumnId=14",
+        "referenceLabel": "南方+现场组图 · 沙园西华市场牌楼改造前后",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "已看报道对照图，临街市场名称、门头变化、原有摊档和刚更新的入口均可辨认。"
+      },
+      {
+        "shotName": "街边出口",
+        "referenceUrl": "https://static.nfnews.com/content/202607/23/c12653593.html?enterColumnId=14",
+        "referenceLabel": "市场焕新图集 · 临街营业的连续摊铺",
+        "evidenceLevel": "同场景参考",
+        "evidence": "对照图保留人行道、卷闸和两侧门店，可据此判断室内市场与街面衔接的样子；不能据图断言是唯一出口。"
+      },
+      {
+        "shotName": "主通道交会处",
+        "referenceUrl": "https://static.nfnews.com/content/202607/23/c12653593.html?enterColumnId=14",
+        "referenceLabel": "南方+实地走访 · 改造后通道和营业摊位",
+        "evidenceLevel": "同场景参考",
+        "evidence": "记者在市场公共通道访问摊主，能对照顶棚、摊位和行走空间，原图没有标出交叉口朝向。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "li-wan-guang-zhou-1906-ke-ji-yuan",
+    "reviews": [
+      {
+        "shotName": "橙色立面前",
+        "referenceUrl": "https://news.dayoo.com/gzrbrmt/202506/30/170615_54841808.htm",
+        "referenceLabel": "广州日报工业遗产探访 · 橙色连廊及楼前广场",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "照片从园内广场正对橙色连廊，灰色楼身和近处人物都清楚，适合复核醒目的主色块。"
+      },
+      {
+        "shotName": "二层公共外廊",
+        "referenceUrl": "https://news.dayoo.com/gzrbrmt/202506/30/170615_54841808.htm",
+        "referenceLabel": "广州日报工业遗产探访 · 多层外廊与开敞内院",
+        "evidenceLevel": "同场景参考",
+        "evidence": "图组在内院仰拍多层外廊，配文解释二层外廊的联通功能。实拍对应实物，栏内往下的视角为建议。"
+      },
+      {
+        "shotName": "连廊侧下方",
+        "referenceUrl": "https://news.dayoo.com/gzrbrmt/202506/30/170615_54841808.htm",
+        "referenceLabel": "广州日报探访 · 橙色空中连廊下的行人",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "现场组图从连廊斜下方及正侧两个方向朝上拍，能看见它跨越的两幢建筑与下方广场尺度。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "li-wan-guang-zhou-huang-sha-shui-chan-zhong-xin-sha-luo-xin-zhi",
+    "reviews": [
+      {
+        "shotName": "零售大厅端部",
+        "referenceUrl": "https://www.sfccn.com/2026/2-14/1MMDE0NzNfMjEwNzg1MA.html",
+        "referenceLabel": "南方财经记者实拍 · 沙洛新场内的水产营业通道",
+        "evidenceLevel": "同场景参考",
+        "evidence": "组图中店面前有连续鱼缸，近处能看见顾客和商户。资料未标注是哪一排尽头，作为新址厅内场景参考。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "li-wan-guang-zhou-ju-long-wan-tai-gu-li",
+    "reviews": [
+      {
+        "shotName": "榕树下公共空间",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/12/28/04d1f7b89d8749d39d5fce380cfcfefe.html",
+        "referenceLabel": "聚龙湾太古里走访 · 百年榕树与建筑相邻段",
+        "evidenceLevel": "同场景参考",
+        "evidence": "原文在园区连廊、庭院图组旁专设“榕荫下漫步”，照片可参考树冠与建筑的距离，不推定精确站点。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "hai-zhu-da-tang-cun",
+    "reviews": [
+      {
+        "shotName": "水涌岸边开放路段",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2022/01/04/4f3078f97e894101a5726651e49fa517.html",
+        "referenceLabel": "大塘涌实地走访 · 河涌、沿岸村屋与广州塔",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "报道直接描述从小桥与河涌旁看水中倒影的机位，配图展示水面、两岸密集居民楼与远方塔影。"
+      },
+      {
+        "shotName": "进村的公共街口",
+        "referenceUrl": "https://ep.ycwb.com/epaper/ycwb/html/2024-08/03/content_5_660478.htm",
+        "referenceLabel": "羊城晚报走访 · 大塘村街巷与河涌",
+        "evidenceLevel": "同场景参考",
+        "evidence": "记者从村内公共位置观察密集楼体，适合对照老街的楼间尺度；入村口站位与报道拍摄的桥上视角不同。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "hai-zhu-yi-yuan-nan-lu",
+    "reviews": [
+      {
+        "shotName": "向北见塔的街段",
+        "referenceUrl": "https://www.youtube.com/watch?v=JLwyf4JwkZ0",
+        "referenceLabel": "YouTube 街拍原作 · 客村艺苑南路实地走拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "视频标题明确到艺苑南路，记录街面两侧商铺。可据街貌辨认来路，塔尖能否从某一楼隙露出仍须现场确认。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "li-wan-jiang-guang-nai-gu-ju",
+    "reviews": [
+      {
+        "shotName": "获准开放的院内",
+        "referenceUrl": "https://www.lw.gov.cn/zjlw/lwdt/yzlw/content/mpost_9147059.html",
+        "referenceLabel": "荔湾区政府现场图 · 蒋光鼐旧居外景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "区政府列出的旧居外景照片包括院内面向建筑的立面与树木，可参考院落尺度，依馆方当日可拍区域行走。"
+      }
+    ],
+    "shots": []
+  }
+]

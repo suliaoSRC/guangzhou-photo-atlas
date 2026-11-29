@@ -1,0 +1,142 @@
+[
+  {
+    "placeId": "yue-xiu-shi-shi-sheng-xin-da-jiao-tang",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "旧部前巷口朝双尖塔方向",
+        "stand": "在旧部前可公开步行的横街看教堂高处，确认两塔可见再取景",
+        "subject": "巷口的生活街景、楼间的哥特尖塔",
+        "frame": "用中焦取两侧旧楼夹景，和教堂前同一天的近景成组。巷子内避开车辆和住户入口。",
+        "light": "上午或阴天",
+        "referenceUrl": "https://www.youtube.com/watch?v=5afqHDnHzqs",
+        "referenceLabel": "步行作者 · 一德路与石室圣心大教堂",
+        "evidenceLevel": "同场景视频",
+        "evidence": "原片在一德路和石室周围实走，可对照塔在老街上方的位置。"
+      },
+      {
+        "name": "院前边缘双塔人物全身",
+        "stand": "前院开放时，在主轴线一侧的公共铺装，以院边绿植或石座前景取景",
+        "subject": "双尖塔、人物和棕灰石材",
+        "frame": "以 24–35mm 把人物放在下三分之一。拍摄许可按教堂现场规则，礼拜排队时不用三脚架。",
+        "light": "阴天或柔和下午光",
+        "referenceUrl": "https://www.douyin.com/video/7272396340699663635",
+        "referenceLabel": "抖音 · 摄影者发布的石室前场样片",
+        "evidenceLevel": "同场景视频",
+        "evidence": "原视频由摄影者发布，展示圣心堂正面环境人像。原片含商业示例，游客现场按政策拍。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-guang-zhou-nong-min-yun-dong-jiang-xi-suo-jiu-zhi",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "红墙墙角斜入画",
+        "stand": "沿开放中轴院落找红墙和黄瓦相遇的一侧，留在公共参观线路上",
+        "subject": "红墙、黄瓦边缘和树影",
+        "frame": "竖幅用斜墙线托住树影，试早晨软光和中午的硬边阴影。",
+        "light": "上午",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2023/11/21/SF110981031c4cc1fa29ad4087bbed12.html",
+        "referenceLabel": "广州新花城 · 农讲所红墙实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "记者原文聚焦同一面红墙及材料，可对照色彩、檐线与取景范围。"
+      },
+      {
+        "name": "开放院落的门套和瓦当",
+        "stand": "参观动线中从公开门洞侧面斜向看红墙的墙面衔接",
+        "subject": "门套、瓦脊和旧墙肌理",
+        "frame": "使用 50–85mm 取小景，把瓦檐与墙角放在不同色块。室内摄影以提示为准。",
+        "light": "柔和下午光",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2023/11/21/SF110981031c4cc1fa29ad4087bbed12.html",
+        "referenceLabel": "广州新花城 · 农讲所红墙实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "红墙专题实拍可核对材料，原图未标出这个门边落脚点。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-guang-zhou-qi-yi-lie-shi-ling-yuan",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "纪念碑外圈侧向取雕刻",
+        "stand": "陵园纪念碑前园路边，走到文字和侧面浮雕都能看清的方位",
+        "subject": "纪念碑题字、浮雕、纪念广场边界",
+        "frame": "35mm 拍整碑，85mm 单取石材和刻痕。保持肃静，无碍祭扫。",
+        "light": "上午或阴天",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:%E5%B9%BF%E5%B7%9E%E8%B5%B7%E4%B9%89%E7%BA%AA%E5%BF%B5%E7%A2%91.jpg",
+        "referenceLabel": "维基共享资源 · 广州起义纪念碑实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "原图可比对纪念碑主体和方位，现场根据参观秩序取角度。"
+      },
+      {
+        "name": "广州公社烈士墓开放步道",
+        "stand": "从公开墓区步道外侧远看花岗石墓墙，避开祭扫队列",
+        "subject": "墓墙文字、树线及较开敞的前场",
+        "frame": "保持机身平直，等人群经过后再拍。取中远景更能交代环境。",
+        "light": "清晨",
+        "basisUrl": "https://jyj.gz.gov.cn/attachment/6/6824/6824354/7360744.pdf",
+        "basisLabel": "广州市教育局 · 广州起义陵园公开资料",
+        "evidenceLevel": "地物资料",
+        "evidence": "教育局资料确认公社烈士墓与园内地势。此次未确认同站位样片。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-hua-qiao-xin-cun",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "团结路旧路牌街角",
+        "stand": "从友爱路与团结路公共行人街面找老路牌标示，站在路缘内侧",
+        "subject": "有年代的路牌、花园社区树影与道路",
+        "frame": "用一张 35mm 交代街口，用 85mm 单收路名和近旁旧围墙。",
+        "light": "上午",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2023/09/16/SF10791717335e9d7e0eec4b1593ac47.html",
+        "referenceLabel": "广州日报 · 华侨新村老路牌实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "记者原图文以华侨新村路牌和街道为主体，可依正反向路牌辨认。"
+      },
+      {
+        "name": "友爱路花园住宅的公共外侧",
+        "stand": "只沿友爱路公开街道选有树影的位置；不进入宅院",
+        "subject": "树线、历史社区围墙和生活道路",
+        "frame": "用树枝收住构图上缘，以 35–50mm 低机位拍沿路透视。避开私人窗内。",
+        "light": "下午或阴天",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2024/07/22/SF12318484005514b49aa643cab13192.html",
+        "referenceLabel": "广州新花城 · 华侨新村旧居和社区实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "公开报道有华侨新村的建筑及街巷，原图不代表民居均可入内。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-hai-zhu-guang-chang",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "地面纪念像侧看滨江",
+        "stand": "从海珠广场纪念像下方外围的公开步行区看向江边，避开广场通行线",
+        "subject": "纪念像、花坛和身后的开阔江向",
+        "frame": "先中焦收像和边缘树影，再转动试景物在中轴两侧的比例。",
+        "light": "有侧光的下午",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/bgjq/content/post_8665761.html",
+        "referenceLabel": "越秀区 · 海珠广场纪念像与地物",
+        "evidenceLevel": "同场景参考",
+        "evidence": "政府导览记录纪念像和广场实景，可核对江沿与广场布局。"
+      },
+      {
+        "name": "星寰公开露台俯看广场",
+        "stand": "从星寰面向海珠广场的公共露台栏杆内看下方，进场看当天开放指引",
+        "subject": "广场灯带、珠江沿岸和主干道车流",
+        "frame": "24–35mm 带出江岸横向线路，长焦收广场灯和车流交汇。",
+        "light": "蓝调",
+        "referenceUrl": "https://www.youtube.com/watch?v=8gjAZ5-RW4o",
+        "referenceLabel": "作者原片 · 星寰俯拍海珠广场蓝调",
+        "evidenceLevel": "具体机位视频",
+        "evidence": "摄影者注明在星寰广场公开观景位置俯拍海珠广场，视频可逐段找原视角。"
+      }
+    ]
+  }
+]

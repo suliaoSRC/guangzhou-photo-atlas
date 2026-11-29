@@ -29,6 +29,7 @@ const itemUrl = (type,id) => '?'+type+'='+encodeURIComponent(id);
 const anchor = (type,id,label,extra='') => '<a href="'+attr(itemUrl(type,id))+'" data-item="'+type+'" data-id="'+attr(id)+'" '+extra+'>'+esc(label)+'</a>';
 const placeImage = p => p?.photo?.src ? p.photo : (p?.shots || []).find(s=>s.photo?.src)?.photo;
 const shotCount = p => (p.shots || []).length;
+const hasAngleUpdate = p => p.shots.some(s=>s.angleAdded || s.angleReviewed);
 const hasSocialPost = p => [p.referenceUrl,...(p.sources || []).map(s=>s.url),...(p.shots || []).map(s=>s.referenceUrl)].some(value=>{
   const url = external(value);
   if (!url) return false;
@@ -119,6 +120,7 @@ function filtered() {
     (!state.light || p._lights.includes(state.light)) && words.every(w=>p._search.includes(w)) &&
     (state.coverage!=='详查' || p.quality==='详查') && (state.coverage!=='有实拍' || placeImage(p)) &&
     (state.coverage!=='有抖音或小红书原作' || p._hasSocialPost) &&
+    (state.coverage!=='本轮机位更新' || hasAngleUpdate(p)) &&
     (!state.edition || (state.edition==='附件补录' ? p.importBatch : p.edition && !p.importBatch)) &&
     (state.transport!=='已查地铁或电车' || /地铁|有轨电车|APM/.test(p.transit)));
   if (state.sort==='名称') list.sort((a,b)=>a.name.localeCompare(b.name,'zh-Hans-CN'));
@@ -156,11 +158,12 @@ function home() {
     '<label class="select-wrap"><span class="sr">按光线筛选</span><select data-filter="light">'+opt(lightOptions,'全部光线',state.light)+'</select></label></div>'+
     '<div class="secondary-filters">'+
     (latestPlaces?'<label class="select-wrap"><span class="sr">收录批次</span><select data-filter="edition">'+opt(batchOptions,'全部批次',state.edition)+'</select></label>':'')+
-    '<label class="select-wrap"><span class="sr">参考资料</span><select data-filter="coverage">'+opt(['有实拍','有抖音或小红书原作','详查'],'全部资料',state.coverage)+'</select></label>'+
+    '<label class="select-wrap"><span class="sr">参考资料</span><select data-filter="coverage">'+opt(['有实拍','有抖音或小红书原作','详查',...(counts.anglePlaces?['本轮机位更新']:[])],'全部资料',state.coverage)+'</select></label>'+
     '<label class="select-wrap"><span class="sr">交通条件</span><select data-filter="transport">'+opt(['已查地铁或电车'],'全部交通',state.transport)+'</select></label>'+
     '<label class="select-wrap"><span class="sr">排序</span><select data-filter="sort">'+opt(['机位最多','名称','区域'],'默认排序',state.sort)+'</select></label></div>'+
     '<p class="coverage-note">'+(latestPlaces?'<button class="edition-link" type="button" data-expansion="'+attr(latestBatch)+'" aria-pressed="'+String(state.edition===latestBatch)+'">查看'+esc(latestBatch)+' '+esc(latestPlaces)+' 处</button>，共 '+esc(latestShots)+' 个机位。':'')+
-    (counts.attachmentShots?'另为原有地点补充 '+esc(counts.attachmentShots)+' 个机位。':'')+esc(counts.detailed||0)+' 处有详细机位资料，'+esc(counts.photos||0)+' 处可在站内看实拍。机位中 '+esc(counts.shotPhotos||0)+' 个可站内看图、'+esc(counts.originals||0)+' 个提供原始参考、'+esc(counts.missing||0)+' 个暂缺可核对实拍。</p>'+
+    (counts.anglePlaces?'<a class="quiet-link" href="?review=angles#explore">本轮机位更新</a> · '+esc(counts.angleAdded)+' 个新站位、'+esc(counts.angleReviewedWithMedia)+' 个原机位补上参考。':'')+
+    (counts.attachmentShots?'此前为原有地点补充 '+esc(counts.attachmentShots)+' 个机位。':'')+esc(counts.detailed||0)+' 处有详细机位资料，'+esc(counts.photos||0)+' 处可在站内看实拍。机位中 '+esc(counts.shotPhotos||0)+' 个可站内看图、'+esc(counts.originals||0)+' 个提供原始参考、'+esc(counts.missing||0)+' 个暂缺可核对实拍。</p>'+
     '<div class="result-bar" id="result-bar"><p id="result-count" aria-live="polite"></p><div class="segmented" role="group" aria-label="浏览方式"><button type="button" data-layout="grid">图册</button><button type="button" data-layout="table">表格</button></div></div>'+
     '<div id="results"></div><div class="paging" id="paging"></div></section>'+
     (atlas.routes.length?'<section class="routes-preview"><div class="content"><div class="section-top"><div><span class="overline">Photo walks</span><h2>串游路线</h2></div><a class="quiet-link" href="?view=routes" data-nav="routes">查看全部</a></div><div class="route-grid">'+atlas.routes.slice(0,3).map(routeCard).join('')+'</div></div></section>':'');
@@ -177,7 +180,7 @@ function photoSource(s) {
 function shot(s, i) {
   const rows=detailRow('人站在哪里',s.stand)+detailRow('画面里有什么',s.subject)+detailRow('如何构图',s.frame)+detailRow('推荐光线',s.light)+detailRow('限定展期',s.season)+detailRow('参考图说明',s.evidence);
   const navLabels={coordinate:'在地图上打开坐标',landmark:'查看附近地标',place:'导航到这个地点'};
-  const evidenceType=s.evidenceLevel || s.referenceType;
+  const evidenceType=[s.angleAdded?'本轮新增站位':s.angleReviewed?'本轮复核':'',s.evidenceLevel || s.referenceType].filter(Boolean).join(' · ');
   const reading=s.referenceArticle || s.basisUrl;
   return '<article class="shot" id="shot-'+(i+1)+'" tabindex="-1"><div class="shot-heading"><h3>'+esc(s.name || '机位 '+(i+1))+'</h3>'+(evidenceType?'<p class="shot-evidence">'+esc(evidenceType)+'</p>':'')+'</div>'+
     (s.photo?.src?photoFigure(s.photo,s.name || '机位参考'):fallback(s,true))+
@@ -201,13 +204,17 @@ function crumb(type,label) {
 }
 function placeDetail(p) {
   const photo=placeImage(p), nav=typeof p.nav==='object' ? p.nav?.url : p.nav;
+  const alternate=places.get(p.angleAliasId);
+  const emptyShots=alternate
+    ? '<p class="fallback">可查同址收录的 '+shotCount(alternate)+' 个机位 · <a href="'+attr(itemUrl('place',alternate.id))+'#camera-positions">'+esc(alternate.name)+'</a></p>'
+    : '<p class="fallback">可在下方查阅地点原始资料。</p>';
   const related=atlas.routes.filter(r=>(r.stops || []).some(s=>String(s.placeId)===String(p.id)));
   const rows=detailRow('具体位置',p.address)+detailRow('如何到达',p.transit)+detailRow('游览顺序',p.walk)+detailRow('适合风格',p.style)+detailRow('推荐光线',p.light);
   main.innerHTML='<div class="content">'+crumb('place',p.name)+'<header class="page-intro"><div class="overline">'+esc([p.district,p.tag].filter(Boolean).map(display).join(' / '))+'</div>'+
     '<h1 class="page-title">'+esc(p.name)+'</h1><div class="actions">'+extLink(nav,'打开地图导航','class="button dark-button"')+shareButton()+(shotCount(p)?'<a class="button" href="#camera-positions">查看 '+shotCount(p)+' 个机位</a>':'')+'</div></header>'+
     '<div class="detail-grid"><div class="detail-media">'+(photo?photoFigure(photo,p.name):fallback(p,false))+'</div><aside class="detail-text"><h2>到达与游览</h2><dl>'+rows+'</dl></aside></div>'+
     guide(p)+'<section class="subsection" id="camera-positions"><h2 class="section-caption">拍摄机位'+(shotCount(p)?' · '+shotCount(p):'')+'</h2>'+
-    (shotCount(p)?shotIndex(p.shots)+'<div class="shot-grid">'+p.shots.map(shot).join('')+'</div>':'<p class="fallback">可在下方查阅地点原始资料。</p>')+'</section>'+
+    (shotCount(p)?shotIndex(p.shots)+'<div class="shot-grid">'+p.shots.map(shot).join('')+'</div>':emptyShots)+'</section>'+
     (related.length?'<section class="subsection"><h2 class="section-caption">包含此地的串游路线</h2><div class="route-grid">'+related.map(routeCard).join('')+'</div></section>':'')+sources(p.sources)+'</div>';
 }
 function routesPage() {
@@ -253,6 +260,7 @@ function render(moved=false) {
   else {
     restoreSaved();
     if (!history.state?.atlasFilters && query.get('batch')==='attachments' && atlas.counts?.importedPlaces) state.edition='附件补录';
+    if (!history.state?.atlasFilters && query.get('review')==='angles' && atlas.counts?.anglePlaces) state.coverage='本轮机位更新';
     home();
   }
   document.title=title;

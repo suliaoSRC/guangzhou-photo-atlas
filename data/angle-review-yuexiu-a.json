@@ -1,0 +1,289 @@
+[
+  {
+    "placeId": "yue-xiu-yue-xiu-gong-yuan",
+    "reviews": [
+      {
+        "shotName": "北秀湖畔公开座椅区",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2026/07/27/ba43c3a0cc094a66a92a5ac99a9af3f6.html",
+        "referenceLabel": "广州日报 · 北秀歌舞台、绿色座椅同款机位",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "报道图组标明正门左手的北秀湖、北秀歌舞台和绿色阶梯座椅，可按弧形台阶复现。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-dong-shan-hu-gong-yuan",
+    "reviews": [
+      {
+        "shotName": "南岸开阔处望五拱桥",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2025/03/14/SF13520761a2db38f972b6403181ffac.html",
+        "referenceLabel": "广州新花城 · 东山湖现场照片",
+        "evidenceLevel": "同场景参考",
+        "evidence": "图文记录五拱桥与湖景，岸上具体落脚点需要按现地无遮挡的位置微调。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-bei-jing-lu-bu-xing-jie",
+    "reviews": [
+      {
+        "shotName": "千年古道玻璃观察窗旁",
+        "referenceUrl": "https://sg.trip.com/moments/detail/guangzhou-152-151494302?locale=zh-SG",
+        "referenceLabel": "摄影者原帖 · 千年古道遗址玻璃窗口",
+        "evidenceLevel": "同机位实拍",
+        "evidence": "旅行作者展示从街面玻璃观察窗往下拍的路面遗址，先找反光少的一段。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-hong-cheng-gong-yuan",
+    "reviews": [
+      {
+        "shotName": "二沙岛东端花池与广州塔",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2026/03/18/53077d0d16d04b55902632863c0a2e2b.html",
+        "referenceLabel": "广州新花城 · 宏城公园花海与广州塔",
+        "evidenceLevel": "同场景参考",
+        "evidence": "现场图集可对照宏城公园花区与广州塔组合。报道为特定花期，花品和花况可能变化。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-er-sha-dao-yi-shu-gong-yuan",
+    "reviews": [
+      {
+        "shotName": "中央草坪公开园路",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2026/04/29/70d545a0be9c4f729552b51b0d90a08f.html",
+        "referenceLabel": "广州日报 · 广州草坪实景图文",
+        "evidenceLevel": "同场景参考",
+        "evidence": "草坪报道记录艺术公园的开阔绿地和散步尺度，可核对地形和背景。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-dong-shan-kou-xin-he-pu",
+    "reviews": [
+      {
+        "shotName": "龟岗大马路市场侧走拍",
+        "referenceUrl": "https://www.youtube.com/watch?v=WdDYY9QOSsk",
+        "referenceLabel": "摄影者原片 · 烟墩路与龟岗大马路",
+        "evidenceLevel": "档案实拍",
+        "evidence": "沿线原视频经过龟岗大马路，可对照街道和廊外步行视角。镜头来自车上，实拍可用市场外公用人行道。"
+      },
+      {
+        "shotName": "烟墩路与保安前街坡段",
+        "referenceUrl": "https://www.youtube.com/watch?v=WdDYY9QOSsk",
+        "referenceLabel": "摄影者原片 · 烟墩路与龟岗大马路",
+        "evidenceLevel": "档案实拍",
+        "evidence": "资料视频记录烟墩路交通和坡道。原视频未确认保安前街转角，实际站位选择需留在公共人行区。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-liu-hua-hu-gong-yuan",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "小白宫亮灯后的水面对岸",
+        "stand": "离开白宫所在湖岸去对岸公共步道，沿湖移动直到白色正立面的倒影露出",
+        "subject": "白色灯带和静水反差，前景水纹",
+        "frame": "露出水面上下的亮部，不把建筑紧贴框顶。用 1/3 秒先试水纹，曝光补偿从 −0.7 EV 起。",
+        "light": "蓝调或刚亮灯后",
+        "referenceUrl": "https://www.douyin.com/video/7706561030885055707",
+        "referenceLabel": "抖音 · 流花湖白宫倒影实拍",
+        "evidenceLevel": "同场景视频",
+        "evidence": "作者原片拍到白宫和湖面倒影。亮灯计划及风力会影响效果，原帖未标出具体树下站位。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-guang-zhou-bo-wu-guan",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "镇海楼南侧红墙外沿",
+        "stand": "越秀公园镇海楼展区的南面公共摆位，在入口动线侧方停留",
+        "subject": "五层楼的朱红墙和连叠檐线",
+        "frame": "广角保留两侧台基，让红墙与屋顶从下到上逐层分开。",
+        "light": "晴天早上",
+        "referenceUrl": "https://www.douyin.com/video/7705376642902347087",
+        "referenceLabel": "抖音 · 镇海楼红城墙原片",
+        "evidenceLevel": "同场景视频",
+        "evidence": "原片主体为红色城墙及五层镇海楼，高度与墙身可对照。"
+      },
+      {
+        "name": "镇海楼馆内历史展陈",
+        "stand": "获准拍摄的广州历史陈列楼层，从主通道侧边看展板和陈列",
+        "subject": "广州城市史展陈、层高及参观剪影",
+        "frame": "关闭闪光，把展示单元稍斜纳入画面。有人停留时给两侧留出通道宽度。",
+        "light": "开馆后",
+        "basisUrl": "https://nw.guangzhoumuseum.cn/website_cn/Web/Visit/Introduction.aspx",
+        "basisLabel": "广州博物馆 · 馆区导览",
+        "evidenceLevel": "地物资料",
+        "evidence": "馆方可核对历史陈列和展区。未找到能明确标出这一馆内站位的样片。"
+      },
+      {
+        "name": "海贸遗珍展柜外侧",
+        "stand": "相关展陈开放时在透明展柜的侧边公共参观线，现场禁拍时跳过",
+        "subject": "外销器物在暗处被灯照亮的层次",
+        "frame": "对器物亮部测光，靠侧面避开背后展厅的镜面反光。",
+        "light": "开放展期内",
+        "referenceUrl": "https://www.youtube.com/watch?v=axj9abVCRGQ",
+        "referenceLabel": "参观者原视频 · 海贸遗珍展陈",
+        "evidenceLevel": "同场景视频",
+        "evidence": "参观者拍摄了同期展陈及器物。展览调整后按馆方开放空间取景。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-guang-zhou-lan-pu",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "芳华园临水花窗",
+        "stand": "进芳华园后沿公开游径到有花窗且临水的廊边",
+        "subject": "岭南园林漏窗、邻水长廊及倒影",
+        "frame": "沿墙一侧把窗当框，拍人物或园景。再向水边平移半步找完整倒影。",
+        "light": "阴天或清晨",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/lyzx/content/post_9581011.html",
+        "referenceLabel": "越秀发布 · 兰圃拍摄机位实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "区政府资料逐处给出兰圃画面，参考窗框和园景的比例。"
+      },
+      {
+        "name": "芳华园桥边侧看水榭",
+        "stand": "芳华园临池小桥或两端旁的公共石路，朝水榭看",
+        "subject": "池面、水榭、树梢和跨水的动线",
+        "frame": "先拍横图保留水中的梁柱，再等有人经过桥头用中焦取景。",
+        "light": "下午斜光",
+        "referenceUrl": "https://lyylj.gz.gov.cn/zhzx/tpxw/content/post_10670748.html",
+        "referenceLabel": "广州园林局 · 芳华园实景视频",
+        "evidenceLevel": "同场景参考",
+        "evidence": "园林局宣传片与图文有芳华园实景，影片剪辑角度多样。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-huang-hua-gang-qi-shi-er-lie-shi-mu-yuan",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "正门牌坊轴线",
+        "stand": "先在临先烈中路的山门外侧，再在广场边相对中轴处停留",
+        "subject": "山门题额、花坛与纪念空间的外缘",
+        "frame": "机身保持水平，顶部留适量余白，广角不要拍入挨近的门柱。",
+        "light": "上午或阴天",
+        "referenceUrl": "https://tyjrswj.gz.gov.cn/xwzx/jnyw/content/post_9494018.html",
+        "referenceLabel": "市退役军人事务局 · 黄花岗墓园修复实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "官网修复报道提供黄花岗纪念设施实景，可以比对门楼体量和游览边界。"
+      },
+      {
+        "name": "碑亭外侧读碑视角",
+        "stand": "碑亭开放步道的侧前方，从礼让通行的一边看向碑文和亭檐",
+        "subject": "石碑刻字、廊柱和亭檐阴影",
+        "frame": "以 50–85mm 对碑身曝光，等后方有人经过时另拍一张有尺度的环境纪录。",
+        "light": "阴天",
+        "referenceUrl": "https://tyjrswj.gz.gov.cn/xwzx/jnyw/content/post_9494018.html",
+        "referenceLabel": "市退役军人事务局 · 黄花岗墓园修复实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "实地修复图文有碑亭及纪念设施。站位须留在开放游径。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-guang-zhou-shao-nian-er-tong-tu-shu-guan",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "中山四路图书馆正门外",
+        "stand": "从中山四路馆的公开街面看入口，在进馆读者之外停留",
+        "subject": "广东旧楼街面与图书馆招牌",
+        "frame": "先把入口和街道拍进同框，再以竖画幅收门楼。",
+        "light": "上午",
+        "basisUrl": "https://www.gzst.org.cn/gzst/portal/libraryCube/index.html",
+        "basisLabel": "广州少年儿童图书馆 · 现场及楼层导览",
+        "evidenceLevel": "档案实拍",
+        "evidence": "从正面核对入口门楼、顶端雕塑和广场尺度。旧图的天际线可能变化。",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_Children_Library_2022.jpg",
+        "referenceLabel": "Jacky Cheung · 广州少儿图书馆正门",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_Children_Library_2022.jpg",
+        "caption": "中山四路馆正立面 · 2022年8月"
+      },
+      {
+        "name": "开放阅览区书架侧边",
+        "stand": "按现场楼层导览，到允许拍照的阅览区出入口附近",
+        "subject": "层叠书架、阅读指示和灯带",
+        "frame": "用 35mm 顺着书架边缘找消失点，构图避开可辨认的儿童正脸。",
+        "light": "开馆期间",
+        "basisUrl": "https://www.gzst.org.cn/gzst/portal/libraryCube/index.html",
+        "basisLabel": "广州少年儿童图书馆 · 现场及楼层导览",
+        "evidenceLevel": "地物资料",
+        "evidence": "官网有楼层功能。开放分区和摄影许可现场确认。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-guang-zhou-shi-nan-yue-xian-xian-guan-wu-xian-gu-guan-wen-hua-lv-you-qu",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "先贤馆开放展厅入口",
+        "stand": "从馆内允许拍照的公共通道看先贤人物基本陈列入口",
+        "subject": "展览题名和人物陈列区的空间布局",
+        "frame": "把展名留在画面上方，用入口框景，室内关闭闪光灯。",
+        "light": "开馆后",
+        "referenceUrl": "https://www.chinaqw.com/m/zhwh/2018/06-01/191600.shtml",
+        "referenceLabel": "中国侨网 · 南粤先贤馆展陈",
+        "evidenceLevel": "档案实拍",
+        "evidence": "场馆首开图文对应南粤先贤馆的人物陈列，当前展项以馆方排期为准。"
+      },
+      {
+        "name": "先贤塑像展示区一侧",
+        "stand": "到公共展厅内可通行的塑像展区旁，经馆方许可后从侧面观察",
+        "subject": "人物塑像、名牌与展陈氛围",
+        "frame": "白平衡以展品旁中性灰为参考。侧向留出两个人物的前后层次。",
+        "light": "展厅开放时",
+        "basisUrl": "https://www.chinaqw.com/m/zhwh/2018/06-01/191600.shtml",
+        "basisLabel": "中国侨网 · 南粤先贤馆展陈",
+        "evidenceLevel": "地物资料",
+        "evidence": "200余位先贤以不同方式展示。展陈可能调整，未确认同角度样片。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-zhong-guo-guang-zhou-chao-gao-qing-shi-pin-chuang-xin-chan-ye-shi-fan-yuan-lv-you-qu",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "示范园牌识与入口外侧",
+        "stand": "广州大道中289号园区入口附近的人行道，保持在公开可达一侧",
+        "subject": "超高清视频产业园公开标识和城市街面",
+        "frame": "用 50mm 找标识和街巷的空间关系，入口挡住时从公开街侧移动。",
+        "light": "上午",
+        "basisUrl": "https://www.gzass.gd.cn/whzc/wenhuachanye/chanyeyuanqu/100.html",
+        "basisLabel": "广州市社科院 · 超高清视频示范园公开资料",
+        "evidenceLevel": "地物资料",
+        "evidence": "园区资料确认公开地址与产业功能。产业办公及内场以实际开放为准。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-289-yi-shu-park",
+    "reviews": [
+      {
+        "shotName": "印报车间外面",
+        "referenceUrl": "https://www.gzass.gd.cn/whzc/wenhuasheshi/wenhuachangguan/415.html",
+        "referenceLabel": "广州市社科院 · 289艺术园现场与功能",
+        "evidenceLevel": "同场景参考",
+        "evidence": "园区资料记录由原南方日报印报车间改造的建筑外观。站在开放街面看旧建筑。"
+      }
+    ],
+    "shots": []
+  }
+]

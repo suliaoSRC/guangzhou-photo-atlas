@@ -18,7 +18,11 @@ const photoLink = (photo, referenceUrl, referenceLabel) => photo
   : referenceUrl ? link(referenceUrl, referenceLabel || '打开原始参考') : '';
 const credit = photo => photo ? [photo.author, photo.license, photo.changes].filter(Boolean).join(' · ') : '';
 const urlFor = (kind, id) => site + '?' + kind + '=' + encodeURIComponent(id);
-const batch = (place, shot) => place.importBatch || shot?.importBatch ? '附件补录' : place.edition ? '此前新增' : '首版';
+const batch = (place, shot) => {
+  if (shot?.angleAdded) return '机位更新';
+  if (place.importBatch || shot?.importBatch) return '附件补录';
+  return place.edition ? '此前新增' : '首版';
+};
 const linkedCells = [];
 
 async function loadPhoto(file) {
@@ -99,12 +103,13 @@ const c = data.counts;
 const overview = await addSheet({
   name: '地点总表', tableName: 'GuangzhouPlaces', title: '穗影  /  广州摄影地点总表',
   intro: `${c.places} 处地点 · 附件补录 ${c.importedPlaces || 0} 处 · ${c.photos} 处有站内实拍。用表头筛选行政区、时段与收录批次。`,
-  headers: ['实拍缩略图','地点','行政区','题材','建议光线','详细位置','适合风格','交通与抵达','游览顺序','已整理机位','资料进度','地图','网页攻略','原图','摄影者与许可','检索来源','收录批次','拍摄主题','入口与交通','详细游览动线','现场实用信息'],
-  widths: [120,177,85,115,125,240,235,315,345,95,100,120,110,120,230,360,98,370,370,425,370],
+  headers: ['实拍缩略图','地点','行政区','题材','建议光线','详细位置','适合风格','交通与抵达','游览顺序','已整理机位','资料进度','地图','网页攻略','原图','摄影者与许可','检索来源','收录批次','拍摄主题','入口与交通','详细游览动线','现场实用信息','同址机位'],
+  widths: [120,177,85,115,125,240,235,315,345,95,100,120,110,120,230,360,98,370,370,425,370,145],
   rows: data.places.map(p => [
     p.photo ? '' : p.referenceUrl ? '参考图见原始出处' : '暂无站内样片', p.name, p.district, p.tag, p.light, p.address, p.style, p.transit, p.walk,
     p.shots.length, p.quality, nav(p.nav), link(urlFor('place',p.id),'查看地点页'), photoLink(p.photo, p.referenceUrl, p.referenceLabel),
     credit(p.photo), infoText(p.sources), batch(p), p.intro, p.access, p.visit, p.practical,
+    p.angleAliasId ? link(urlFor('place',p.angleAliasId)+'#camera-positions','查看同址机位') : '',
   ]),
   photoRows: data.places.map(p => p.photo),
 });
@@ -112,12 +117,13 @@ const shots = data.places.flatMap(place => place.shots.map((shot,index) => ({pla
 await addSheet({
   name: '机位明细', tableName: 'CameraPositions', title: '穗影  /  广州摄影机位明细',
   intro: `${shots.length} 个机位 · ${c.shotPhotos} 个带站内实拍 · ${c.originals} 个需打开原始参考 · ${c.missing} 个暂缺可核对实拍。`,
-  headers: ['实拍缩略图','地点','行政区','机位','站位及找法','预期画面','构图建议','光线','地图','网页攻略','原图或原帖','摄影者与许可','参考图说明','查证资料','限定展期','收录批次'],
-  widths: [120,170,85,215,355,310,290,125,120,110,245,235,365,240,260,98],
+  headers: ['实拍缩略图','地点','行政区','机位','站位及找法','预期画面','构图建议','光线','地图','网页攻略','原图或原帖','摄影者与许可','参考图说明','查证资料','限定展期','收录批次','参考判定','机位更新'],
+  widths: [120,170,85,215,355,310,290,125,120,110,245,235,365,240,260,98,125,125],
   rows: shots.map(({place:p,shot:s,index}) => [
     s.photo ? '' : s.referenceUrl || s.photoPage ? '参考见原页' : '暂无可核对实拍',p.name,p.district,s.name,s.stand,s.subject,s.frame,s.light,
     nav(s.nav,s.navPrecision),link(urlFor('place',p.id)+'#shot-'+(index+1),'打开机位攻略'),photoLink(s.photo,s.referenceUrl || s.photoPage,s.referenceLabel),credit(s.photo),s.evidence,
     s.referenceArticle || s.basisUrl ? link(s.referenceArticle || s.basisUrl,s.basisLabel || '阅读原文') : '',s.season,batch(p,s),
+    s.evidenceLevel || s.referenceType || '', s.angleAdded ? '本轮新增站位' : s.angleReviewed ? '本轮复核' : '',
   ]),
   photoRows: shots.map(({shot}) => shot.photo),
 });

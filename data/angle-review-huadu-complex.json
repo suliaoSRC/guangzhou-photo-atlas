@@ -1,0 +1,43 @@
+[
+  {
+    "placeId": "hua-dou-guang-zhou-shi-rong-chuang-wen-lv-cheng-lv-you-qu",
+    "shots": [
+      {
+        "name": "花城街站B口往乐园看木棉拱门",
+        "stand": "从花城街站B口地面出来留在公开人行道，朝融创乐园入口的木棉拱门看",
+        "subject": "灰塑木棉拱门、园区灯带和站口环境",
+        "frame": "使用 35mm 将木棉形拱门放在画面中上部，站外路灯作环境点。短焦人像避免挡住出站流线。",
+        "light": "傍晚至亮灯",
+        "mapName": "广州融创乐园",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2024/07/04/e5a72764c0254d77995b381c63bd6b53.html",
+        "referenceLabel": "广州日报 · 融创文旅城夜间实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "记者实地从花城街站B口拍摄并记录木棉花拱门灯光，可依出口定位。"
+      },
+      {
+        "name": "融创茂二号门外缘",
+        "stand": "凤凰北路融创茂2号门前开放铺装外侧，面向门厅玻璃、广场和活动位",
+        "subject": "商场玻璃立面、节庆装置与室内灯光",
+        "frame": "走到铺装角位用 35mm 斜拍，把亮门厅和活动区错开放。人少可从入口方向取离场行人剪影。",
+        "light": "蓝调",
+        "mapName": "广州融创茂2号门",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2024/07/04/e5a72764c0254d77995b381c63bd6b53.html",
+        "referenceLabel": "广州日报 · 融创茂夜间街景",
+        "evidenceLevel": "档案实拍",
+        "evidence": "报道明确给出二号门及当时的室外装置。外摆与节庆依日期更新。"
+      },
+      {
+        "name": "融创茂当季户外亮灯布景",
+        "stand": "商场户外临时展陈或节庆布景开放时，从人行区外沿寻找画面均衡角度",
+        "subject": "临时圣诞树或其他节庆布景与集聚人流",
+        "frame": "从较远位置用 50mm 保留布景全形。拍夜景时优先保护灯串高光，减少画幅内曝光反差。",
+        "light": "布景亮灯时",
+        "mapName": "广州融创茂",
+        "referenceUrl": "https://www.douyin.com/video/7713482660517177322",
+        "referenceLabel": "抖音 · 融创茂圣诞树亮灯现场",
+        "evidenceLevel": "档案实拍",
+        "evidence": "原帖对应季节活动的实拍影像。装置存在和当时的公开站位以具体活动安排为准。"
+      }
+    ]
+  }
+]

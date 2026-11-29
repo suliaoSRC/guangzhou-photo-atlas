@@ -1,0 +1,257 @@
+[
+  {
+    "placeId": "yue-xiu-dong-feng-gong-yuan",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "东风公园西门外侧",
+        "stand": "在西门外进入园路之前，站在人流侧边平看入口",
+        "subject": "西门、门前开放空间和前景树影",
+        "frame": "横拍记录周围环境，从斜前方留一角入口标识。",
+        "light": "上午或阴天",
+        "referenceUrl": "https://www.sohu.com/a/676465373_121117453",
+        "referenceLabel": "越秀发布 · 东风公园逐处实拍（2023）",
+        "evidenceLevel": "档案实拍",
+        "evidence": "逐处实拍图文明确标注西门前环境，婚庆季装置如有更换以现场为准。"
+      },
+      {
+        "name": "中央草坪近树线园路",
+        "stand": "沿大草坪外侧公共道，在两棵树间朝开敞草地拍",
+        "subject": "草地、林缘、树影和散步者",
+        "frame": "35mm 横构图保留树线，不站进养护绳内。",
+        "light": "午后侧光",
+        "referenceUrl": "https://www.sohu.com/a/676465373_121117453",
+        "referenceLabel": "越秀发布 · 东风公园逐处实拍（2023）",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道原图记录大草坪，适合对照树线及草地的实际尺度。"
+      },
+      {
+        "name": "休闲与运动区侧边",
+        "stand": "公园内部公共休闲区、健身点旁的主游路，留在活动线之外",
+        "subject": "绿荫与居民健身，近景为器材或椅背",
+        "frame": "50mm 取层次，避免靠近使用器材的人，保留步行线路。",
+        "light": "清晨或傍晚",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2025/05/19/49c54d787be7425d9374bfac8f22267a.html",
+        "basisLabel": "广州日报 · 越秀共享运动空间",
+        "evidenceLevel": "地物资料",
+        "evidence": "综合报道确认越秀公园运动场景。该处未确认同角度样片，可拍公园健身与休息场景。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-da-sha-tou-you-chuan-ma-tou",
+    "reviews": [
+      {
+        "shotName": "景观堤岸",
+        "referenceUrl": "https://gwj.gz.gov.cn/xwzx/gzgxw/content/post_9820823.html",
+        "referenceLabel": "市港务局 · 大沙头泊位完工实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "港务局有大沙头泊位改造完成的影像及解析，可辨北岸沿江堤线。"
+      },
+      {
+        "shotName": "候船大楼江侧",
+        "referenceUrl": "https://www.gzpgroup.com/pub/gzport/fwtd/zjyy/201404/t20140428_324.html",
+        "referenceLabel": "广州港集团 · 大沙头码头图文",
+        "evidenceLevel": "档案实拍",
+        "evidence": "运营方原页可核对大楼和候船区形态。原图较早，近年来泊位已完成改造。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-guang-zhou-hua-qiao-bo-wu-guan",
+    "reviews": [
+      {
+        "shotName": "主陈列起点",
+        "referenceUrl": "https://sc.people.com.cn/n2/2025/0716/c345167-41292558.html",
+        "referenceLabel": "人民日报海外版 · 广州华侨博物馆展品、展陈实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "报道有本馆展览及幸福主题展陈样片，用作开放展陈环境查阅，陈列可能调整。"
+      },
+      {
+        "shotName": "侨史展柜侧边",
+        "referenceUrl": "https://sc.people.com.cn/n2/2025/0716/c345167-41292558.html",
+        "referenceLabel": "人民日报海外版 · 广州华侨博物馆展品、展陈实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "现场图文含侨批和时代物件的展示线索。拍玻璃柜请取侧角，馆方禁拍时跳过。"
+      },
+      {
+        "shotName": "门前馆牌",
+        "basisUrl": "https://www.gzhqbwg.org.cn/list/24.html",
+        "basisLabel": "广州华侨博物馆 · 参观须知",
+        "evidenceLevel": "地物资料",
+        "evidence": "馆方参观须知确认沿江西路183号入口。站在大门侧边可以拍门额、入口和沿江街面，未查到能对应此角度的原图。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-guang-zhou-zhong-shan-ji-nian-tang",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "东北角木棉王树下公开游径",
+        "stand": "从纪念堂东北角游径站在古树围护线外，朝树冠或纪念堂方向分别拍",
+        "subject": "木棉王的树干、冠幅及季节性木棉花",
+        "frame": "走远先交代整株树。花期用 70–135mm 收花枝，遇景深不足让建筑只作背景。",
+        "light": "清晨或午后",
+        "referenceUrl": "https://www.douyin.com/video/7708177145579198163",
+        "referenceLabel": "抖音 · 中山纪念堂东北角木棉王原片",
+        "evidenceLevel": "具体机位视频",
+        "evidence": "作者明确把树定位在纪念堂东北角，视频为木棉王现场，可按围护线核对。"
+      },
+      {
+        "name": "礼堂开放看台的入口方向",
+        "stand": "礼堂开放参观且允许拍摄时，在可停留的看台或通道边看向穹顶",
+        "subject": "会堂空间、天花结构与成排座椅",
+        "frame": "全幅广角保持对称，人物入画时留出通道和距离。",
+        "light": "开放参观期间",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/gzjdgms/content/post_8659223.html",
+        "basisLabel": "越秀区政府 · 中山纪念堂",
+        "evidenceLevel": "地物资料",
+        "evidence": "公开资料介绍礼堂建筑和开放管理。演出或闭馆时仅保留室外取景。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-hai-zhu-qiao",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "北桥头回看钢构",
+        "stand": "海珠广场接海珠桥的公共人行侧，桥宽处与车道保持物理隔离",
+        "subject": "桥头钢架、江南方向的道路透视和通勤者",
+        "frame": "35mm 向钢架纵向找重复结构。车流多时手持，站稳后再选择人物。",
+        "light": "傍晚",
+        "referenceUrl": "https://www.douyin.com/video/7359362419660999948",
+        "referenceLabel": "抖音 · 海珠桥固定视角的跨年对照",
+        "evidenceLevel": "档案实拍",
+        "evidence": "作者把同一方向的旧影像与2024年对照，交通边界以当前现场为准。"
+      },
+      {
+        "name": "桥南侧滨江远看桥身",
+        "stand": "桥南滨江西路公开岸线，以步道宽处选择桥身舒展的一段",
+        "subject": "珠江横向水面、桥身、背景楼宇",
+        "frame": "用 50–85mm 横画幅卡住桥拱。蓝调把岸灯和水面反光留进画面。",
+        "light": "蓝调",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_haizhu_bridge.JPG",
+        "referenceLabel": "Cwek · 海珠桥岸上实拍",
+        "evidenceLevel": "档案实拍",
+        "evidence": "创作者的旧图从岸上拍到钢桁架和桥墩。原图无确切岸别，可对照远距离透视，使用公开步道。",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Guangzhou_haizhu_bridge.JPG",
+        "caption": "海珠桥与江面 · 2011年"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-guang-xiao-si",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "瘗发塔前公共院路",
+        "stand": "从祖师殿邻近公共院路走到塔可见处，在围护线外向上拍",
+        "subject": "瘗发塔多层出檐与寺院树冠",
+        "frame": "用 35–50mm 竖图正拍，树枝只保留一角，避免用超广把塔身拉斜。",
+        "light": "上午至下午柔光",
+        "referenceUrl": "https://www.youtube.com/watch?v=YgRvkUwKo88",
+        "referenceLabel": "摄影者原片 · 光孝寺瘗发塔",
+        "evidenceLevel": "同场景视频",
+        "evidence": "拍摄者点明瘗发塔，片中有塔体与相邻院落。"
+      },
+      {
+        "name": "大雄宝殿石阶下侧前方",
+        "stand": "正殿前开放石铺区的侧边，面对殿柱和台阶",
+        "subject": "大殿进深、檐角及柱廊",
+        "frame": "先以 35mm 横拍完整屋檐，稍斜走两步收柱列阴影。寺院有礼佛活动时保持距离。",
+        "light": "阴天或上午",
+        "referenceUrl": "https://www.thepaper.cn/newsDetail_forward_29284585",
+        "referenceLabel": "作者现场图文 · 光孝寺大殿与建筑细节",
+        "evidenceLevel": "同场景参考",
+        "evidence": "作者实地照片对应光孝寺正殿和材料细部。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-liu-rong-si",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "花塔院内近基座仰角",
+        "stand": "在花塔底层开放围护线外，朝塔身仰看并左右微调避开路标",
+        "subject": "砖塔逐层飞檐与塔尖",
+        "frame": "用 24–35mm 竖拍，稍后退减轻仰视变形。先找一侧树影避免天空过曝。",
+        "light": "上午或阴天",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Flowery_Pagoda_in_2017,_picture2.jpg",
+        "referenceLabel": "原图 · 六榕寺花塔",
+        "evidenceLevel": "档案实拍",
+        "evidence": "塔身自下而上的檐角和树线有直接参考。旧照片作角度比较，院内管理以当日为准。",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Flowery_Pagoda_in_2017,_picture2.jpg",
+        "caption": "花塔从院内仰望 · 2017年"
+      },
+      {
+        "name": "花塔与前方寺门同框",
+        "stand": "从寺内落脚的公开院路退至能同时看到门楣和塔身的位置",
+        "subject": "近处寺门、远处上半截花塔",
+        "frame": "35mm 以门楣占矮处、塔身占上半幅。水平移几步使门和塔分开。",
+        "light": "上午",
+        "referenceUrl": "https://commons.wikimedia.org/wiki/File:Flowery_Pagoda_in_2017,_picture5.jpg",
+        "referenceLabel": "原图 · 六榕寺寺门与花塔",
+        "evidenceLevel": "档案实拍",
+        "evidence": "旧图明确示范近处寺门与远处塔身同框。可在公共通行线内左右移动。",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Flowery_Pagoda_in_2017,_picture5.jpg",
+        "caption": "寺门框住花塔 · 2017年"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-guang-zhou-ren-min-gong-yuan",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "中央园路转向树列",
+        "stand": "从公园入口进入后沿主要步行线，在转向树荫的公开路口停留",
+        "subject": "树列、广场来人和步行方向",
+        "frame": "35mm 顺轴线拍，高光优先保住傍晚天空。想拍剪影等人与树错开。",
+        "light": "傍晚",
+        "referenceUrl": "https://www.youtube.com/watch?v=Co42fiRN8Zw",
+        "referenceLabel": "步行作者 · 广州人民公园傍晚实录",
+        "evidenceLevel": "同场景视频",
+        "evidence": "作者记录广州人民公园夏日晚间的公共步行环境，视频内找同空间。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-nan-yue-wang-bo-wu-yuan-wang-mu-zhan-qu",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "王墓原址墓道可见口",
+        "stand": "依馆方参观线，留在王墓入口允许停下的位置朝内看",
+        "subject": "原址砖石和进入墓室的空间尺度",
+        "frame": "不使用闪光灯，降低快门之前靠稳自身。参观队伍密集时从通道边等一轮。",
+        "light": "馆内开放时",
+        "referenceUrl": "https://www.youtube.com/watch?v=H79aqnqjh-k",
+        "referenceLabel": "参观者原视频 · 南越王墓及墓室",
+        "evidenceLevel": "具体机位视频",
+        "evidence": "视频为王墓原址的实际进入路线与墓室画面，可对照石墙和参观边界。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-nan-yue-wang-bo-wu-yuan-wang-gong-zhan-qu",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "曲流石渠遗址回折处",
+        "stand": "按王宫展区开放参观线走到曲流石渠能见折线的栏边",
+        "subject": "石渠、石板和遗址高差",
+        "frame": "用 24–35mm 俯拍两段转折，护栏外勿伸手。避开顶灯在玻璃上的直反光。",
+        "light": "上午开馆后",
+        "referenceUrl": "https://static.nfnews.com/content/202604/08/c12317817.html?enterColumnId=14",
+        "referenceLabel": "南方+实地报道 · 南越王博物院考古遗址",
+        "evidenceLevel": "同场景参考",
+        "evidence": "南方+实地报道记录王宫展区石渠遗址。石渠外边的视角以开放路线为准。"
+      }
+    ]
+  }
+]

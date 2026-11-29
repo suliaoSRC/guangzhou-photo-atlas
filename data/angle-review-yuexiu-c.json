@@ -1,0 +1,199 @@
+[
+  {
+    "placeId": "yue-xiu-san-yuan-gong",
+    "reviews": [
+      {
+        "shotName": "上行台阶侧",
+        "referenceUrl": "https://www.douyin.com/video/7710094444020091535",
+        "referenceLabel": "抖音 · 三元宫到访者原片",
+        "evidenceLevel": "同场景视频",
+        "evidence": "现场作者明确到访应元路三元宫。视频可核对山脚寺观环境，台阶准确角度现场调整。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-dong-hao-yong-bo-wu-guan",
+    "reviews": [
+      {
+        "shotName": "馆门侧边",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/ycty/content/post_8658280.html",
+        "referenceLabel": "越秀区 · 东濠涌博物馆现场图组",
+        "evidenceLevel": "同场景参考",
+        "evidence": "区政府有两栋旧民居改造的现场图，可核对入口建筑与涌边的距离。"
+      },
+      {
+        "shotName": "东濠溯源展区",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/ycty/content/post_8658280.html",
+        "basisLabel": "越秀区 · 东濠涌博物馆现场图组",
+        "evidenceLevel": "地物资料",
+        "evidence": "馆方确认此主题，当前可拍水系历史展板与旧广州河网。展柜和投影会调整，未核实能对上该展区站位的清晰样片。"
+      },
+      {
+        "shotName": "东濠哭泣展区",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/ycty/content/post_8658280.html",
+        "basisLabel": "越秀区 · 东濠涌博物馆现场图组",
+        "evidenceLevel": "地物资料",
+        "evidence": "馆方确认此主题，当前可拍昔日涌岸污染的图片及实物展示。展柜和投影会调整，未核实能对上该展区站位的清晰样片。"
+      },
+      {
+        "shotName": "东濠新篇展区",
+        "basisUrl": "https://www.yuexiu.gov.cn/zjyx/yxjd/ycty/content/post_8658280.html",
+        "basisLabel": "越秀区 · 东濠涌博物馆现场图组",
+        "evidenceLevel": "地物资料",
+        "evidence": "馆方确认此主题，当前可拍河涌更新前后的图文或影像。展柜和投影会调整，未核实能对上该展区站位的清晰样片。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-guang-jiu-tie-lu-ji-nian-yuan",
+    "reviews": [
+      {
+        "shotName": "车头连接位置外侧",
+        "referenceUrl": "https://news.dayoo.com/gzrbrmt/202506/26/170645_54840582.htm",
+        "referenceLabel": "广州日报 · 广九铁路纪念园及绿皮车现场图",
+        "evidenceLevel": "同场景参考",
+        "evidence": "广州日报有公园绿皮列车外观。连接段从公园允许走到的围护外侧观察。"
+      },
+      {
+        "shotName": "铁路记忆展板边",
+        "referenceUrl": "https://www.yuexiu.gov.cn/yxdt/yxkx/content/post_10961010.html",
+        "referenceLabel": "越秀区 · 广九铁路纪念园更新图文",
+        "evidenceLevel": "同场景参考",
+        "evidence": "区政府现场图组记录公园展示空间更新，板面内容与原图拍摄时期可能不同。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-guang-zhou-huo-che-zhan-zhan-qian-guang-chang",
+    "reviews": [
+      {
+        "shotName": "环市西路侧回拍广场",
+        "referenceUrl": "https://static.nfnews.com/content/202601/27/c12116392.html?enterColumnId=14",
+        "referenceLabel": "南方+ · 广州火车站近年广场变动",
+        "evidenceLevel": "同场景参考",
+        "evidence": "近年地面现场图可对照广州站原站房与新看板。实际从与车辆隔离的人行一侧拍。"
+      },
+      {
+        "shotName": "开放外沿侧看站房走势",
+        "referenceUrl": "https://static.nfnews.com/content/202601/24/c12106886.html",
+        "referenceLabel": "南方+ · 广州火车站50年广场与站房图集",
+        "evidenceLevel": "档案实拍",
+        "evidence": "照片按时间并列，包含多时期站前广场与站房。旧的车道及楼外功能变动需现场复核。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-lin-ke-ming-jiu-ju-chen-lie-guan",
+    "reviews": [
+      {
+        "shotName": "住宅入口外",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2023/06/20/740116b7977a4f36ad8892589f05e50a.html",
+        "referenceLabel": "广州新花城 · 林克明旧居修缮现场",
+        "evidenceLevel": "同场景参考",
+        "evidence": "新花城实地报道有旧居与入口的修缮状态，进门条件以场馆公告为准。"
+      },
+      {
+        "shotName": "花园庭院",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2023/06/20/740116b7977a4f36ad8892589f05e50a.html",
+        "referenceLabel": "广州新花城 · 林克明旧居修缮现场",
+        "evidenceLevel": "同场景参考",
+        "evidence": "记者现场图可比对老住宅的外部空间和入园尺度，照片未标定同一站位。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-wen-ming-lu-qi-lou",
+    "reviews": [
+      {
+        "shotName": "消防钟楼街面仰角",
+        "referenceUrl": "https://www.youtube.com/watch?v=ISS3IiJFcpk",
+        "referenceLabel": "摄影者原片 · 大南路至文明路街景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "沿文明路拍摄的步行影像可用于核对钟楼一带街面。拍摄从公共人行道端平机身，钟楼位置以实景为准。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-da-xiao-ma-zhan-shu-yuan-qun",
+    "reviews": [
+      {
+        "shotName": "流水井35号考亭书院",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/lyzx/content/post_10238781.html",
+        "referenceLabel": "越秀发布 · 古书院步行路线实景",
+        "evidenceLevel": "同场景参考",
+        "evidence": "越秀书院路线的实地照片用于对照考亭建筑及街区环境，外墙站位以现场通行线为准。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-tao-jin-lu-yu-tao-jin-she-qu",
+    "reviews": [
+      {
+        "shotName": "淘金东路坡道人行侧",
+        "basisUrl": "https://www.yuexiu.gov.cn/ggfw/whfwkx/content/post_10667292.html",
+        "basisLabel": "越秀区 · 淘金街区社区摄影",
+        "evidenceLevel": "地物资料",
+        "evidence": "关注上坡公共人行道的花箱、围墙和往返人流。社区摄影记录淘金街区，但未查到具体坡段的可对应样片。"
+      }
+    ],
+    "shots": []
+  },
+  {
+    "placeId": "yue-xiu-er-sha-dao-yi-shu-gong-yuan",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "岛上花期向广州塔取近远景",
+        "stand": "在艺术公园朝珠江的一侧开放游路找当季花木与塔身的连线，花坛外移动",
+        "subject": "前景花木、河岸和广州塔纵线",
+        "frame": "先用手机 2× 或 50mm 测塔身清晰度，再退到能交代绿地的宽幅。",
+        "light": "花期的早晨或下午",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2026/03/18/53077d0d16d04b55902632863c0a2e2b.html",
+        "referenceLabel": "广州新花城 · 二沙岛花海与广州塔",
+        "evidenceLevel": "同场景参考",
+        "evidence": "图文记录二沙岛花卉与广州塔方向。该角度取决于花区开放和当季种植。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-guang-zhou-da-qiao",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "桥上人行侧回看珠江新城",
+        "stand": "从海印或二沙岛方向抵达广州大桥的公共人行入口后，只在与车道隔开的桥面步行侧，朝北岸建筑看",
+        "subject": "桥上栏边、江面与珠江新城沿岸建筑",
+        "frame": "用中焦压缩楼体，不跨出人行范围。遇桥面风大将快门提到 1/250 秒。",
+        "light": "日落后蓝调",
+        "referenceUrl": "https://www.haizhu.gov.cn/hzdt/ztlm/tzhz/rjhj/yxhz/content/post_9227268.html",
+        "referenceLabel": "海珠发布 · 桥与江岸机位图文",
+        "evidenceLevel": "同场景参考",
+        "evidence": "海珠官方图文记录珠江周边站位，只采用有公开人行道的视角。"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-da-sha-tou-you-chuan-ma-tou",
+    "reviews": [],
+    "shots": [
+      {
+        "name": "港湾广场看泊位纵线",
+        "stand": "在江湾大桥与海印大桥之间从港湾广场面江的公共铺装看向两段码头连接",
+        "subject": "岸线、相邻泊位和来往游船",
+        "frame": "尝试由近端栏杆向远端引出纵深，保留车道和候船闸口空间。",
+        "light": "日落前后",
+        "referenceUrl": "https://gwj.gz.gov.cn/xwzx/gzgxw/content/post_9820823.html",
+        "referenceLabel": "市港务局 · 大沙头港湾广场与泊位实拍",
+        "evidenceLevel": "同场景参考",
+        "evidence": "官方报道定位港湾广场及各游船泊位，具体站位留在开放铺装。"
+      }
+    ]
+  }
+]

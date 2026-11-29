@@ -302,8 +302,8 @@
         "url": "https://static.nfnews.com/content/202509/27/c11769759.html?enterColumnId=83"
       },
       {
-        "label": "Category:Xinghai Garden - Wikimedia Commons",
-        "url": "https://commons.wikimedia.org/wiki/Category%3AXinghai_Garden"
+        "label": "番禺融媒 · 市桥星海公园东门内的冼星海雕像",
+        "url": "https://static.nfnews.com/content/202404/03/c8754615.html"
       }
     ],
     "shots": [
@@ -318,16 +318,18 @@
       },
       {
         "name": "冼星海雕像前",
-        "stand": "站到雕像前方步道中央，再向一侧稍移避开背景枝条。",
+        "stand": "从市桥星海公园东门进入，在雕像前的公共园路边移步选择背景。",
         "subject": "冼星海雕塑及园内树木背景。",
         "frame": "用中焦留出雕像上方空间，避免让树干正好穿过人物头部。",
-        "light": "上午或阴天，在亭檐下拍人像可避开斑驳直射光。",
-        "referenceUrl": "https://commons.wikimedia.org/wiki/Category%3AXinghai_Garden#:~:text=%E5%86%BC%E6%98%9F%E6%B5%B7%E9%9B%95%E5%83%8F",
-        "referenceLabel": "来源原页 · 冼星海雕像",
-        "photoPage": "https://commons.wikimedia.org/wiki/File:%E5%86%BC%E6%98%9F%E6%B5%B7%E9%9B%95%E5%83%8F.jpg"
+        "light": "上午或阴天，避开雕像脸部的斑驳直射光。",
+        "referenceUrl": "https://static.nfnews.com/content/202404/03/c8754615.html",
+        "referenceLabel": "番禺融媒 · 市桥星海公园东门内的冼星海雕像",
+        "photoPage": "https://commons.wikimedia.org/wiki/File:Xian_Xinghai_statue.jpg",
+        "evidenceLevel": "同场景参考",
+        "evidence": "原图与番禺融媒均指向番禺市桥星海公园。"
       }
     ],
-    "photoPage": "https://commons.wikimedia.org/wiki/File:%E5%86%BC%E6%98%9F%E6%B5%B7%E9%9B%95%E5%83%8F.jpg"
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Xian_Xinghai_statue.jpg"
   },
   {
     "name": "城北公园",

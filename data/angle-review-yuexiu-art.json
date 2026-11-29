@@ -1,0 +1,29 @@
+[
+  {
+    "placeId": "yue-xiu-guang-zhou-ren-min-yi-shu-zhong-xin",
+    "reviews": [
+      {
+        "shotName": "文塔旁柱廊",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2024/09/22/e160fb3640cd40339d268251426fdba6.html",
+        "referenceLabel": "广州日报 · 广州人民艺术中心建筑与艺苑现场",
+        "evidenceLevel": "同场景参考",
+        "evidence": "启用实地报道给出文塔与正面的舒展柱廊，可核对红白体块与周围空间。"
+      },
+      {
+        "shotName": "主馆木门门厅一侧",
+        "referenceUrl": "https://huacheng.gz-cmc.com/pages/2024/09/22/e160fb3640cd40339d268251426fdba6.html",
+        "referenceLabel": "广州日报 · 广州人民艺术中心建筑与艺苑现场",
+        "evidenceLevel": "同场景参考",
+        "evidence": "资料记录仿西关硬木雕花门扇和门厅立柱。当天开放路线和进门人流决定可站范围。"
+      },
+      {
+        "shotName": "艺苑叠水旁园路",
+        "referenceUrl": "https://www.yuexiu.gov.cn/zjyx/lyzx/content/post_10165984.html",
+        "referenceLabel": "越秀区 · 广州人民艺术中心开放现场图",
+        "evidenceLevel": "同场景参考",
+        "evidence": "开放报道有中庭景观环境。拍叠水请在公开园路看水面方向，不跨近处池边。"
+      }
+    ],
+    "shots": []
+  }
+]
