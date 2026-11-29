@@ -18,4 +18,55 @@ footer{background:var(--ink);color:#d7dfd3;font-size:.88rem}.footer-inner{min-he
 .coverage-note {color:var(--muted);font-size:.84rem;line-height:1.6;margin:.6rem 0}
 .timeline .current-stop .num {color:#173924;background:var(--accent);box-shadow:0 0 0 3px #dae8cd}
 .shot-copy .quiet-link {display:inline-block;margin:.2rem .8rem .2rem 0}
+
+.edition-link {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--forest);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.edition-link[aria-pressed="true"] {color: var(--ink)}
+.visit-guide {max-width: 82ch}
+.guide-sections {
+  display: grid;
+  gap: 1.4rem;
+  border-left: 2px solid var(--line);
+  padding-left: clamp(.9rem, 3vw, 1.7rem);
+}
+.guide-sections h3 {font-size: 1.08rem; margin-bottom: .25rem}
+.guide-sections p {line-height: 1.85; overflow-wrap: anywhere}
+.guide-sections p + p {margin-top: .65rem}
+.shot-index {
+  margin-bottom: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #eaf0e4;
+  padding: .45rem .85rem;
+}
+.shot-index ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+  gap: 0 1.6rem;
+  margin: 0;
+  padding-left: 1.4rem;
+}
+.shot-index a {
+  display: inline-block;
+  padding: .55rem .1rem;
+  color: var(--forest);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.shot:target {border-color: var(--forest); box-shadow: 0 0 0 2px var(--forest)}
+.shot:target, #camera-positions {scroll-margin-top: 1.1rem}
+.shot-evidence {margin-top: .25rem; color: var(--forest); font-size: .82rem}
+
+@media (max-width: 650px) {
+  .shot-index a {min-height: 44px}
+  .guide-sections {gap: 1rem}
+}
 @media(max-width:650px) {.secondary-filters .select-wrap {flex:1 1 7rem;min-width:0}}

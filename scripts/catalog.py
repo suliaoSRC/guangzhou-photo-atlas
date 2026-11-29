@@ -489,32 +489,63 @@ def enrich(places):
                 item['referenceLabel'] = available.get('referenceLabel') or '查看机位参考照片原页'
 
 
+def published_baseline(catalog):
+    records = {(item['district'], item['name']): item for item in catalog}
+    roster = json.loads((ROOT / 'data' / 'baseline-places.json').read_text(encoding='utf-8-sig'))
+    places = []
+    for district, name, place_id in roster:
+        item = records[district, name]
+        item['id'] = place_id
+        places.append(item)
+    return places
+
+
+def expanded_places(baseline):
+    keys = {name_key(p['name'], p['district'][:-1]) for p in baseline}
+    places = []
+    fields = ('name', 'district', 'address', 'style', 'light', 'transit', 'walk',
+              'intro', 'access', 'visit', 'practical', 'sources', 'shots')
+    for path in sorted((ROOT / 'data').glob('expansion-*.json')):
+        for item in json.loads(path.read_text(encoding='utf-8-sig')):
+            if article := item.pop('article', None):
+                item = {**article, **item}
+            name = item.get('name', '(未命名)')
+            missing = [field for field in fields if not item.get(field)]
+            if missing:
+                raise ValueError(f'{path.name}: {name} 缺少 {", ".join(missing)}')
+            district = item['district'].removesuffix('区')
+            if district not in DISTRICTS:
+                raise ValueError(f'{path.name}: {name} 的行政区有误')
+            key = name_key(name, district)
+            if key in keys:
+                raise ValueError(f'{path.name}: 地点重复 {name}（{district}区）')
+            keys.add(key)
+            for field in ('name', 'stand', 'subject', 'frame', 'light'):
+                if any(not shot.get(field) for shot in item['shots']):
+                    raise ValueError(f'{path.name}: {name} 有机位缺少 {field}')
+            for field in ('name', 'stand'):
+                if len({shot[field].strip() for shot in item['shots']}) != len(item['shots']):
+                    raise ValueError(f'{path.name}: {name} 有重复机位 {field}')
+            for shot in item['shots']:
+                if shot.get('referenceKind') == 'subject-text' and shot.get('referenceUrl'):
+                    shot['basisUrl'] = shot.pop('referenceUrl')
+                    shot['basisLabel'] = shot.pop('referenceLabel', '查看地物资料')
+            item['district'] = district + '区'
+            if item.get('tag') not in STYLE:
+                item['tag'] = classify(name + ' ' + (item.get('tag') or ''))
+            item['quality'] = '详查'
+            item['edition'] = '2026-11-expansion'
+            places.append(item)
+    return places
+
+
 def build(skip_images):
     CACHE.mkdir(exist_ok=True)
-    places = make_places()
+    baseline = published_baseline(make_places())
+    expansion = expanded_places(baseline)
+    places = baseline + expansion
     if not skip_images:
         enrich(places)
-    detailed = [item for item in places if item['quality'] == '详查']
-    directory = [item for item in places if item['quality'] != '详查']
-    directory.sort(key=lambda item: (
-        not bool(item.get('photo')), -len(item['sources']),
-        bool(re.search('社区公园|游园', item.get('directoryType', ''))),
-        len(item['address']) < 7))
-    district_sizes = collections.Counter(item['district'] for item in detailed)
-    places = detailed.copy()
-    keep_ids = set()
-    for item in directory:
-        if district_sizes[item['district']] < 27 or item.get('photo'):
-            district_sizes[item['district']] += 1
-            places.append(item)
-            keep_ids.add(id(item))
-    for item in directory:
-        if len(places) >= 420:
-            break
-        if id(item) not in keep_ids:
-            places.append(item)
-    places.sort(key=lambda item: (not bool(item.get('feature')), not bool(item.get('photo')),
-                                 item.get('quality') != '详查', DISTRICTS.index(item['district'][:-1])))
     ids = set()
     for item in places:
         item['id'] = item.get('id') or '-'.join(lazy_pinyin(item['district'][:-1] + item['name'])).lower()
@@ -529,6 +560,9 @@ def build(skip_images):
         item['nav'] = map_link(item['name'], item['district'])
         for shot in item['shots']:
             shot['nav'] = map_link(item['name'], item['district'], shot)
+            if item.get('edition'):
+                shot['navPrecision'] = ('coordinate' if '/marker?' in shot['nav'] else
+                                        'landmark' if shot.get('mapName') else 'place')
     aliases = {p['name']: p['id'] for p in places}
     route_path = ROOT / 'data' / 'routes.json'
     routes = json.loads(route_path.read_text(encoding='utf-8-sig')) if route_path.exists() else []
@@ -539,9 +573,13 @@ def build(skip_images):
     shots = [shot for item in places for shot in item['shots']]
     shot_photos = sum(bool(shot.get('photo')) for shot in shots)
     originals = sum(bool(shot.get('referenceUrl') or shot.get('photoPage')) and not shot.get('photo') for shot in shots)
+    expansion_shots = [shot for item in expansion for shot in item['shots']]
     data = {'places': places, 'routes': routes, 'counts': {'places': len(places), 'shots': len(shots),
              'photos': photos_count, 'shotPhotos': shot_photos, 'originals': originals,
              'missing': len(shots) - shot_photos - originals,
+             'expansionPlaces': len(expansion), 'expansionShots': len(expansion_shots),
+             'expansionWithFive': sum(len(p['shots']) >= 5 for p in expansion),
+             'expansionWithTwenty': sum(len(p['shots']) >= 20 for p in expansion),
              'detailed': sum(p['quality'] == '详查' for p in places)}, 'updated': '2026-11-30'}
     out = DOCS / 'data.json.new'
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
