@@ -1,0 +1,70 @@
+[
+  {
+    "placeId": "pan-yu-zhang-long-ye-sheng-dong-wu-shi-jie",
+    "reviews": [
+      {
+        "shotName": "乘车游览座席",
+        "referenceUrl": "https://www.douyin.com/video/7689400913488333667",
+        "referenceLabel": "抖音 · 洛洛的玩乐清单 · 乘小火车看散养动物",
+        "evidenceLevel": "具体机位视频",
+        "evidence": "拍摄者在园区小火车座席看开放区动物，点名长颈鹿。可对照车上视角，动物出现的位置随车次和活动变化。"
+      }
+    ]
+  },
+  {
+    "placeId": "huang-pu-jing-xia-xiang-cun-lv-you-jing-qu",
+    "reviews": [
+      {
+        "shotName": "稻田小火车的公开停靠区域",
+        "referenceUrl": "https://www.douyin.com/video/7710883565034130867",
+        "referenceLabel": "抖音 · 迳下村稻田小火车",
+        "evidenceLevel": "同场景视频",
+        "evidence": "原帖在迳下村乘田园小火车，能看到列车与沿线稻田。视频未标出固定停靠点，拍摄使用当前开放步行区域。"
+      }
+    ]
+  },
+  {
+    "placeId": "pan-yu-ling-yi-ge-mei-shu-guan",
+    "reviews": [
+      {
+        "shotName": "获准展厅一侧",
+        "referenceUrl": "https://www.douyin.com/video/7609700695004778661",
+        "referenceLabel": "抖音 · 另一个美术馆 · 作者展览实录",
+        "evidenceLevel": "同场景视频",
+        "evidence": "记录该馆某次临展的艺术作品，可对照展厅陈列。展品和进场规则以馆方当期安排为准。"
+      }
+    ]
+  },
+  {
+    "placeId": "tian-he-tian-huan-guang-chang",
+    "shots": [
+      {
+        "name": "三楼常来小聚附近俯看下沉广场",
+        "stand": "上到天环三楼，在常来小聚附近明确可通行的一侧确认能否看到下沉广场。仅在栏杆内取景。",
+        "subject": "广场中央节庆装置、栏边和商业街层次",
+        "frame": "前后移动至栏杆不会遮挡装置。用 24–35mm 横幅保留楼层，用手机 2× 收中央装置。",
+        "light": "傍晚至亮灯",
+        "mapName": "广州天环广场 常来小聚",
+        "season": "原帖为 2026 年圣诞季。后续布置及开放线以商场现场为准。",
+        "referenceUrl": "https://www.douyin.com/video/7710467085675546953",
+        "referenceLabel": "抖音 · 天环九个圣诞机位",
+        "evidenceLevel": "具体机位视频",
+        "evidence": "作者直接指出三楼常来小聚附近的小角落拍节庆全景。按当天商场和商家指引通行。"
+      }
+    ]
+  },
+  {
+    "placeId": "pan-yu-zhang-long-fei-niao-le-yuan",
+    "reviews": [
+      {
+        "shotName": "鸟类演示观众区",
+        "referenceUrl": "https://www.douyin.com/video/7685522288104160244",
+        "referenceLabel": "抖音 · 百鸟飞歌观演记录",
+        "evidenceLevel": "同场景视频",
+        "evidence": "原作者记述亲历百鸟飞歌表演。原帖也有其他园区内容，使用与该演出相关的片段对照，具体座席未标明。",
+        "basisUrl": "https://www.douyin.com/video/7534254027027107107",
+        "basisLabel": "抖音 · 长隆飞鸟乐园游园路线"
+      }
+    ]
+  }
+]

@@ -31,10 +31,14 @@
         "name": "亚运公园中央向南拍广州塔",
         "stand": "抵达公园中央开放区域，沿安全边界找到塔身与喷泉前景重合的位置。",
         "subject": "向南，条件合适可拍喷泉、塔灯与天幕同框。",
-        "frame": "保留水柱顶部的余量，1× 试拍。喷泉安排看当天公告。",
+        "frame": "有喷泉时保留水柱上方空间。停演期间把前景留给广场中轴或步行者剪影。",
         "light": "夜景",
         "referenceUrl": "https://www.douyin.com/video/7653112662423634417",
-        "referenceLabel": "抖音原视频 · 喷泉与广州塔"
+        "referenceLabel": "抖音原视频 · 往期喷泉与广州塔",
+        "evidenceLevel": "档案实拍",
+        "evidence": "原视频是往期表演。园区通知显示，2026年11月10日至12月20日暂停喷泉表演。",
+        "basisUrl": "https://m.sohu.com/a/1099769231_161795",
+        "basisLabel": "南方都市报转引园区暂停表演通知"
       }
     ],
     "feature": true

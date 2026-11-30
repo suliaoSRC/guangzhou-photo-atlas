@@ -30,13 +30,20 @@ const anchor = (type,id,label,extra='') => '<a href="'+attr(itemUrl(type,id))+'"
 const placeImage = p => p?.photo?.src ? p.photo : (p?.shots || []).find(s=>s.photo?.src)?.photo;
 const shotCount = p => (p.shots || []).length;
 const hasAngleUpdate = p => p.shots.some(s=>s.angleAdded || s.angleReviewed);
-const hasSocialPost = p => [p.referenceUrl,...(p.sources || []).map(s=>s.url),...(p.shots || []).map(s=>s.referenceUrl)].some(value=>{
-  const url = external(value);
-  if (!url) return false;
-  const {hostname, pathname, searchParams} = new URL(url);
-  if (/(^|\.)douyin\.com$/.test(hostname)) return /^\/(video|note)\/\d+/.test(pathname) || /^\d+$/.test(searchParams.get('modal_id') || '');
-  return /(^|\.)(xiaohongshu|rednote)\.com$/.test(hostname) && /^\/(explore|search_result|discovery\/item)\/[a-f0-9]{24}/.test(pathname);
-});
+const platformFilters = {xiaohongshu:'有小红书原帖', douyin:'有抖音原帖'};
+function socialPlatforms(p) {
+  const values=[p.referenceUrl,...(p.sources || []).map(s=>s.url),...(p.shots || []).map(s=>s.referenceUrl)];
+  return new Set(values.map(value=>{
+    const url = external(value);
+    if (!url) return '';
+    const {hostname, pathname, searchParams} = new URL(url);
+    if (/(^|\.)douyin\.com$/.test(hostname) &&
+        (/^\/(?:m\/)?(?:video|note)\/\d+\/?$/.test(pathname) || /^\d+$/.test(searchParams.get('modal_id') || ''))) return 'douyin';
+    if (/(^|\.)(xiaohongshu|rednote)\.com$/.test(hostname) &&
+        /^\/(?:explore|discovery\/item)\/[a-f0-9]{24}\/?$/i.test(pathname)) return 'xiaohongshu';
+    return '';
+  }).filter(Boolean));
+}
 const detailRow = (label, value) => display(value) ? '<div><dt>'+esc(label)+'</dt><dd>'+esc(value)+'</dd></div>' : '';
 const lens = '<i aria-hidden="true"></i>';
 const missingImage = '<div class="no-image">'+lens+'<span>站内暂无实拍图</span></div>';
@@ -119,7 +126,9 @@ function filtered() {
   const list=sortedPlaces.filter(p=>(!state.district || p.district===state.district) && (!state.tag || tags(p.tag).includes(state.tag)) &&
     (!state.light || p._lights.includes(state.light)) && words.every(w=>p._search.includes(w)) &&
     (state.coverage!=='详查' || p.quality==='详查') && (state.coverage!=='有实拍' || placeImage(p)) &&
-    (state.coverage!=='有抖音或小红书原作' || p._hasSocialPost) &&
+    (state.coverage!=='有抖音或小红书原作' || p._socialPlatforms.size) &&
+    (state.coverage!==platformFilters.xiaohongshu || p._socialPlatforms.has('xiaohongshu')) &&
+    (state.coverage!==platformFilters.douyin || p._socialPlatforms.has('douyin')) &&
     (state.coverage!=='本轮机位更新' || hasAngleUpdate(p)) &&
     (!state.edition || (state.edition==='附件补录' ? p.importBatch : p.edition && !p.importBatch)) &&
     (state.transport!=='已查地铁或电车' || /地铁|有轨电车|APM/.test(p.transit)));
@@ -158,7 +167,7 @@ function home() {
     '<label class="select-wrap"><span class="sr">按光线筛选</span><select data-filter="light">'+opt(lightOptions,'全部光线',state.light)+'</select></label></div>'+
     '<div class="secondary-filters">'+
     (latestPlaces?'<label class="select-wrap"><span class="sr">收录批次</span><select data-filter="edition">'+opt(batchOptions,'全部批次',state.edition)+'</select></label>':'')+
-    '<label class="select-wrap"><span class="sr">参考资料</span><select data-filter="coverage">'+opt(['有实拍','有抖音或小红书原作','详查',...(counts.anglePlaces?['本轮机位更新']:[])],'全部资料',state.coverage)+'</select></label>'+
+    '<label class="select-wrap"><span class="sr">参考资料</span><select data-filter="coverage">'+opt([...Object.values(platformFilters),'有抖音或小红书原作','有实拍','详查',...(counts.anglePlaces?['本轮机位更新']:[])],'全部资料',state.coverage)+'</select></label>'+
     '<label class="select-wrap"><span class="sr">交通条件</span><select data-filter="transport">'+opt(['已查地铁或电车'],'全部交通',state.transport)+'</select></label>'+
     '<label class="select-wrap"><span class="sr">排序</span><select data-filter="sort">'+opt(['机位最多','名称','区域'],'默认排序',state.sort)+'</select></label></div>'+
     '<p class="coverage-note">'+(latestPlaces?'<button class="edition-link" type="button" data-expansion="'+attr(latestBatch)+'" aria-pressed="'+String(state.edition===latestBatch)+'">查看'+esc(latestBatch)+' '+esc(latestPlaces)+' 处</button>，共 '+esc(latestShots)+' 个机位。':'')+
@@ -261,6 +270,7 @@ function render(moved=false) {
     restoreSaved();
     if (!history.state?.atlasFilters && query.get('batch')==='attachments' && atlas.counts?.importedPlaces) state.edition='附件补录';
     if (!history.state?.atlasFilters && query.get('review')==='angles' && atlas.counts?.anglePlaces) state.coverage='本轮机位更新';
+    if (!history.state?.atlasFilters && Object.hasOwn(platformFilters,query.get('platform'))) state.coverage=platformFilters[query.get('platform')];
     home();
   }
   document.title=title;
@@ -357,7 +367,7 @@ async function init() {
     if(!Array.isArray(atlas.places) || !Array.isArray(atlas.routes)) throw new Error('format');
     for(const p of atlas.places){
       p._lights=getLights(p);
-      p._hasSocialPost=hasSocialPost(p);
+      p._socialPlatforms=socialPlatforms(p);
       const shots=(p.shots || []).map(s=>[s.name,s.stand,s.subject,s.frame,s.light].map(display).join(' '));
       p._search=[p.name,p.district,p.address,p.tag,p.light,p.transit,p.style,p.intro,p.visit,...shots].map(display).join(' ').toLocaleLowerCase();
       places.set(String(p.id),p);
