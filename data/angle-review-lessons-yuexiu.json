@@ -1,0 +1,86 @@
+[
+  {
+    "placeId": "yue-xiu-guang-zhou-lan-pu",
+    "shots": [
+      {
+        "name": "茅舍时光之窗外侧",
+        "stand": "从兰圃茅舍开放入口进入，在允许拍摄的窗前留出通行距离",
+        "subject": "窗框、内部暗部与窗外园景",
+        "frame": "从能拍进完整窗框处开始，别把窗角截断。",
+        "light": "白天散射光",
+        "lesson": {
+          "topic": "光线",
+          "exercise": "先给窗外亮处测光，再对人物或窗沿测光拍一张。固定机位和焦段，比较两张的细节。",
+          "check": "选一张能看清窗外纹理且保住窗框层次的图。若有脸入镜，把脸移到靠窗一侧重拍。"
+        },
+        "referenceUrl": "https://lyylj.gz.gov.cn/zhzx/tpxw/content/post_9892242.html",
+        "referenceLabel": "市园林局 · 兰圃茅舍时光之窗实拍",
+        "evidence": "园林局发布的专门机位图组点名茅舍时光之窗，入内安排查看园方当日指引。",
+        "evidenceLevel": "同机位实拍"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-bei-jing-lu-bu-xing-jie",
+    "shots": [
+      {
+        "name": "新大新街角看裸眼屏",
+        "stand": "循北京路到新大新北京路店，在大屏斜对面的步行区找能看清屏幕折角的位置",
+        "subject": "转角屏、旧城街面与街上人流",
+        "frame": "画面下缘留人行区作尺度，别让屏幕占满整张。",
+        "light": "夜间屏幕播放时",
+        "lesson": {
+          "topic": "运动",
+          "exercise": "手机先拍一张屏幕画面，再固定位置连拍经过画面下方的人。控制曝光，比较人和屏幕同时可读的一帧。",
+          "check": "屏幕亮部应保留形状，行人没有挡住主内容。若屏幕有条纹，等下一轮动画并换一档快门试拍。"
+        },
+        "referenceUrl": "https://www.douyin.com/video/7281578170212437306",
+        "referenceLabel": "抖音 · 北京路裸眼屏现场",
+        "evidence": "作者展现北京路裸眼屏并描述路口，固定观看角度以现场播放和拥挤情况为准。",
+        "evidenceLevel": "同场景视频"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-liu-hua-hu-gong-yuan",
+    "shots": [
+      {
+        "name": "健身跑道与球场交界",
+        "stand": "从流花湖公园公开园路进入体育休闲区，站在健身跑道外侧、可见相邻球场的一段",
+        "subject": "跑道线、往返跑者和球场边界",
+        "frame": "压低手机，把跑道的线拉向画面中心。人物到画面三分之一附近时按下快门。",
+        "light": "晨间或午后",
+        "lesson": {
+          "topic": "运动",
+          "exercise": "站在跑道外相同位置先拍空跑道，再用连拍记录从远到近经过的跑者。手机无需切换镜头。",
+          "check": "对照两张，线条仍把视线带向跑者。选人和背景最不重叠的一帧。"
+        },
+        "referenceUrl": "https://m.thepaper.cn/newsDetail_forward_32177865",
+        "referenceLabel": "越秀发布 · 流花湖公园健身区实景",
+        "evidence": "园方现场图文记录健身跑道与球场用途。从允许停留处取景。",
+        "evidenceLevel": "同场景参考"
+      }
+    ]
+  },
+  {
+    "placeId": "yue-xiu-dong-hao-yong-bo-wu-guan",
+    "shots": [
+      {
+        "name": "东濠涌碧带公园步道弯折",
+        "stand": "从博物馆外沿东濠涌公共步道走，选水线和绿带有明显转折的一处，站在人行路内",
+        "subject": "水线、绿道和桥下阴影",
+        "frame": "用手机 1× 横拍，将两道不同的线留到画面远端。",
+        "light": "下午或阴天",
+        "lesson": {
+          "topic": "构图",
+          "exercise": "沿步道在相邻两个公开弯位各拍一张，保持同一焦段。第一张让水线从角落出发，第二张让步道从中央延伸。",
+          "check": "看哪张水线、步道和主体分得更开。放大检查画面边缘是否有半截栏杆或路牌。"
+        },
+        "referenceUrl": "https://www.youtube.com/watch?v=y8sNRsYcp1g",
+        "referenceLabel": "作者实走 · 东濠涌碧带公园",
+        "evidence": "步行实录可见东濠涌沿线水岸及园路，具体角度以公开岸线为准。",
+        "evidenceLevel": "同场景视频"
+      }
+    ]
+  }
+]

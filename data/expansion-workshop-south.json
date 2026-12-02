@@ -1,0 +1,763 @@
+[
+  {
+    "name": "罗家公园",
+    "district": "番禺区",
+    "address": "大龙街罗家村，公园一、二期开放区",
+    "tag": "社区人文、草地人像",
+    "style": "社区人文、草地人像",
+    "light": "晴天清早拍晨练，傍晚拍草地的低角度侧光",
+    "transit": "乘地铁到番禺广场站后，换乘往罗家村的公交或短程打车到罗家公园。进村后认一期公园牌坊和“好友营”导向牌。",
+    "walk": "由一期牌坊沿绿道看共建林，再绕二期阳光草坪步行，到好友营入口折回。想拍有人物的照片，可与同行者约在草坪边相遇。",
+    "article": {
+      "intro": "2026年投入使用的二期，把村里的共建林接到阳光草坪和露营地。适合拍一组从林荫走到开阔草地的村民日常。",
+      "access": "乘地铁到番禺广场站后，换乘往罗家村的公交或短程打车到罗家公园。进村后认一期公园牌坊和“好友营”导向牌。",
+      "visit": "由一期牌坊沿绿道看共建林，再绕二期阳光草坪步行，到好友营入口折回。想拍有人物的照片，可与同行者约在草坪边相遇。",
+      "practical": "好友营是否有人搭帐篷取决于当日情况。清早空场适合记录树影，周末可多留十分钟等生活场景。"
+    },
+    "sources": [
+      {
+        "label": "可露营！番禺罗家公园景点上新，你打卡了吗？",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/04/10/aec0fe1817834ff09d7c32ad98bc966b.html"
+      },
+      {
+        "label": "以“小切口”撬动城乡环境品质提升——番禺区大龙街罗家公园美丽细胞建设实践",
+        "url": "https://sthjj.gz.gov.cn/gkmlpt/content/10/10979/post_10979105.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "二期阳光草坪边",
+        "stand": "站在草坪旁的步道，面向草地和后方树列。",
+        "subject": "草坪、远树和休息平台",
+        "frame": "留一段浅色步道作前景，等人物走到草地与树林之间。",
+        "light": "阳光斜过树顶时。",
+        "mapName": "罗家公园",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2026/04/10/aec0fe1817834ff09d7c32ad98bc966b.html",
+        "referenceKind": "same-scene-photo",
+        "evidenceLevel": "同场景实拍",
+        "evidence": "区融媒体照片标注阳光草坪，可见中央草地及周围树列。",
+        "lesson": {
+          "topic": "构图",
+          "exercise": "保持人物位置不动，分别用平视和齐腰高度拍两次，看远树何时避开人物肩线。",
+          "check": "人物四周能否看出草地与树林的分界？"
+        },
+        "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/04/10/1775810559379055840.jpg?x-oss-process=style/content",
+        "referenceArticle": "https://huacheng.gz-cmc.com/pages/2026/04/10/aec0fe1817834ff09d7c32ad98bc966b.html",
+        "referenceLabel": "同场景实拍 · 查看媒体原图",
+        "caption": "区融媒体照片标注阳光草坪，可见中央草地及周围树列。"
+      },
+      {
+        "name": "好友营心形入口",
+        "stand": "沿二期指示牌抵达好友营，站在心形门正前方的公共步道。",
+        "subject": "粉色心形门、园地及树木",
+        "frame": "先让心形轮廓完整，再等同行者停在门内的草地上。",
+        "light": "薄云天或日落前，心形门边不会过曝。",
+        "mapName": "罗家公园",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2026/04/10/aec0fe1817834ff09d7c32ad98bc966b.html",
+        "referenceKind": "same-scene-photo",
+        "evidenceLevel": "同场景实拍",
+        "evidence": "现场图片显示好友营粉色心形门、草坪及远树。",
+        "lesson": {
+          "topic": "故事",
+          "exercise": "各拍一张无人入口和一张朋友穿门而入，观察哪一张更能说明这处营地的用途。",
+          "check": "心形边框是否完整，人物的脚有没有与门框重合？"
+        },
+        "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/04/10/1775810560156087006.jpg?x-oss-process=style/content",
+        "referenceArticle": "https://huacheng.gz-cmc.com/pages/2026/04/10/aec0fe1817834ff09d7c32ad98bc966b.html",
+        "referenceLabel": "同场景实拍 · 查看媒体原图",
+        "caption": "现场图片显示好友营粉色心形门、草坪及远树。"
+      }
+    ],
+    "newWorkshop": true,
+    "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/04/10/1775810559379055840.jpg?x-oss-process=style/content",
+    "referenceArticle": "https://huacheng.gz-cmc.com/pages/2026/04/10/aec0fe1817834ff09d7c32ad98bc966b.html",
+    "referenceLabel": "地点实拍 · 查看媒体原图"
+  },
+  {
+    "name": "长堤老舍微型美术馆",
+    "district": "番禺区",
+    "address": "市桥街海傍路45号，平安码头公园内",
+    "tag": "江岸建筑、夜色与展览纪实",
+    "style": "江岸建筑、夜色与展览纪实",
+    "light": "白天看青砖和门窗，入夜拍外立面洗墙灯",
+    "transit": "从市桥城区乘公交或打车到海傍路45号平安码头公园，沿园内步道找有铁艺花园围栏的老宅。建议直接定位长堤老舍。",
+    "walk": "下午先拍一楼门窗和展厅，再沿花园外侧退开看整栋宅子。若愿意等到天刚暗，从相同位置补一张亮灯后的立面。",
+    "article": {
+      "intro": "长堤老舍是市桥旧商埠的一处江岸老建筑。2026年10月改为微型美术馆，一楼木窗、青砖地和新装画灯共同留在画面里。",
+      "access": "从市桥城区乘公交或打车到海傍路45号平安码头公园，沿园内步道找有铁艺花园围栏的老宅。建议直接定位长堤老舍。",
+      "visit": "下午先拍一楼门窗和展厅，再沿花园外侧退开看整栋宅子。若愿意等到天刚暗，从相同位置补一张亮灯后的立面。",
+      "practical": "馆内作品随展期更换，先问值守人员哪些范围可拍。外立面可从公园公共步道观看。"
+    },
+    "sources": [
+      {
+        "label": "开门迎客，青砖老宅变身微型美术馆！番禺市桥“长堤老舍”正式投用",
+        "url": "https://news.dayoo.com/guangzhou/202610/14/139995_55012841.htm"
+      },
+      {
+        "label": "广州日报数字报-番禺市桥“长堤老舍”投用",
+        "url": "https://gzdaily.dayoo.com/pc/html/2026-10/15/content_873_916270.htm"
+      }
+    ],
+    "shots": [
+      {
+        "name": "花园外看江岸老宅",
+        "stand": "在花园栏外步道平移，找得到整栋老宅、也不遮挡园路的地方。",
+        "subject": "青砖外墙、窗洞与傍晚暖色灯带",
+        "frame": "竖线尽量保持平直，用围栏的一小段提示建筑与公园的位置关系。",
+        "light": "天刚暗而天空尚有蓝色时。",
+        "mapName": "长堤老舍微型美术馆",
+        "basisUrl": "https://news.dayoo.com/guangzhou/202610/14/139995_55012841.htm",
+        "referenceKind": "same-scene-photo",
+        "evidenceLevel": "同场景实拍",
+        "evidence": "广州日报将这张照片标为“入夜后的长堤老舍”，可对照外立面灯光。",
+        "lesson": {
+          "topic": "光线",
+          "exercise": "日落前后从同一点各拍一张，再按发亮的墙面略减曝光，比较窗洞和天空的层次。",
+          "check": "灯带亮部还有砖缝吗？屋檐与夜空能分开吗？"
+        },
+        "referenceUrl": "https://dayooimg.dayoo.com/www/202610/14/55012841_e25469f2-0ec5-449c-9d4e-968eeed5eee2.jpg",
+        "referenceArticle": "https://news.dayoo.com/guangzhou/202610/14/139995_55012841.htm",
+        "referenceLabel": "同场景实拍 · 查看媒体原图",
+        "caption": "广州日报将这张照片标为“入夜后的长堤老舍”，可对照外立面灯光。"
+      },
+      {
+        "name": "一楼展厅门窗侧",
+        "stand": "获准后站在一楼展线旁，沿展墙斜看原色木门窗和青砖地。",
+        "subject": "旧门窗、青砖地与当期书画",
+        "frame": "借一道门框包住展厅的一小段，把观众行走的空间留在画面下缘。",
+        "light": "室内现有射灯，关闭闪光。",
+        "mapName": "长堤老舍微型美术馆",
+        "basisUrl": "https://news.dayoo.com/guangzhou/202610/14/139995_55012841.htm",
+        "referenceKind": "same-scene-photo",
+        "evidenceLevel": "同场景实拍",
+        "evidence": "广州日报将这组照片标为馆内画作展陈，门窗、地面与当期展出的作品可作空间参考。",
+        "lesson": {
+          "topic": "故事",
+          "exercise": "先拍一张只见画作的近景，再退后加入旧门窗，比较两张照片交代的年代信息。",
+          "check": "画面是否既能认出展厅，也能辨出老屋材质？"
+        },
+        "referenceUrl": "https://dayooimg.dayoo.com/www/202610/14/55012841_fb4b1c08-f295-4898-90ba-f81dc1a5ba51.jpg",
+        "referenceArticle": "https://news.dayoo.com/guangzhou/202610/14/139995_55012841.htm",
+        "referenceLabel": "同场景实拍 · 查看媒体原图",
+        "caption": "广州日报将这组照片标为馆内画作展陈，门窗、地面与当期展出的作品可作空间参考。"
+      }
+    ],
+    "newWorkshop": true,
+    "referenceUrl": "https://dayooimg.dayoo.com/www/202610/14/55012841_e25469f2-0ec5-449c-9d4e-968eeed5eee2.jpg",
+    "referenceArticle": "https://news.dayoo.com/guangzhou/202610/14/139995_55012841.htm",
+    "referenceLabel": "地点实拍 · 查看媒体原图"
+  },
+  {
+    "name": "金洲山公园",
+    "district": "南沙区",
+    "address": "南沙中心城区，金洲山公园入口",
+    "tag": "社区山景、园路构图",
+    "style": "社区山景、园路构图",
+    "light": "晨间拍树影，日落前拍层叠植被",
+    "transit": "在南沙城区可定位“金洲山公园”主入口乘车前往。乘地铁到金洲一带后，按导航选择实际开放的公园入口接驳。",
+    "walk": "从山脚铺装广场开始，经休憩驿站旁的弯路往上走，再回到草坪一侧。无需寻找高层楼顶，沿路可拍两组高低不同的坡地场景。",
+    "article": {
+      "intro": "金洲山在2026年完成山体和园路整修。最适合拍的是园路沿坡起伏的层次，人在草地和竹林中出现时，也能读出这是一座社区山头。",
+      "access": "在南沙城区可定位“金洲山公园”主入口乘车前往。乘地铁到金洲一带后，按导航选择实际开放的公园入口接驳。",
+      "visit": "从山脚铺装广场开始，经休憩驿站旁的弯路往上走，再回到草坪一侧。无需寻找高层楼顶，沿路可拍两组高低不同的坡地场景。",
+      "practical": "市民报道提到傍晚观落日，植被会遮挡部分方向。时间不多时可在山脚拍树干的长阴影。"
+    },
+    "sources": [
+      {
+        "label": "中心城区休闲公园+1！金洲山公园正式开放",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/09/05/4b79cf41bbf4455bb2d343ef2477605c.html"
+      },
+      {
+        "label": "已正式开放！约3万㎡！广州新增一休闲公园",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/09/07/badab11cb215407298d867b1ccc4f681.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "山脚步道转弯处",
+        "stand": "站在步道内侧的宽处，朝路面弯入林中的方向看。",
+        "subject": "弯曲步道、绿坡和林木",
+        "frame": "横幅让路面由左下或右下进入，前方保留一段看得见的弯。",
+        "light": "早晨斜光或明亮阴天。",
+        "mapName": "金洲山公园",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2026/09/05/4b79cf41bbf4455bb2d343ef2477605c.html",
+        "referenceKind": "same-scene-photo",
+        "evidenceLevel": "同场景实拍",
+        "evidence": "开园报道的现场照可见转弯的步道，近处有草和灌木。",
+        "lesson": {
+          "topic": "构图",
+          "exercise": "从转弯前和后各拍一次，看哪一张能让路一直通向画面深处。",
+          "check": "步道在画边是否被切断？树枝有没有盖住弯道尽头？"
+        },
+        "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/09/05/1788596454561087622.jpg?x-oss-process=style/content",
+        "referenceArticle": "https://huacheng.gz-cmc.com/pages/2026/09/05/4b79cf41bbf4455bb2d343ef2477605c.html",
+        "referenceLabel": "同场景实拍 · 查看媒体原图",
+        "caption": "开园报道的现场照可见转弯的步道，近处有草和灌木。"
+      },
+      {
+        "name": "绿坡分层园路旁",
+        "stand": "沿开放支路走到对面能看见曲折步道的位置，站在路面回看绿坡。",
+        "subject": "坡地上几段高低不同的步道和树木",
+        "frame": "用稍长焦取两到三段园路，等一位行人经过其中一层。",
+        "light": "下午侧光能区分不同高度的草坡。",
+        "mapName": "金洲山公园",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2026/09/05/4b79cf41bbf4455bb2d343ef2477605c.html",
+        "referenceKind": "same-scene-photo",
+        "evidenceLevel": "同场景实拍",
+        "evidence": "金洲山专题照片呈现树丛间的折返园路和高低落差。",
+        "lesson": {
+          "topic": "故事",
+          "exercise": "在同一画面分别拍有行人和无人两张，对比人能否让坡度和距离读得更清楚。",
+          "check": "人物是否走在清晰的路面上，能否和另两层园路分开？"
+        },
+        "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/09/05/1788596454759045464.jpg?x-oss-process=style/content",
+        "referenceArticle": "https://huacheng.gz-cmc.com/pages/2026/09/05/4b79cf41bbf4455bb2d343ef2477605c.html",
+        "referenceLabel": "同场景实拍 · 查看媒体原图",
+        "caption": "金洲山专题照片呈现树丛间的折返园路和高低落差。"
+      }
+    ],
+    "newWorkshop": true,
+    "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/09/05/1788596454561087622.jpg?x-oss-process=style/content",
+    "referenceArticle": "https://huacheng.gz-cmc.com/pages/2026/09/05/4b79cf41bbf4455bb2d343ef2477605c.html",
+    "referenceLabel": "地点实拍 · 查看媒体原图"
+  },
+  {
+    "name": "南沙国际金融岛足球公园",
+    "district": "南沙区",
+    "address": "横沥国际金融岛，期货产业园南侧",
+    "tag": "运动纪实、绿茵肖像",
+    "style": "运动纪实、绿茵肖像",
+    "light": "下午侧光拍传接球，阴天拍均匀草纹",
+    "transit": "乘地铁18号线至横沥站，再按当日公交或打车接驳，目的地选“南沙国际金融岛足球公园”。有比赛时按票面或现场标示进入观赛区。",
+    "walk": "从场外先确认比赛方向，再选观众席看完整攻防。若场地管理方允许，在同一场比赛里换到边线外的指定观众位置拍一次近景。",
+    "article": {
+      "intro": "2026年开园的足球公园位于期货产业园南侧，比赛场地和观众席构成两种观看距离。在这里练习的是看清传球开始和结束的瞬间。",
+      "access": "乘地铁18号线至横沥站，再按当日公交或打车接驳，目的地选“南沙国际金融岛足球公园”。有比赛时按票面或现场标示进入观赛区。",
+      "visit": "从场外先确认比赛方向，再选观众席看完整攻防。若场地管理方允许，在同一场比赛里换到边线外的指定观众位置拍一次近景。",
+      "practical": "进草场踢球、进入席位观赛各有场地安排。拍业余比赛先询问组织方，别把脚架放在球员、裁判行进线上。"
+    },
+    "sources": [
+      {
+        "label": "运动露营新去处，南沙国际金融岛足球公园开园！",
+        "url": "https://static.nfnews.com/content/202603/29/c12288359.html"
+      },
+      {
+        "label": "横沥岛足球公园真草足球场竣工-广州市南沙区人民政府门户网站",
+        "url": "https://www.gzns.gov.cn/tzns/tzdt/nsdt/content/post_10910062.html"
+      },
+      {
+        "label": "足球爱好者看过来！南沙横沥新增一处高规格踢球场地",
+        "url": "https://static.nfnews.com/content/202604/02/c12302610.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "观众席中段看两线推进",
+        "stand": "坐在已开放的侧向观众席中部，面朝中场而非紧盯球门。",
+        "subject": "接球的人、传球者、边线和后方队形",
+        "frame": "横向留足传球方向的空间，用两到三个人交代这一脚球的去向。",
+        "light": "明亮阴天或下午。",
+        "mapName": "南沙国际金融岛足球公园",
+        "basisUrl": "https://static.nfnews.com/content/202603/29/c12288359.html",
+        "referenceKind": "same-scene-photo",
+        "evidenceLevel": "同场景实拍",
+        "evidence": "开园图文有球员比赛和观赛环境实拍，画面用于参考球员及草场，座席位置由活动安排。",
+        "lesson": {
+          "topic": "运动",
+          "exercise": "一组只跟球拍，另一组先对向接应球员，等传球出现时再按快门。",
+          "check": "照片里能否同时看出球在哪里、下一位接球的人在哪里？"
+        },
+        "referenceUrl": "https://media.nfnews.com/nfplus/ossfs/pic/xy/202603/29/4875a244-68bc-4314-810f-c0ad1ec12f19.jpg?x-oss-process=style/w640",
+        "referenceArticle": "https://static.nfnews.com/content/202603/29/c12288359.html",
+        "referenceLabel": "同场景实拍 · 查看媒体原图",
+        "caption": "开园图文有球员比赛和观赛环境实拍，画面用于参考球员及草场，座席位置由活动安排。"
+      },
+      {
+        "name": "比赛边线外的侧向观众位",
+        "stand": "在园区划出的场外观众通道侧对边线，保持与球员冲刺方向的间距。",
+        "subject": "带球冲刺的球员、草皮与远侧建筑",
+        "frame": "让球员从画幅侧面经过，球、鞋尖和空出的跑动空间放在同一张里。",
+        "light": "逆光较强时选择侧向较亮的一端。",
+        "mapName": "南沙国际金融岛足球公园",
+        "basisUrl": "https://static.nfnews.com/content/202603/29/c12288359.html",
+        "referenceKind": "same-scene-photo",
+        "evidenceLevel": "同场景实拍",
+        "evidence": "开园首场比赛报道有队伍与球场背景实拍；拍摄边界须以现场划线为准。",
+        "lesson": {
+          "topic": "运动",
+          "exercise": "在同一位置先用快门优先约1/800秒凝固动作，再用约1/60秒转身跟拍另一趟冲刺。",
+          "check": "第一张的球缘是否清楚，第二张的脸与运动方向是否仍能辨认？"
+        },
+        "referenceUrl": "https://media.nfnews.com/nfplus/ossfs/pic/xy/202603/29/561fc7c9-01a2-4f4e-8ea4-e27c379997f1.png?x-oss-process=style/w640",
+        "referenceArticle": "https://static.nfnews.com/content/202603/29/c12288359.html",
+        "referenceLabel": "同场景实拍 · 查看媒体原图",
+        "caption": "开园首场比赛报道有队伍与球场背景实拍；拍摄边界须以现场划线为准。"
+      }
+    ],
+    "newWorkshop": true,
+    "referenceUrl": "https://media.nfnews.com/nfplus/ossfs/pic/xy/202603/29/4875a244-68bc-4314-810f-c0ad1ec12f19.jpg?x-oss-process=style/w640",
+    "referenceArticle": "https://static.nfnews.com/content/202603/29/c12288359.html",
+    "referenceLabel": "地点实拍 · 查看媒体原图"
+  },
+  {
+    "name": "星海云纱桥下公园",
+    "district": "南沙区",
+    "address": "榄核镇绿村村人绿路41-8号，南二环桥底",
+    "tag": "亲子运动、桥下空间",
+    "style": "亲子运动、桥下空间",
+    "light": "白天从桥边进入侧光，桥底适合避开顶光",
+    "transit": "乘车导航“星海云纱SPACE”或人绿路41-8号，从外围绿道进入南二环桥下，自驾在标线车位停好再步行。",
+    "walk": "先到“破茧成蝶”沙池看主题造型，再到平衡车泵道外看小骑手如何越过缓坡。桥下也有球场，想拍安静的空间可选工作日上午。",
+    "article": {
+      "intro": "南二环经过绿村时，桥下曾是一片闲置地。2026年7月开放的公园把蚕茧、香云纱和运动设施放进同一个有顶的空间。由外面的亮草坪拐进桥下，观察颜色怎样随光线改变。",
+      "access": "乘车导航“星海云纱SPACE”或人绿路41-8号，从外围绿道进入南二环桥下，自驾在标线车位停好再步行。",
+      "visit": "先到“破茧成蝶”沙池看主题造型，再到平衡车泵道外看小骑手如何越过缓坡。桥下也有球场，想拍安静的空间可选工作日上午。",
+      "practical": "不要站在平衡车线路尽头，也不要让同行者走进孩子的落地区域。人物拍摄以同行者或征得同意的对象为主。"
+    },
+    "sources": [
+      {
+        "label": "中秋国庆假期游南沙榄核，最新游玩攻略看这里",
+        "url": "https://static.nfnews.com/content/202609/21/c12841295.html"
+      },
+      {
+        "label": "广州日报-桥下“边角料”长成娃的游乐场",
+        "url": "https://gzdaily.dayoo.com/h5/html5/2026-08/07/content_870_913014.htm"
+      }
+    ],
+    "shots": [
+      {
+        "name": "破茧成蝶沙池外沿",
+        "stand": "从桥下休闲步道停在沙池外，侧向看主题设施和上方桥梁。",
+        "subject": "沙池、蚕茧主题造型和桥底跨度",
+        "frame": "降低机位，让弧形设施对照直线桥梁，在沙池上方留出一块干净背景。",
+        "light": "工作日上午，空场时能看清设施轮廓。",
+        "mapName": "星海云纱桥下公园",
+        "basisUrl": "https://static.nfnews.com/content/202609/21/c12841295.html",
+        "referenceKind": "same-scene-photo",
+        "evidenceLevel": "同场景实拍",
+        "evidence": "榄核镇游览报道在“星海云纱桥下公园”小节附桥下游乐区实拍；沙池的主题名称由广州日报现场指南核对。",
+        "lesson": {
+          "topic": "构图",
+          "exercise": "先正对造型拍一张，再横移到能看见桥柱的位置，比较哪张更容易认出这是桥下公园。",
+          "check": "桥梁直边是否仍可辨？沙池有没有被近处栏杆切碎？"
+        },
+        "referenceUrl": "https://media.nfnews.com/nfplus/ossfs/pic/xy/202609/21/486b9fa2-506a-4271-90bc-47db2ef75fc4.jpg?x-oss-process=style/w640",
+        "referenceArticle": "https://static.nfnews.com/content/202609/21/c12841295.html",
+        "referenceLabel": "同场景实拍 · 查看媒体原图",
+        "caption": "榄核镇游览报道在“星海云纱桥下公园”小节附桥下游乐区实拍；沙池的主题名称由广州日报现场指南核对。"
+      },
+      {
+        "name": "平衡车泵道侧方",
+        "stand": "在微地形泵道外的公共停留处侧看缓坡，请同行骑手按场地规则经过。",
+        "subject": "小轮越过坡顶的一瞬和后方桥墩",
+        "frame": "镜头平行于前进方向，提前在坡顶附近对焦，让车头前方留白。",
+        "light": "桥下有侧光的一段；不要堵住出入口。",
+        "mapName": "星海云纱桥下公园",
+        "basisUrl": "https://static.nfnews.com/content/202609/21/c12841295.html",
+        "referenceKind": "subject-text",
+        "evidenceLevel": "主体资料",
+        "evidence": "广州日报逐项列出微地形平衡车泵道。同侧能完整拍到坡顶的样片暂缺。",
+        "lesson": {
+          "topic": "运动",
+          "exercise": "连续拍上坡、到顶、离开三帧，回看前轮何时从地面背景中分离。",
+          "check": "能否看出轮胎越坡的时刻且骑手头部未与桥墩重叠？"
+        }
+      }
+    ],
+    "newWorkshop": true,
+    "referenceUrl": "https://media.nfnews.com/nfplus/ossfs/pic/xy/202609/21/486b9fa2-506a-4271-90bc-47db2ef75fc4.jpg?x-oss-process=style/w640",
+    "referenceArticle": "https://static.nfnews.com/content/202609/21/c12841295.html",
+    "referenceLabel": "地点实拍 · 查看媒体原图"
+  },
+  {
+    "name": "大山乸森林公园",
+    "district": "南沙区",
+    "address": "黄阁镇，北门设在吉祥路，乌石湾另有入口",
+    "tag": "森林徒步、城市远眺、纵深层次",
+    "style": "森林徒步、城市远眺、纵深层次",
+    "light": "雨后转晴望城，上午斜光拍桉树林",
+    "transit": "可先到地铁4号线黄阁站，按导航或短程接驳至吉祥路北门。要拍乌石湾骑行道，则直接定位乌石湾入口，两个入口之间留出步行时间。",
+    "walk": "体力有限时，从乌石湾沿林间开放步道走一段原路回。要登顶则按山上路标按步行线去烟墩顶，回程先认清原入口方向。",
+    "article": {
+      "intro": "大山乸主峰烟墩顶海拔约225米。2026年秋的开放活动从吉祥路北门出发，山上的绿岭与蕉门、明珠湾楼群能出现在同一视线内。",
+      "access": "可先到地铁4号线黄阁站，按导航或短程接驳至吉祥路北门。要拍乌石湾骑行道，则直接定位乌石湾入口，两个入口之间留出步行时间。",
+      "visit": "体力有限时，从乌石湾沿林间开放步道走一段原路回。要登顶则按山上路标按步行线去烟墩顶，回程先认清原入口方向。",
+      "practical": "不要走下矿坑边斜坡找倒影。骑行者较多时全程站在标示的步行一侧，远眺照片受江口空气能见度影响。"
+    },
+    "sources": [
+      {
+        "label": "大山乸森林公园10月1日焕新亮相！徒步报名→",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/09/29/fc92994ab2664e958be4e04c2a2d9f1a.html"
+      },
+      {
+        "label": "广州南沙“城央绿心”焕新而来！工业重镇黄阁迎诗意转身",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/08/23/4bb8db47c17249d3bc3c631879fcfc99.html"
+      },
+      {
+        "label": "山不见我，我去见山，小朋友说小小大山乸拿下#亲子户外游玩 #户外带娃好地方 #山顶遛娃 #爬山溜娃好去处 #大山乸 - ",
+        "url": "https://www.douyin.com/video/7691572890873462227"
+      }
+    ],
+    "shots": [
+      {
+        "name": "乌石湾入口的环山林道",
+        "stand": "从乌石湾入山，在步行侧宽处面向顺山势弯曲的路段观察桉树。",
+        "subject": "桉树林、慢行道和经过的人",
+        "frame": "给弯道上端留出开口，让同行者走到路面亮暗交界处再拍。",
+        "light": "上午阳光从树列侧面穿入时。",
+        "mapName": "大山乸森林公园",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2026/09/29/fc92994ab2664e958be4e04c2a2d9f1a.html",
+        "referenceKind": "same-scene-photo",
+        "evidenceLevel": "同场景实拍",
+        "evidence": "报道将这张从上方拍的照片标作新修环山骑行道，可看走向。建议机位是在步行侧，角度较低。",
+        "lesson": {
+          "topic": "光线",
+          "exercise": "固定构图，让同行者先站在深树荫里，再走到柔光边缘各拍一张。",
+          "check": "两张里哪张能看清人脸，同时保住绿叶的层次？"
+        },
+        "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/08/23/1787466583497013396.jpg?x-oss-process=style/content",
+        "referenceArticle": "https://huacheng.gz-cmc.com/pages/2026/08/23/4bb8db47c17249d3bc3c631879fcfc99.html",
+        "referenceLabel": "同场景实拍 · 查看媒体原图",
+        "caption": "报道将这张从上方拍的照片标作新修环山骑行道，可看走向。建议机位是在步行侧，角度较低。"
+      },
+      {
+        "name": "烟墩顶开放眺望处",
+        "stand": "按登山指示到烟墩顶，在开放停留处顺前景山脊望向蕉门和明珠湾。",
+        "subject": "前景树林、远处山脊与城市楼群",
+        "frame": "先取低矮山脊作底，再用中焦选楼群最易分辨的一段。",
+        "light": "雨后空气清透时；逆光雾重便换拍近山。",
+        "mapName": "大山乸森林公园",
+        "basisUrl": "https://huacheng.gz-cmc.com/pages/2026/09/29/fc92994ab2664e958be4e04c2a2d9f1a.html",
+        "referenceKind": "same-scene-photo",
+        "evidenceLevel": "同场景实拍",
+        "evidence": "广州日报的登高报道配图可看山岭与远景的大致关系。10月1日另有抖音亲子徒步原帖点名登顶，未标明作者的具体观景角度。",
+        "lesson": {
+          "topic": "构图",
+          "exercise": "在同一处各拍一张广角和中焦。裁掉一侧杂乱天空，看看中焦图能否更清楚地讲出山与城的关系。",
+          "check": "是否还能分出前山、中间树冠与远城三层？"
+        },
+        "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/09/29/1790667583692046527.jpg?x-oss-process=style/content",
+        "referenceArticle": "https://huacheng.gz-cmc.com/pages/2026/09/29/fc92994ab2664e958be4e04c2a2d9f1a.html",
+        "referenceLabel": "同场景实拍 · 查看媒体原图",
+        "caption": "广州日报的登高报道配图可看山岭与远景的大致关系。10月1日另有抖音亲子徒步原帖点名登顶，未标明作者的具体观景角度。"
+      }
+    ],
+    "newWorkshop": true,
+    "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/08/23/1787466583497013396.jpg?x-oss-process=style/content",
+    "referenceArticle": "https://huacheng.gz-cmc.com/pages/2026/08/23/4bb8db47c17249d3bc3c631879fcfc99.html",
+    "referenceLabel": "地点实拍 · 查看媒体原图"
+  },
+  {
+    "name": "南沙儿童公园",
+    "district": "南沙区",
+    "address": "蕉门河畔，海滨路与莲溪大道一带，南沙儿童公园入口",
+    "tag": "海洋主题游乐设施、亲子纪实",
+    "style": "海洋主题游乐设施、亲子纪实",
+    "light": "阴天拍饱和色，傍晚拍游具侧影",
+    "transit": "导航“南沙儿童公园”沿海滨路一侧抵达，再依入口导览找海洋游乐区。地铁到蕉门片区后可按当天公交接驳。",
+    "walk": "先绕章鱼滑梯外沿看触角放射的方向，再走到鲸鱼攀爬设施的侧面。之后可绕往林下和草坪，让眼睛从高饱和颜色中休息片刻。",
+    "article": {
+      "intro": "蕉门河畔的南沙儿童公园在2025年换上海洋主题设备，随后继续更新湿地科普和林下休憩区。长得像章鱼和鲸鱼的滑梯很适合拍一组只用形状讲故事的照片。",
+      "access": "导航“南沙儿童公园”沿海滨路一侧抵达，再依入口导览找海洋游乐区。地铁到蕉门片区后可按当天公交接驳。",
+      "visit": "先绕章鱼滑梯外沿看触角放射的方向，再走到鲸鱼攀爬设施的侧面。之后可绕往林下和草坪，让眼睛从高饱和颜色中休息片刻。",
+      "practical": "避开滑梯落地点和攀爬架正下方。家长拍孩子可先站稳选好画面，让孩子照常玩耍。"
+    },
+    "sources": [
+      {
+        "label": "广东建设报-海洋元素激活儿童游乐空间",
+        "url": "https://ep.ycwb.com/epaper/gdjs/html/2025-09/02/content_1164_722525.htm"
+      },
+      {
+        "label": "“鲸鱼潜海”！南沙儿童公园焕新升级→",
+        "url": "https://huacheng.gz-cmc.com/pages/2024/09/25/25b0beadabbc4d40908731fde3c02b04.html"
+      },
+      {
+        "label": "南沙儿童公园揭牌 生育友好新地标+1-广州市南沙区人民政府门户网站",
+        "url": "https://www.gzns.gov.cn/zfxxgkml/gzsnsqwsjkj/zwdt/content/mpost_10843384.html"
+      }
+    ],
+    "shots": [
+      {
+        "name": "梦幻章鱼滑梯外沿",
+        "stand": "站在游乐地垫以外，使章鱼头和一条滑梯在同一个斜向平面。",
+        "subject": "明黄色章鱼与向地面延伸的触角",
+        "frame": "从侧前方把一条触角收完整，对面树荫可压住杂乱背景。",
+        "light": "散射光，鲜黄游具细节较易保留。",
+        "mapName": "南沙儿童公园",
+        "basisUrl": "https://ep.ycwb.com/epaper/gdjs/html/2025-09/02/content_1164_722525.htm",
+        "referenceKind": "subject-text",
+        "evidenceLevel": "主体资料",
+        "evidence": "南沙建设中心的报道明确列出约四米高的黄色章鱼和触角滑道。尚未核实一张只拍章鱼侧前方的近照。",
+        "lesson": {
+          "topic": "构图",
+          "exercise": "固定焦距，在设施外围换三个方向，找出章鱼头与滑道最易分开的一个。",
+          "check": "即使没有人物，主体是否仍像一只张开触角的章鱼？"
+        }
+      },
+      {
+        "name": "鲸鱼攀爬设施侧面",
+        "stand": "走到鲸鱼造型与网架相邻的一侧，站在陪护区观察鲸鱼外形。",
+        "subject": "鲸鱼轮廓、网架与蓝色地面",
+        "frame": "平视先收完整鱼身，再拍孩子伸手攀网的细节。",
+        "light": "阴天或大面积阴影中。",
+        "mapName": "南沙儿童公园",
+        "basisUrl": "https://ep.ycwb.com/epaper/gdjs/html/2025-09/02/content_1164_722525.htm",
+        "referenceKind": "same-scene-photo",
+        "evidenceLevel": "同场景实拍",
+        "evidence": "南沙儿童公园“鲸鱼潜海”报道的游具实拍，可见滑道、支架及蓝色地垫；拍摄侧面时会看到不同背景。",
+        "lesson": {
+          "topic": "故事",
+          "exercise": "拍一张鲸鱼与场地全景，再拍一张手抓网绳的特写，用两幅交代游具的形状和玩法。",
+          "check": "第一张能认出鲸鱼吗？第二张有没有保留网绳与手的接触点？"
+        },
+        "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2024/09/25/1727264722908053363.jpg?x-oss-process=style/content",
+        "referenceArticle": "https://huacheng.gz-cmc.com/pages/2024/09/25/25b0beadabbc4d40908731fde3c02b04.html",
+        "referenceLabel": "同场景实拍 · 查看媒体原图",
+        "caption": "南沙儿童公园“鲸鱼潜海”报道的游具实拍，可见滑道、支架及蓝色地垫；拍摄侧面时会看到不同背景。"
+      }
+    ],
+    "newWorkshop": true,
+    "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2024/09/25/1727264722908053363.jpg?x-oss-process=style/content",
+    "referenceArticle": "https://huacheng.gz-cmc.com/pages/2024/09/25/25b0beadabbc4d40908731fde3c02b04.html",
+    "referenceLabel": "地点实拍 · 查看媒体原图"
+  }
+,
+{
+  "name": "广州市南华珠宝艺术博物馆",
+  "district": "南沙区",
+  "address": "东涌镇庆科西路16号",
+  "tag": "现代建筑、矿物色彩与室内静物",
+  "style": "现代建筑、矿物色彩与室内静物",
+  "light": "白天拍宝盒外立面，室内用展柜现有光",
+  "transit": "在馆方渠道确认当天预约，携带登记证件。地铁4号线可到庆盛站，再换公交或打车到庆科西路16号。",
+  "walk": "在建筑外侧拍完入口后，沿一楼常设展线看矿物科普区，继而走到《千里江山图》墙绘。想避开反光，可以在阅览线内向一侧轻移。",
+  "article": {
+    "intro": "新馆自2024年11月底对公众开放。先看宝盒造型的入口，再去看用矿物颜料摹绘的青绿山水，建筑、材料、成品可以接成一组照片。",
+    "access": "在馆方渠道确认当天预约，携带登记证件。地铁4号线可到庆盛站，再换公交或打车到庆科西路16号。",
+    "visit": "在建筑外侧拍完入口后，沿一楼常设展线看矿物科普区，继而走到《千里江山图》墙绘。想避开反光，可以在阅览线内向一侧轻移。",
+    "practical": "留意展厅的摄影标识，在荧光展区收起补光灯。三四楼临展需先确认当日是否开放。"
+  },
+  "sources": [
+    {
+      "label": "南沙第三家博物馆向公众免费开放-广州市南沙区人民政府门户网站",
+      "url": "https://www.gzns.gov.cn/zwgk/rdzt/zzyyzq/zwdt/content/post_10000858.html"
+    },
+    {
+      "label": "广州四大新晋博物馆打卡指南，文化新体验抢先看！ 广州市规划和自然资源局网站",
+      "url": "https://ghzyj.gz.gov.cn/zwgk/xxgkml3/gzdt/content/post_10285325.html"
+    },
+    {
+      "label": "明日开馆，免费参观，南沙又一个网红打卡点→",
+      "url": "https://huacheng.gz-cmc.com/pages/2024/11/28/f2f8cd4c05e04066af1211f2ebb15d05.html"
+    }
+  ],
+  "shots": [
+    {
+      "name": "门前仰看宝盒开口",
+      "stand": "在入口前公共铺装退开，向白色外墙与弯曲玻璃相交的一侧稍移。",
+      "subject": "如盒盖掀起的外立面、入口和人的尺度",
+      "frame": "让亮墙与较暗玻璃在画面里相接，保留门口的一段铺装。",
+      "light": "明亮阴天或下午侧光。",
+      "mapName": "广州市南华珠宝艺术博物馆",
+      "basisUrl": "https://www.gzns.gov.cn/zwgk/rdzt/zzyyzq/zwdt/content/post_10000858.html",
+      "referenceKind": "same-scene-photo",
+      "evidenceLevel": "同场景实拍",
+      "evidence": "馆方探馆报道配图可见白色外墙、玻璃幕墙和掀起的入口结构。",
+      "lesson": {
+        "topic": "构图",
+        "exercise": "先拍正面再走至斜前方，各留完整门洞，比较哪一幅更容易认出掀起的盒盖。",
+        "check": "相交处的两条边线是否分开？白墙上的切面是否可见？"
+      },
+      "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2024/11/28/1732768336176040435.jpg?x-oss-process=style/content",
+      "referenceArticle": "https://huacheng.gz-cmc.com/pages/2024/11/28/f2f8cd4c05e04066af1211f2ebb15d05.html",
+      "referenceLabel": "同场景实拍 · 查看媒体原图",
+      "caption": "馆方探馆报道配图可见白色外墙、玻璃幕墙和掀起的入口结构。"
+    },
+    {
+      "name": "一楼矿石墙绘前",
+      "stand": "在《千里江山图》展区开放动线上正对墙绘，再靠一侧观察矿物色交接。",
+      "subject": "青绿山水、展墙与矿物颜料的层次",
+      "frame": "先拍整面墙，再截取一块蓝绿相叠的山石。",
+      "light": "现场展灯，避免手机屏幕或补光反射。",
+      "mapName": "广州市南华珠宝艺术博物馆",
+      "basisUrl": "https://www.gzns.gov.cn/zwgk/rdzt/zzyyzq/zwdt/content/post_10000858.html",
+      "referenceKind": "same-scene-photo",
+      "evidenceLevel": "同场景实拍",
+      "evidence": "专题在矿石墙绘段落配有一楼展墙照片，可辨展墙和开放观看空间。",
+      "lesson": {
+        "topic": "故事",
+        "exercise": "以全景交代矿物颜料画成什么，再拍一处局部让观者看清山石的色阶。",
+        "check": "在全景与局部之间能否找到同一座山峰作为对应？"
+      },
+      "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2024/11/28/1732768336848070647.jpg?x-oss-process=style/content",
+      "referenceArticle": "https://huacheng.gz-cmc.com/pages/2024/11/28/f2f8cd4c05e04066af1211f2ebb15d05.html",
+      "referenceLabel": "同场景实拍 · 查看媒体原图",
+      "caption": "专题在矿石墙绘段落配有一楼展墙照片，可辨展墙和开放观看空间。"
+    }
+  ],
+  "newWorkshop": true,
+  "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2024/11/28/1732768336176040435.jpg?x-oss-process=style/content",
+  "referenceArticle": "https://huacheng.gz-cmc.com/pages/2024/11/28/f2f8cd4c05e04066af1211f2ebb15d05.html",
+  "referenceLabel": "地点实拍 · 查看媒体原图"
+},
+{
+  "name": "黄埔区全龄智能体育公园",
+  "district": "黄埔区",
+  "address": "开泰大道与钧恒广场交会处，广州绕城高速以东",
+  "tag": "城市运动、园路地形",
+  "style": "城市运动、园路地形",
+  "light": "早晚拍场边活动，阴天看台地层次",
+  "transit": "定位“黄埔区全龄智能体育公园”，由开泰大道钧恒广场一侧下车并从正门入园。科学城科翔路附近的体育公园是另一处地点。",
+  "walk": "先从主入口对面拍行人与园名，再沿公众步道到台地花园，回看上下两条人行线。向前可走到运动区外环，再回入口。",
+  "article": {
+    "intro": "2025年开放的体育公园在钧恒广场旁，利用北低南高的狭长地形把球场和公共绿地分到多层。由园外认清题名，进园以后才看出上下坡道的关系。",
+    "access": "定位“黄埔区全龄智能体育公园”，由开泰大道钧恒广场一侧下车并从正门入园。科学城科翔路附近的体育公园是另一处地点。",
+    "visit": "先从主入口对面拍行人与园名，再沿公众步道到台地花园，回看上下两条人行线。向前可走到运动区外环，再回入口。",
+    "practical": "足球场与网球场以当天预约要求为准。公共坡道上已经可以完成地形练习。"
+  },
+  "sources": [
+    {
+      "label": "跃动新地标 黄埔区全龄智能体育公园活力启幕",
+      "url": "https://www.hp.gov.cn/xwzx/bmdt/content/post_10493384.html"
+    },
+    {
+      "label": "广州日报：黄埔全龄智能体育公园开放_信息公开_广州市黄埔区人民政府门户网站",
+      "url": "https://www.hp.gov.cn/gzjg/jz/dsjdbsc/xxgk/content/post_10499886.html"
+    },
+    {
+      "label": "市民盼望的智能体育公园开了！记者实探广州公共智能健身设备",
+      "url": "https://static.nfnews.com/content/202509/18/c11739146.html?enterColumnId=0%29"
+    }
+  ],
+  "shots": [
+    {
+      "name": "开泰大道园名旁",
+      "stand": "在入口广场的公共人行侧面朝园名，给进出门的人留出通道。",
+      "subject": "题名、绿植和进园的人",
+      "frame": "让字在上、人物在下，不必正对正门。",
+      "light": "上午或光线均匀的阴天。",
+      "mapName": "黄埔区全龄智能体育公园",
+      "basisUrl": "https://www.hp.gov.cn/xwzx/bmdt/content/post_10493384.html",
+      "referenceKind": "same-scene-photo",
+      "evidenceLevel": "同场景实拍",
+      "evidence": "南都实访在公园开放后附入口实拍，园名及绿植清楚可见。",
+      "lesson": {
+        "topic": "故事",
+        "exercise": "保持机位，分别等一个人走进去、另一个人走出来，比较哪张更像这组照片的开头。",
+        "check": "园名是否读得全？人物面前还有向前的道路吗？"
+      },
+      "referenceUrl": "https://media.nfnews.com/nfplus/ossfs/pic/xy/202509/19/c8013463-197e-45c9-850d-5ff27ce3ca5c.jpg?x-oss-process=style/w640",
+      "referenceArticle": "https://static.nfnews.com/content/202509/18/c11739146.html?enterColumnId=0%29",
+      "referenceLabel": "同场景实拍 · 查看媒体原图",
+      "caption": "南都实访在公园开放后附入口实拍，园名及绿植清楚可见。"
+    },
+    {
+      "name": "台地花园坡道",
+      "stand": "沿步行坡道寻找能同时看见上下两层的位置，站在宽处朝园内回望。",
+      "subject": "台地、原有乔木和经过的行人",
+      "frame": "用近处坡道做斜线，等两层上的人错开再拍。",
+      "light": "午后侧光便于区分坡地起伏。",
+      "mapName": "黄埔区全龄智能体育公园",
+      "basisUrl": "https://www.hp.gov.cn/xwzx/bmdt/content/post_10493384.html",
+      "referenceKind": "same-scene-photo",
+      "evidenceLevel": "同场景实拍",
+      "evidence": "南都的建设完成阶段全景记录狭长地形及园内运动设施；从地面坡道拍摄会低于原图。",
+      "lesson": {
+        "topic": "构图",
+        "exercise": "先正对高处拍，再沿着坡道横移，让上层、下层各出现一条清晰的前缘。",
+        "check": "两条坡线有没有叠成一条？"
+      },
+      "referenceUrl": "https://media.nfnews.com/nfplus/ossfs/pic/xy/202509/19/879ba651-af78-4d31-b220-d1a0aace0142.jpg?x-oss-process=style/w640",
+      "referenceArticle": "https://static.nfnews.com/content/202509/18/c11739146.html?enterColumnId=0%29",
+      "referenceLabel": "同场景实拍 · 查看媒体原图",
+      "caption": "南都的建设完成阶段全景记录狭长地形及园内运动设施；从地面坡道拍摄会低于原图。"
+    }
+  ],
+  "newWorkshop": true,
+  "referenceUrl": "https://media.nfnews.com/nfplus/ossfs/pic/xy/202509/19/c8013463-197e-45c9-850d-5ff27ce3ca5c.jpg?x-oss-process=style/w640",
+  "referenceArticle": "https://static.nfnews.com/content/202509/18/c11739146.html?enterColumnId=0%29",
+  "referenceLabel": "地点实拍 · 查看媒体原图"
+},
+{
+  "name": "高新沙桥底公园（多彩高新沙·缤纷里）",
+  "district": "南沙区",
+  "address": "大岗镇黄榄快线东部桥下，近高新沙水库",
+  "tag": "彩绘桥墩、城市运动与亲子纪实",
+  "style": "彩绘桥墩、城市运动与亲子纪实",
+  "light": "白天桥下有散射光，外侧边缘适合球类动作",
+  "transit": "打车或自驾导航“高新沙桥底公园”或“多彩高新沙·缤纷里”。入口有配套停车区域，由地面步行进园。",
+  "walk": "先进亲子区找锦鲤滑梯，再沿通道到桥下球场一侧。想拍人和建筑的比例，站远一两根桥柱比贴近设施更容易。",
+  "article": {
+    "intro": "2025年11月，黄榄快线桥下的闲置地正式开放，彩绘梁柱之间布置了球场、沙池和儿童乐园。从只拍一件游具到拍出整座桥顶，可以练习怎样交代空间。",
+    "access": "打车或自驾导航“高新沙桥底公园”或“多彩高新沙·缤纷里”。入口有配套停车区域，由地面步行进园。",
+    "visit": "先进亲子区找锦鲤滑梯，再沿通道到桥下球场一侧。想拍人和建筑的比例，站远一两根桥柱比贴近设施更容易。",
+    "practical": "日常活动和村级球赛可能改变球场使用方式。通过观赛区拍，保持球员边线与儿童游具出口畅通。"
+  },
+  "sources": [
+    {
+      "label": "桥底焕新惠民生 代表履职暖民心</P><P>——大岗镇人大视察高新沙桥底公园建设成效</P>--广州市南沙区人大常委会",
+      "url": "https://www.gzns.gov.cn/rd/xwzx/zjrd/202601/t20260108_404192.html"
+    },
+    {
+      "label": "视频+图集 | 夏日遛娃宝藏地！南沙这座免费桥底公园清凉又好玩",
+      "url": "https://huacheng.gz-cmc.com/pages/2026/07/20/26418fb5c5104f5487d48a034f573e37.html"
+    },
+    {
+      "label": "娃能疯玩，你能打球！桥下爆改活力乐园火了，“缤纷里”走起！",
+      "url": "https://huacheng.gz-cmc.com/pages/2025/11/01/7d11f232dd3242d3a067b9bfa0554f7d.html"
+    },
+    {
+      "label": "广州日报-桥下“边角料”长成娃的游乐场",
+      "url": "https://gzdaily.dayoo.com/h5/html5/2026-08/07/content_870_913014.htm"
+    }
+  ],
+  "shots": [
+    {
+      "name": "锦鲤滑梯外围",
+      "stand": "从沙池和滑梯外围的通道侧看锦鲤造型，保持出口前方畅通。",
+      "subject": "锦鲤滑梯、彩色桥墩和桥梁底板",
+      "frame": "稍仰拍，让桥梁底板留在上缘，以彩色游具对照灰色梁体。",
+      "light": "桥下白天均匀的散射光。",
+      "mapName": "高新沙桥底公园（多彩高新沙·缤纷里）",
+      "basisUrl": "https://www.gzns.gov.cn/rd/xwzx/zjrd/202601/t20260108_404192.html",
+      "referenceKind": "same-scene-photo",
+      "evidenceLevel": "同场景实拍",
+      "evidence": "广州日报桥底公园图集记录大型锦鲤滑梯和周边桥柱，用于对照颜色及尺度。",
+      "lesson": {
+        "topic": "构图",
+        "exercise": "先拍只见锦鲤的近景，再后退将一根桥墩收全，两张都保留鱼头。",
+        "check": "第二张能说明游具位于桥下吗？桥柱有没有与鱼头重叠？"
+      },
+      "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/07/20/7c56708a0ac74e83a6b1ebb760707f90.jpg?x-oss-process=style/content",
+      "referenceArticle": "https://huacheng.gz-cmc.com/pages/2026/07/20/26418fb5c5104f5487d48a034f573e37.html",
+      "referenceLabel": "同场景实拍 · 查看媒体原图",
+      "caption": "广州日报桥底公园图集记录大型锦鲤滑梯和周边桥柱，用于对照颜色及尺度。"
+    },
+    {
+      "name": "匹克球场侧边",
+      "stand": "在允许观赛的场外通道侧对球网，使球手与对手分居画面两端。",
+      "subject": "挥拍动作、球网和桥下运动环境",
+      "frame": "让球拍高于网带，给出球方向留空；球过来前先观察挥臂。",
+      "light": "一侧有自然光照进的下午。",
+      "mapName": "高新沙桥底公园（多彩高新沙·缤纷里）",
+      "basisUrl": "https://www.gzns.gov.cn/rd/xwzx/zjrd/202601/t20260108_404192.html",
+      "referenceKind": "same-scene-photo",
+      "evidenceLevel": "同场景实拍",
+      "evidence": "开放报道有场边挥拍现场照，并介绍匹克球场的设置。原图未标场号，实际取景依当天开放边界。",
+      "lesson": {
+        "topic": "运动",
+        "exercise": "拍下引拍、挥拍和随挥三帧，从中选择拍面、手腕与球最容易辨认的一张。",
+        "check": "挥起的球拍是否与桥柱分开？能看出对手在球网哪边吗？"
+      },
+      "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2025/11/01/1762007594613024380.jpg?x-oss-process=style/content",
+      "referenceArticle": "https://huacheng.gz-cmc.com/pages/2025/11/01/7d11f232dd3242d3a067b9bfa0554f7d.html",
+      "referenceLabel": "同场景实拍 · 查看媒体原图",
+      "caption": "开放报道有场边挥拍现场照，并介绍匹克球场的设置。原图未标场号，实际取景依当天开放边界。"
+    }
+  ],
+  "newWorkshop": true,
+  "referenceUrl": "https://oss.gz-cmc.com/pgcr/root/huacheng/upload/news/image/2026/07/20/7c56708a0ac74e83a6b1ebb760707f90.jpg?x-oss-process=style/content",
+  "referenceArticle": "https://huacheng.gz-cmc.com/pages/2026/07/20/26418fb5c5104f5487d48a034f573e37.html",
+  "referenceLabel": "地点实拍 · 查看媒体原图"
+}
+]

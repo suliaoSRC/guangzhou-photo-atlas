@@ -19,6 +19,7 @@ const photoLink = (photo, referenceUrl, referenceLabel) => photo
 const credit = photo => photo ? [photo.author, photo.license, photo.changes].filter(Boolean).join(' · ') : '';
 const urlFor = (kind, id) => site + '?' + kind + '=' + encodeURIComponent(id);
 const batch = (place, shot) => {
+  if (place.newWorkshop || shot?.lesson) return '教学新增';
   if (shot?.angleAdded) return '机位更新';
   if (place.importBatch || shot?.importBatch) return '附件补录';
   return place.edition ? '此前新增' : '首版';
@@ -137,6 +138,20 @@ await addSheet({
     link(urlFor('route',r.id),'打开路线页'),infoText(r.sources),
   ]),
 });
+const lessons = shots.filter(({shot}) => shot.lesson);
+if (lessons.length) {
+  await addSheet({
+    name: '摄影练习', tableName: 'FieldPractice', title: '穗影  /  广州摄影练习',
+    intro: `${lessons.length} 项练习 · 选一个主题，到机位先拍基准照，再拍对照并自检。`,
+    headers: ['练习主题','行政区','地点','机位','人站在哪里','现场对照练习','拍完自检','网页机位','参考原帖或照片'],
+    widths: [115,98,180,215,340,420,350,145,220],
+    rows: lessons.map(({place,shot,index}) => [
+      shot.lesson.topic,place.district,place.name,shot.name,shot.stand,shot.lesson.exercise,shot.lesson.check,
+      link(urlFor('place',place.id)+'#shot-'+(index+1),'打开机位和练习'),
+      photoLink(shot.photo,shot.referenceUrl || shot.photoPage,shot.referenceLabel),
+    ]),
+  });
+}
 if (process.argv.includes('--preview')) {
   await fs.mkdir(path.join(root,'.cache'),{recursive:true});
   const image = await wb.render({sheetName:overview.name,range:'A1:F8',format:'png',scale:1});

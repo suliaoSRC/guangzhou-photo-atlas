@@ -502,6 +502,9 @@ def published_baseline(catalog):
     return places
 
 
+LESSON_TOPICS = {'构图', '光线', '运动', '故事'}
+
+
 def validate_shots(path, name, shots):
     for field in ('name', 'stand', 'subject', 'frame', 'light'):
         if any(not shot.get(field) for shot in shots):
@@ -510,6 +513,13 @@ def validate_shots(path, name, shots):
         if len({shot[field].strip() for shot in shots}) != len(shots):
             raise ValueError(f'{path.name}: {name} 有重复机位 {field}')
     for shot in shots:
+        if 'lesson' in shot:
+            lesson = shot['lesson']
+            if not isinstance(lesson, dict) or lesson.get('topic') not in LESSON_TOPICS or any(
+                not isinstance(lesson.get(key), str) or not lesson[key].strip()
+                for key in ('exercise', 'check')
+            ):
+                raise ValueError(f'{path.name}: {name} 的 {shot["name"]} 缺少有效的现场练习')
         if shot.get('referenceKind') == 'subject-text' and shot.get('referenceUrl'):
             shot['basisUrl'] = shot.pop('referenceUrl')
             shot['basisLabel'] = shot.pop('referenceLabel', '查看地物资料')
@@ -521,7 +531,8 @@ def expanded_places(baseline):
     fields = ('name', 'district', 'address', 'style', 'light', 'transit', 'walk',
               'intro', 'access', 'visit', 'practical', 'sources', 'shots')
     paths = sorted((ROOT / 'data').glob('expansion-*.json'),
-                   key=lambda path: (path.name.startswith('expansion-import-'), path.name))
+                   key=lambda path: (path.name.startswith('expansion-workshop-'),
+                                     path.name.startswith('expansion-import-'), path.name))
     for path in paths:
         for item in json.loads(path.read_text(encoding='utf-8-sig')):
             if article := item.pop('article', None):
@@ -538,11 +549,14 @@ def expanded_places(baseline):
                 raise ValueError(f'{path.name}: 地点重复 {name}（{district}区）')
             keys.add(key)
             validate_shots(path, name, item['shots'])
+            if item.get('newWorkshop') and any(not shot.get('lesson') for shot in item['shots']):
+                raise ValueError(f'{path.name}: {name} 的新机位缺少现场练习')
             item['district'] = district + '区'
             if item.get('tag') not in STYLE:
                 item['tag'] = classify(name + ' ' + (item.get('tag') or ''))
             item['quality'] = '详查'
-            item['edition'] = 'attachment-import' if item.get('importBatch') else '2026-11-expansion'
+            item['edition'] = ('2026-12-workshop' if item.get('newWorkshop') else
+                               'attachment-import' if item.get('importBatch') else '2026-11-expansion')
             places.append(item)
     return places
 
@@ -572,7 +586,9 @@ def apply_angle_reviews(places):
     by_id = {item['id']: item for item in places}
     review_fields = {'referenceUrl', 'referenceLabel', 'referenceType', 'evidenceLevel', 'evidence',
                      'basisUrl', 'basisLabel', 'photoPage', 'caption'}
-    for path in sorted((ROOT / 'data').glob('angle-review-*.json')):
+    review_paths = (ROOT / 'data').glob('angle-review-*.json')
+    # Append lesson angles after the earlier reviews to preserve published shot links.
+    for path in sorted(review_paths, key=lambda path: (path.name.startswith('angle-review-lessons-'), path.name)):
         for entry in json.loads(path.read_text(encoding='utf-8-sig')):
             place = by_id[entry['placeId']]
             current = {shot['name']: shot for shot in place['shots']}
@@ -645,12 +661,13 @@ def build(skip_images):
     shots = [shot for item in places for shot in item['shots']]
     shot_photos = sum(bool(shot.get('photo')) for shot in shots)
     originals = sum(bool(shot.get('referenceUrl') or shot.get('photoPage')) and not shot.get('photo') for shot in shots)
-    expansion_shots = [shot for item in expansion for shot in item['shots'] if not shot.get('angleAdded')]
+    prior_expansion = [item for item in expansion if not item.get('newWorkshop')]
+    expansion_shots = [shot for item in prior_expansion for shot in item['shots'] if not shot.get('angleAdded')]
     imports = [item for item in expansion if item.get('importBatch')]
     data = {'places': places, 'routes': routes, 'counts': {'places': len(places), 'shots': len(shots),
              'photos': photos_count, 'shotPhotos': shot_photos, 'originals': originals,
              'missing': len(shots) - shot_photos - originals,
-             'expansionPlaces': len(expansion), 'expansionShots': len(expansion_shots),
+             'expansionPlaces': len(prior_expansion), 'expansionShots': len(expansion_shots),
              'expansionWithFive': sum(len(p['shots']) >= 5 for p in expansion),
              'expansionWithTwenty': sum(len(p['shots']) >= 20 for p in expansion),
              'importedPlaces': len(imports),
@@ -663,7 +680,10 @@ def build(skip_images):
              'anglePlaces': sum(any(s.get('angleAdded') or s.get('angleReviewed') for s in item['shots'])
                                 for item in places),
              'angleAliases': sum('angleAliasId' in item for item in places),
-             'detailed': sum(p['quality'] == '详查' for p in places)}, 'updated': '2026-11-30'}
+             'workshopPlaces': sum(bool(item.get('newWorkshop')) for item in places),
+             'lessonCount': sum('lesson' in shot for shot in shots),
+             'lessonPlaces': sum(any('lesson' in shot for shot in item['shots']) for item in places),
+             'detailed': sum(p['quality'] == '详查' for p in places)}, 'updated': '2026-12-02'}
     out = DOCS / 'data.json.new'
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     out.replace(DOCS / 'data.json')

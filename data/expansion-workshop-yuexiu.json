@@ -1,0 +1,158 @@
+[
+  {
+    "name": "东山口袋公园",
+    "district": "越秀区",
+    "newWorkshop": true,
+    "address": "越秀区东山口署前路，1路公交总站与署前路小学出入口一带",
+    "style": "街头纪实、公共空间、历史细节",
+    "transit": "地铁1号线或6号线到东山口站，跟随署前路及1路公交总站的路牌到公园公共入口。",
+    "light": "白天｜傍晚",
+    "walk": "从公交总站附近的公园步行入口进入，沿长廊外缘走到开敞铺装区，再循地面故事砖回看街口。",
+    "intro": "原东山公园一带的街角绿地可拍红褐色公交长廊、候车人和嵌入铺装的故事砖。很适合用一组照片练习交代新旧街区关系。",
+    "access": "地铁1号线或6号线到东山口站，跟随署前路及1路公交总站的路牌到公园公共入口。",
+    "visit": "从公交总站附近的公园步行入口进入，沿长廊外缘走到开敞铺装区，再循地面故事砖回看街口。",
+    "practical": "站在园路内完成构图，尽量避开候车线、公交车行区和小学出入口。",
+    "sources": [
+      {
+        "url": "https://www.yuexiu.gov.cn/yxdt/yxkx/content/post_10957145.html",
+        "label": "越秀区 · 东山口袋公园建成现场"
+      },
+      {
+        "url": "https://epaper.nfnews.com/nfdaily/html/202608/07/content_10178019.html?origin=5",
+        "label": "南方日报 · 东山口袋公园和公交长廊"
+      }
+    ],
+    "referenceUrl": "https://www.yuexiu.gov.cn/yxdt/yxkx/content/post_10957145.html",
+    "referenceLabel": "越秀区 · 东山口袋公园建成现场",
+    "shots": [
+      {
+        "name": "红褐色通道车长廊外角",
+        "stand": "公园通道车长廊临开敞铺装的末端，从园路外侧顺着廊架看",
+        "subject": "红褐框架、廊下坐凳和经过的行人",
+        "frame": "用手机 1× 竖拍一侧框架，给尽头留出站人的空间。",
+        "light": "午后侧光",
+        "lesson": {
+          "topic": "构图",
+          "exercise": "在廊口拍一张正中对齐的画面，再沿铺装平移两步拍一张斜向画面。固定焦段和机身高度。",
+          "check": "哪一张能同时看清廊架的重复和尽头的主体？留意最近的立柱有没有遮住人。"
+        },
+        "referenceUrl": "https://www.yuexiu.gov.cn/yxdt/yxkx/content/post_10957145.html",
+        "referenceLabel": "越秀区 · 东山口袋公园建成现场",
+        "evidence": "区园林局资料记录通道车长廊的颜色、位置及功能。",
+        "evidenceLevel": "同场景参考"
+      },
+      {
+        "name": "文化故事砖与候车长廊同组",
+        "stand": "在铺装故事砖旁可停留的园路上，先找到砖面，再抬头看长廊",
+        "subject": "刻字地砖、候车环境及街区活动",
+        "frame": "先降低机身拍一张砖面细节，再沿铺装方向后退，让地砖留在长廊之前。",
+        "light": "阴天或树下散射光",
+        "lesson": {
+          "topic": "故事",
+          "exercise": "拍三张。第一张交代公交长廊，第二张用铺装线引向长廊，第三张只取有历史年份的故事砖。",
+          "check": "把三张打乱后，能否排回地点、空间关系、历史线索的顺序？"
+        },
+        "referenceUrl": "https://www.yuexiu.gov.cn/yxdt/yxkx/content/post_10957145.html",
+        "referenceLabel": "越秀区 · 东山口袋公园建成现场",
+        "evidence": "报道明确标注铺装内嵌历史故事砖，图文记录公共空间。",
+        "evidenceLevel": "同场景参考"
+      },
+      {
+        "name": "长廊外树下看候车与步行",
+        "stand": "从树下坐凳邻近的园路空侧朝长廊，离开上下车通道",
+        "subject": "树影、廊架与交错人流",
+        "frame": "把一根柱子放在画面边缘当作参照，保持横幅构图。",
+        "light": "通勤后段或午后",
+        "lesson": {
+          "topic": "运动",
+          "exercise": "保持同一机位连拍三次，选择空景、人进入阴影、人离开阴影各一张。",
+          "check": "三张都有清楚的廊柱。选主体与背景分开的一张，看看脚步是否完整。"
+        },
+        "referenceUrl": "https://epaper.nfnews.com/nfdaily/html/202608/07/content_10178019.html?origin=5",
+        "referenceLabel": "南方日报 · 东山口袋公园和公交长廊",
+        "evidence": "开敞空间与树下休息区有报道实景，人物取决于当天活动。",
+        "evidenceLevel": "同场景参考"
+      }
+    ]
+  },
+  {
+    "name": "古氏书舍（古家祠）",
+    "district": "越秀区",
+    "newWorkshop": true,
+    "address": "越秀区中山四路230号，中山四路与仓边路交界",
+    "style": "岭南建筑、历史街拍、室内展览",
+    "transit": "可乘地铁1号线到农讲所站，沿中山四路向西到230号。到门前查看当日入内安排。",
+    "light": "白天｜傍晚",
+    "walk": "从中山四路人行道拍临街入口。场馆开放时沿标示通道进院，取中轴、门洞和光线变化。",
+    "intro": "古家祠活化开放后，沿街门楼、中轴与展陈可以串成一组由街入祠的照片。临展和展品布置以当期为准。",
+    "access": "可乘地铁1号线到农讲所站，沿中山四路向西到230号。到门前查看当日入内安排。",
+    "visit": "从中山四路人行道拍临街入口。场馆开放时沿标示通道进院，取中轴、门洞和光线变化。",
+    "practical": "只在公开区域拍摄。有禁拍标识就跳过该展区。入口处的人行道较窄，取景时让开出入路线。",
+    "sources": [
+      {
+        "url": "https://static.nfnews.com/content/202603/01/c12203647.html",
+        "label": "越秀发布 · 古氏书舍开放与现场实拍"
+      },
+      {
+        "url": "https://gzdaily.dayoo.com/h5/html5/2026-03/20/content_871_905582.htm",
+        "label": "广州日报 · 古氏书舍活化现场"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=nWazHenRG_E",
+        "label": "步行作者 · 古家祠展期现场视频"
+      }
+    ],
+    "referenceUrl": "https://static.nfnews.com/content/202603/01/c12203647.html",
+    "referenceLabel": "越秀发布 · 古氏书舍开放与现场实拍",
+    "shots": [
+      {
+        "name": "中山四路门额前公开街面",
+        "stand": "中山四路230号门前，在行人通道边缘向门额看",
+        "subject": "古氏书舍门额、灰塑檐口和老城街角",
+        "frame": "手机 1× 保留两侧柱脚，站在安全人行道，用网格线保持门柱端正。",
+        "light": "晴日上午或阴天",
+        "lesson": {
+          "topic": "构图",
+          "exercise": "同一焦段先拍一张正面门额，再平移到一侧，把一段相邻店面加入广角横幅。",
+          "check": "正面图的门柱应接近垂直，侧面图能读出书舍与老街的关系。"
+        },
+        "referenceUrl": "https://gzdaily.dayoo.com/h5/html5/2026-03/20/content_871_905582.htm",
+        "referenceLabel": "广州日报 · 古氏书舍活化现场",
+        "evidence": "摄影报道可核对230号沿街入口。",
+        "evidenceLevel": "同场景参考"
+      },
+      {
+        "name": "门洞里向内看中轴",
+        "stand": "馆内允许停留时，从门洞边缘朝内，避开穿行中线",
+        "subject": "暗色门洞、亮处展厅和地面层次",
+        "frame": "留一条完整门框，给暗部一些细节，灯具高光处适当压暗。",
+        "light": "日间开放时",
+        "lesson": {
+          "topic": "光线",
+          "exercise": "固定画面，先点亮处曝光，第二张点门框内侧测光。相机可在同一光圈下用曝光补偿获得两张。",
+          "check": "门外或厅内的亮区还有纹理。门框可以深，但最好仍看得出轮廓。"
+        },
+        "referenceUrl": "https://www.youtube.com/watch?v=nWazHenRG_E",
+        "referenceLabel": "步行作者 · 古家祠展期现场视频",
+        "evidence": "作者作品记录开放展期的入内视角，当前展陈以现场为准。",
+        "evidenceLevel": "同场景视频"
+      },
+      {
+        "name": "祠内开放展陈与建筑细节",
+        "stand": "经场馆许可后，在公开展陈边停留，只沿通道看向展示墙和旧构件",
+        "subject": "馆内展陈、旧梁架与建筑空间",
+        "frame": "从侧角把一个展项同一部分梁架放进画面。遇玻璃反光，先横移一步。",
+        "light": "开放期间",
+        "lesson": {
+          "topic": "故事",
+          "exercise": "拍整体空间、建筑构件和一件允许拍的展品。让三张照片分别回答地点是什么、它有什么特征、展出了什么。",
+          "check": "遮掉文字说明后，三张是否仍能大致讲清一座旧祠堂如何被用作展馆？"
+        },
+        "referenceUrl": "https://static.nfnews.com/content/202603/01/c12203647.html",
+        "referenceLabel": "越秀发布 · 古氏书舍开放与现场实拍",
+        "evidence": "开放报道包含布展与建筑资料，展项会更替。",
+        "evidenceLevel": "同场景参考"
+      }
+    ]
+  }
+]

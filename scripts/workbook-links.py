@@ -11,7 +11,7 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 BOOK = ROOT / 'docs' / 'guangzhou-photo-atlas.xlsx'
 LINKS = ROOT / '.cache' / 'workbook-links.json'
-SHEETS = ('地点总表', '机位明细', '串游路线')
+SHEETS = ('地点总表', '机位明细', '串游路线', '摄影练习')
 MAIN = 'http://schemas.openxmlformats.org/spreadsheetml/2006/main'
 REL = 'http://schemas.openxmlformats.org/officeDocument/2006/relationships'
 PACKAGE = 'http://schemas.openxmlformats.org/package/2006/relationships'

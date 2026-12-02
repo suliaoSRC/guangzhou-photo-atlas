@@ -31,6 +31,12 @@ const placeImage = p => p?.photo?.src ? p.photo : (p?.shots || []).find(s=>s.pho
 const shotCount = p => (p.shots || []).length;
 const hasAngleUpdate = p => p.shots.some(s=>s.angleAdded || s.angleReviewed);
 const platformFilters = {xiaohongshu:'有小红书原帖', douyin:'有抖音原帖'};
+const lessonTopics = [
+  {id:'composition',name:'构图',intro:'先用手机 1× 建立基准。每次只改变站位、机身高度或画幅中的一项，比较主体周围的留白与遮挡。'},
+  {id:'light',name:'光线',intro:'尽量保持同一构图，比较受光面、阴影和高光。手机可长按锁定曝光，再用亮度滑杆做一组对照。'},
+  {id:'motion',name:'运动',intro:'先开连拍，寻找动作最清楚的一帧。有快门控制时，再拍一张保留动感的版本，检查画面有没有清楚的参照物。'},
+  {id:'story',name:'故事',intro:'用一张远景交代地点，一张中景拍人与环境的关系，一张近景留下细节。重排顺序，看看哪一组更容易读懂。'}
+];
 function socialPlatforms(p) {
   const values=[p.referenceUrl,...(p.sources || []).map(s=>s.url),...(p.shots || []).map(s=>s.referenceUrl)];
   return new Set(values.map(value=>{
@@ -97,7 +103,7 @@ function hero() {
     '<figcaption class="hero-credit"><strong>珠江夜景</strong><span>'+source+'</span></figcaption></figure>'+
     '<div class="hero-copy"><h1 id="hero-title"><span>广州</span><span>摄影图鉴</span></h1>'+
     '<p>查实拍、找机位，规划广州摄影路线。</p><div class="hero-actions">'+
-    '<a class="button primary" href="#explore">探索拍摄机位</a><a class="button ghost" href="?view=routes" data-nav="routes">查看串游路线</a></div>'+
+    '<a class="button primary" href="#explore">探索拍摄机位</a><a class="button ghost" href="?view=learn" data-nav="learn">选一个机位练习</a></div>'+
     '</div></div></section>';
 }
 function stats() {
@@ -130,7 +136,9 @@ function filtered() {
     (state.coverage!==platformFilters.xiaohongshu || p._socialPlatforms.has('xiaohongshu')) &&
     (state.coverage!==platformFilters.douyin || p._socialPlatforms.has('douyin')) &&
     (state.coverage!=='本轮机位更新' || hasAngleUpdate(p)) &&
-    (!state.edition || (state.edition==='附件补录' ? p.importBatch : p.edition && !p.importBatch)) &&
+    (state.coverage!=='有摄影练习' || p.shots.some(s=>s.lesson)) &&
+    (!state.edition || (state.edition==='教学新增' ? p.newWorkshop :
+      state.edition==='附件补录' ? p.importBatch : p.edition && !p.importBatch && !p.newWorkshop)) &&
     (state.transport!=='已查地铁或电车' || /地铁|有轨电车|APM/.test(p.transit)));
   if (state.sort==='名称') list.sort((a,b)=>a.name.localeCompare(b.name,'zh-Hans-CN'));
   if (state.sort==='区域') list.sort((a,b)=>a.district.localeCompare(b.district,'zh-Hans-CN') || a.name.localeCompare(b.name,'zh-Hans-CN'));
@@ -156,7 +164,7 @@ function routeCard(r) {
 function home() {
   const counts=atlas.counts || {};
   const latestBatch=counts.importedPlaces?'附件补录':'本次新增';
-  const batchOptions=counts.importedPlaces?['附件补录','此前新增']:['本次新增'];
+  const batchOptions=[...(counts.workshopPlaces?['教学新增']:[]),...(counts.importedPlaces?['附件补录','此前新增']:['本次新增'])];
   const latestPlaces=counts.importedPlaces || counts.expansionPlaces;
   const latestShots=counts.importedPlaces ? counts.importedShots : counts.expansionShots;
   main.innerHTML=hero()+stats()+'<section class="content" id="explore"><div class="section-top"><div><span class="overline">Location index</span><h2>地点与机位</h2></div>'+
@@ -167,10 +175,11 @@ function home() {
     '<label class="select-wrap"><span class="sr">按光线筛选</span><select data-filter="light">'+opt(lightOptions,'全部光线',state.light)+'</select></label></div>'+
     '<div class="secondary-filters">'+
     (latestPlaces?'<label class="select-wrap"><span class="sr">收录批次</span><select data-filter="edition">'+opt(batchOptions,'全部批次',state.edition)+'</select></label>':'')+
-    '<label class="select-wrap"><span class="sr">参考资料</span><select data-filter="coverage">'+opt([...Object.values(platformFilters),'有抖音或小红书原作','有实拍','详查',...(counts.anglePlaces?['本轮机位更新']:[])],'全部资料',state.coverage)+'</select></label>'+
+    '<label class="select-wrap"><span class="sr">参考资料</span><select data-filter="coverage">'+opt([...(counts.lessonCount?['有摄影练习']:[]),...Object.values(platformFilters),'有抖音或小红书原作','有实拍','详查',...(counts.anglePlaces?['本轮机位更新']:[])],'全部资料',state.coverage)+'</select></label>'+
     '<label class="select-wrap"><span class="sr">交通条件</span><select data-filter="transport">'+opt(['已查地铁或电车'],'全部交通',state.transport)+'</select></label>'+
     '<label class="select-wrap"><span class="sr">排序</span><select data-filter="sort">'+opt(['机位最多','名称','区域'],'默认排序',state.sort)+'</select></label></div>'+
-    '<p class="coverage-note">'+(latestPlaces?'<button class="edition-link" type="button" data-expansion="'+attr(latestBatch)+'" aria-pressed="'+String(state.edition===latestBatch)+'">查看'+esc(latestBatch)+' '+esc(latestPlaces)+' 处</button>，共 '+esc(latestShots)+' 个机位。':'')+
+    '<p class="coverage-note">'+(counts.lessonCount?'<a class="quiet-link" href="?view=learn" data-nav="learn">'+esc(counts.lessonCount)+' 项摄影练习</a>。':'')+
+    (latestPlaces?'<button class="edition-link" type="button" data-expansion="'+attr(latestBatch)+'" aria-pressed="'+String(state.edition===latestBatch)+'">查看'+esc(latestBatch)+' '+esc(latestPlaces)+' 处</button>，共 '+esc(latestShots)+' 个机位。':'')+
     (counts.anglePlaces?'<a class="quiet-link" href="?review=angles#explore">本轮机位更新</a> · '+esc(counts.angleAdded)+' 个新站位、'+esc(counts.angleReviewedWithMedia)+' 个原机位补上参考。':'')+
     (counts.attachmentShots?'此前为原有地点补充 '+esc(counts.attachmentShots)+' 个机位。':'')+esc(counts.detailed||0)+' 处有详细机位资料，'+esc(counts.photos||0)+' 处可在站内看实拍。机位中 '+esc(counts.shotPhotos||0)+' 个可站内看图、'+esc(counts.originals||0)+' 个提供原始参考、'+esc(counts.missing||0)+' 个暂缺可核对实拍。</p>'+
     '<div class="result-bar" id="result-bar"><p id="result-count" aria-live="polite"></p><div class="segmented" role="group" aria-label="浏览方式"><button type="button" data-layout="grid">图册</button><button type="button" data-layout="table">表格</button></div></div>'+
@@ -186,6 +195,11 @@ function shareButton() {return '<button class="button" type="button" data-share>
 function photoSource(s) {
   return s.referenceUrl && s.referenceUrl!==s.photo?.page ? extLink(s.referenceUrl,s.referenceLabel || '原始机位参考','class="quiet-link"') : '';
 }
+function lessonBox(lesson) {
+  if (!lesson) return '';
+  return '<section class="shot-lesson" aria-label="现场练习"><h4>现场练习 · '+esc(lesson.topic)+'</h4>'+
+    '<dl>'+detailRow('拍一组对照',lesson.exercise)+detailRow('拍完自检',lesson.check)+'</dl></section>';
+}
 function shot(s, i) {
   const rows=detailRow('人站在哪里',s.stand)+detailRow('画面里有什么',s.subject)+detailRow('如何构图',s.frame)+detailRow('推荐光线',s.light)+detailRow('限定展期',s.season)+detailRow('参考图说明',s.evidence);
   const navLabels={coordinate:'在地图上打开坐标',landmark:'查看附近地标',place:'导航到这个地点'};
@@ -193,7 +207,7 @@ function shot(s, i) {
   const reading=s.referenceArticle || s.basisUrl;
   return '<article class="shot" id="shot-'+(i+1)+'" tabindex="-1"><div class="shot-heading"><h3>'+esc(s.name || '机位 '+(i+1))+'</h3>'+(evidenceType?'<p class="shot-evidence">'+esc(evidenceType)+'</p>':'')+'</div>'+
     (s.photo?.src?photoFigure(s.photo,s.name || '机位参考'):fallback(s,true))+
-    '<div class="shot-copy"><dl>'+rows+'</dl>'+extLink(s.nav,navLabels[s.navPrecision] || '查看地图定位','class="quiet-link"')+
+    '<div class="shot-copy"><dl>'+rows+'</dl>'+lessonBox(s.lesson)+extLink(s.nav,navLabels[s.navPrecision] || '查看地图定位','class="quiet-link"')+
     (s.photo?.src?photoSource(s):'')+(reading && reading!==s.referenceUrl ?extLink(reading,s.basisLabel || '阅读原文','class="quiet-link"'):'')+'</div></article>';
 }
 function guide(p) {
@@ -229,6 +243,29 @@ function placeDetail(p) {
 function routesPage() {
   main.innerHTML='<section class="content">'+crumb('routes','')+'<header class="page-intro"><span class="overline">Photo walks</span><h1 class="page-title">串游路线</h1>'+
     '<p class="intro-copy">按站看样片、沿途拍摄顺序和建议用时。</p></header><div class="route-grid">'+atlas.routes.map(routeCard).join('')+'</div></section>';
+}
+function lessonsPage() {
+  const groups=new Map(lessonTopics.map(topic=>[topic.name,[]]));
+  for (const place of atlas.places) {
+    place.shots.forEach((shot,index)=>{
+      if (shot.lesson) groups.get(shot.lesson.topic)?.push({place,shot,index});
+    });
+  }
+  const populated=lessonTopics.filter(topic=>groups.get(topic.name).length);
+  const sections=populated.map(topic=>{
+    const items=groups.get(topic.name).map(({place,shot,index})=>
+      '<li><span class="lesson-location">'+esc(place.district)+' · '+esc(place.name)+'</span>'+
+      '<a href="'+attr(itemUrl('place',place.id))+'#shot-'+(index+1)+'">'+esc(shot.name)+'</a></li>').join('');
+    return '<section class="lesson-topic" id="practice-'+topic.id+'"><h2>'+esc(topic.name)+'</h2>'+
+      '<p>'+esc(topic.intro)+'</p><ul class="lesson-list">'+items+'</ul></section>';
+  }).join('');
+  main.innerHTML='<section class="content learn"><div class="crumb"><a href="./" data-home>首页</a><span>/</span>摄影练习</div>'+
+    '<header class="page-intro"><h1 class="page-title">摄影练习</h1><p class="intro-copy">选一个你想练的主题，到对应机位先拍一张基准照片，再按提示比较。最后用自检问题选出一张，并记下自己改了哪里。</p>'+
+    '<div class="actions"><a class="button primary" href="?learn=1#explore">按地区找练习机位</a>'+
+    (routes.has('old-city-photo-practice')?anchor('route','old-city-photo-practice','走一条练习路线','class="button"'):'')+
+    (atlas.counts?.workshopPlaces?'<a class="button" href="?batch=workshop#explore">查看 '+esc(atlas.counts.workshopPlaces)+' 个新增地点</a>':'')+'</div></header>'+
+    '<nav class="lesson-nav" aria-label="练习主题">'+populated.map(topic=>'<a class="button" href="#practice-'+topic.id+'">'+esc(topic.name)+' '+groups.get(topic.name).length+'</a>').join('')+'</nav>'+
+    sections+'</section>';
 }
 function routeDetail(r) {
   main.innerHTML='<div class="content route-detail">'+crumb('routes',r.title)+'<header class="page-intro"><span class="overline">Photo walk</span><h1 class="page-title">'+esc(r.title)+'</h1>'+
@@ -266,11 +303,14 @@ function render(moved=false) {
   if (query.has('place')) {if (p) {placeDetail(p);title=p.name+' · 穗影';} else notFound();}
   else if (query.has('route')) {section='routes';if (r) {routeDetail(r);title=r.title+' · 穗影';} else notFound();}
   else if (query.get('view')==='routes') {section='routes';routesPage();title='串游路线 · 穗影';}
+  else if (query.get('view')==='learn') {section='learn';lessonsPage();title='摄影练习 · 穗影';}
   else {
     restoreSaved();
     if (!history.state?.atlasFilters && query.get('batch')==='attachments' && atlas.counts?.importedPlaces) state.edition='附件补录';
     if (!history.state?.atlasFilters && query.get('review')==='angles' && atlas.counts?.anglePlaces) state.coverage='本轮机位更新';
     if (!history.state?.atlasFilters && Object.hasOwn(platformFilters,query.get('platform'))) state.coverage=platformFilters[query.get('platform')];
+    if (!history.state?.atlasFilters && query.get('learn')==='1' && atlas.counts?.lessonCount) state.coverage='有摄影练习';
+    if (!history.state?.atlasFilters && query.get('batch')==='workshop' && atlas.counts?.workshopPlaces) state.edition='教学新增';
     home();
   }
   document.title=title;
@@ -338,7 +378,11 @@ document.addEventListener('click',e=>{
   if(e.defaultPrevented || e.ctrlKey || e.shiftKey || e.metaKey || e.altKey || e.button!==0) return;
   const t=e.target.closest('button,a');if(!t || !atlas)return;
   if(t.hasAttribute('data-home')){e.preventDefault();go('./');}
-  else if(t.dataset.nav){e.preventDefault();t.dataset.nav==='routes'?go('?view=routes'):go('./#explore','explore');}
+  else if(t.dataset.nav){
+    e.preventDefault();
+    if(t.dataset.nav==='explore') go('./#explore','explore');
+    else go(t.getAttribute('href'));
+  }
   else if(t.dataset.item){e.preventDefault();go(itemUrl(t.dataset.item,t.dataset.id));}
   else if(t.dataset.layout){state.view=t.dataset.layout;paintResults();}
   else if(t.dataset.page){state.page+=Number(t.dataset.page);paintResults();document.getElementById('result-bar').scrollIntoView({behavior:'instant'});}
